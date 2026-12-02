@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-01T14:00:05.856Z",
-  "fetch_commit": "8565b16",
+  "fetched_at": "2026-12-02T14:52:07.866Z",
+  "fetch_commit": "573d523",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-01T13:59:51.427Z",
+      "fetched_at": "2026-12-02T14:51:54.309Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-01T14:00:04.536Z",
+      "fetched_at": "2026-12-02T14:52:06.574Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-01T14:00:05.856Z",
+      "fetched_at": "2026-12-02T14:52:07.866Z",
       "error": null
     }
   },
@@ -29,68 +29,68 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 60634.01,
-      "change_pct_24h": 0.0247,
-      "turnover_24h": 35758927496,
-      "turnover_rate": 0.02931204,
-      "high_24h": 61500,
-      "low_24h": 57873,
-      "marketcap": 1219939970651.31,
-      "fdv": 1219939970651.31,
+      "price": 59734,
+      "change_pct_24h": -0.0253,
+      "turnover_24h": 26142931374,
+      "turnover_rate": 0.02177245,
+      "high_24h": 61179.75,
+      "low_24h": 59232.63,
+      "marketcap": 1200734298307.246,
+      "fdv": 1200734298307.246,
       "marketcap_rank": 1,
       "ath": 126199.63,
-      "down_from_ath": 0.52,
+      "down_from_ath": 0.53,
       "cycle_low": 55130,
-      "up_from_cycle_low": 0.1
+      "up_from_cycle_low": 0.08
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1703.94,
-      "change_pct_24h": 0.0393,
-      "turnover_24h": 13691607595,
-      "turnover_rate": 0.06571818,
-      "high_24h": 1726,
-      "low_24h": 1618.21,
-      "marketcap": 208338206633.34,
-      "fdv": 208338206633.34,
+      "price": 1673.57,
+      "change_pct_24h": -0.0261,
+      "turnover_24h": 9004033455,
+      "turnover_rate": 0.04404221,
+      "high_24h": 1713.65,
+      "low_24h": 1650,
+      "marketcap": 204440989011.3585,
+      "fdv": 204440989011.3585,
       "marketcap_rank": 2,
       "ath": 4956.78,
       "down_from_ath": 0.66,
       "cycle_low": 1505.68,
-      "up_from_cycle_low": 0.13
+      "up_from_cycle_low": 0.11
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 73.24,
-      "change_pct_24h": 0.0368,
-      "turnover_24h": 2561536784,
-      "turnover_rate": 0.05901929,
-      "high_24h": 74.25,
-      "low_24h": 70.16,
-      "marketcap": 43401690758,
-      "fdv": 46765850776.8,
+      "price": 72.35,
+      "change_pct_24h": -0.0169,
+      "turnover_24h": 2193230561,
+      "turnover_rate": 0.05115017,
+      "high_24h": 73.99,
+      "low_24h": 71.81,
+      "marketcap": 42878262228,
+      "fdv": 46201951120.85,
       "marketcap_rank": 7,
       "ath": 295.83,
-      "down_from_ath": 0.75,
+      "down_from_ath": 0.76,
       "cycle_low": 60.13,
-      "up_from_cycle_low": 0.22
+      "up_from_cycle_low": 0.2
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 561.74,
-      "change_pct_24h": 0.0204,
-      "turnover_24h": 773478714,
-      "turnover_rate": 0.01047021,
-      "high_24h": 568.82,
-      "low_24h": 544.5,
-      "marketcap": 73874203265.74,
-      "fdv": 73874203265.74,
+      "price": 564.39,
+      "change_pct_24h": 0.0017,
+      "turnover_24h": 785876850,
+      "turnover_rate": 0.0105881,
+      "high_24h": 574.35,
+      "low_24h": 559.33,
+      "marketcap": 74222662507.92,
+      "fdv": 74222662507.92,
       "marketcap_rank": 4,
       "ath": 1375.11,
       "down_from_ath": 0.59,
@@ -101,37 +101,37 @@
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.9517,
-      "change_pct_24h": 0.0198,
-      "turnover_24h": 1399738805,
-      "turnover_rate": 0.02315579,
-      "high_24h": 0.9642,
-      "low_24h": 0.9222,
-      "marketcap": 60448754837.1701,
-      "fdv": 95156279588.542,
+      "price": 0.9416,
+      "change_pct_24h": -0.0153,
+      "turnover_24h": 1675089029,
+      "turnover_rate": 0.02800813,
+      "high_24h": 0.9621,
+      "low_24h": 0.934,
+      "marketcap": 59807237106.9448,
+      "fdv": 94146425197.616,
       "marketcap_rank": 6,
       "ath": 3.6607,
       "down_from_ath": 0.74,
       "cycle_low": 0.86,
-      "up_from_cycle_low": 0.11
+      "up_from_cycle_low": 0.09
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.05903,
-      "change_pct_24h": 0.0192,
-      "turnover_24h": 506049458,
-      "turnover_rate": 0.05461596,
-      "high_24h": 0.06083,
-      "low_24h": 0.05713,
-      "marketcap": 9265597485.06677,
-      "fdv": 9266336540.66677,
+      "price": 0.05929,
+      "change_pct_24h": 0.0007,
+      "turnover_24h": 346057680,
+      "turnover_rate": 0.03718018,
+      "high_24h": 0.06035,
+      "low_24h": 0.0581,
+      "marketcap": 9307585086.91011,
+      "fdv": 9307950313.31011,
       "marketcap_rank": 12,
       "ath": 0.73995,
       "down_from_ath": 0.92,
       "cycle_low": 0.04914,
-      "up_from_cycle_low": 0.2
+      "up_from_cycle_low": 0.21
     }
   ],
   "etf": [
@@ -139,247 +139,247 @@
       "asset": "BTC",
       "ticker": "IBIT",
       "name": "iShares Bitcoin Trust",
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "sponsor_fee": 0.0025,
-      "net_inflow": -409980480,
-      "cum_inflow": 61073471503.659996,
-      "net_assets": 42465830680,
-      "mkt_price": 32.92,
+      "net_inflow": -398402279.99999994,
+      "cum_inflow": 60675069223.659996,
+      "net_assets": 43846156079.99999,
+      "mkt_price": 33.63,
       "prem_dsc": null,
-      "value_traded": 2352334527,
-      "volume": "70940673"
+      "value_traded": 204212008.592,
+      "volume": "6063318"
     },
     {
       "asset": "BTC",
       "ticker": "FBTC",
       "name": "Fidelity Wise Origin Bitcoin Fund",
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "sponsor_fee": 0,
-      "net_inflow": 0,
-      "cum_inflow": 9897345393.475,
-      "net_assets": 9806345359.09776,
-      "mkt_price": 50.62,
+      "net_inflow": 21030978.8,
+      "cum_inflow": 9918376372.275,
+      "net_assets": 10234383028.06556,
+      "mkt_price": 51.915,
       "prem_dsc": null,
-      "value_traded": 242392802,
-      "volume": "4757123"
+      "value_traded": 15575234.115,
+      "volume": "300783"
     },
     {
       "asset": "BTC",
       "ticker": "ARKB",
       "name": "ARK 21Shares Bitcoin ETF",
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "sponsor_fee": 0.0021,
-      "net_inflow": -13471526.600000001,
+      "net_inflow": 0,
       "cum_inflow": 799093261.4449999,
-      "net_assets": 1539506814.8100002,
-      "mkt_price": 19.3,
+      "net_assets": 1603749839.37,
+      "mkt_price": 19.68,
       "prem_dsc": null,
-      "value_traded": 61535764,
-      "volume": "3170370"
+      "value_traded": 1430033.534,
+      "volume": "72460"
     },
     {
       "asset": "ETH",
       "ticker": "ETHE",
       "name": "Grayscale Ethereum Trust",
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "sponsor_fee": 0.025,
-      "net_inflow": -7948422,
+      "net_inflow": 0,
       "cum_inflow": -5560921746,
-      "net_assets": 1080314336.7,
-      "mkt_price": 13.04,
+      "net_assets": 1117241782.6,
+      "mkt_price": 13.33,
       "prem_dsc": null,
-      "value_traded": 21495734,
-      "volume": "1645068"
+      "value_traded": 1634763.711,
+      "volume": "122349"
     },
     {
       "asset": "ETH",
       "ticker": "ETHW",
       "name": "Bitwise Ethereum ETF",
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "sponsor_fee": 0.002,
       "net_inflow": 0,
       "cum_inflow": 389657332.09,
-      "net_assets": 174868226.17,
-      "mkt_price": 11.65,
+      "net_assets": 181528759.28,
+      "mkt_price": 11.875,
       "prem_dsc": null,
-      "value_traded": 9155294,
-      "volume": "784928"
+      "value_traded": 234941.104,
+      "volume": "19706"
     },
     {
       "asset": "SOL",
       "ticker": "BSOL",
       "name": "Bitwise Solana Staking ETF",
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "sponsor_fee": 0.002,
-      "net_inflow": -6942735.71,
+      "net_inflow": 0,
       "cum_inflow": 1095629019.83,
-      "net_assets": 705518847.15,
-      "mkt_price": 9.81,
+      "net_assets": 736825092.9,
+      "mkt_price": 10.0424,
       "prem_dsc": null,
-      "value_traded": 19298405,
-      "volume": "1967190"
+      "value_traded": 1476824.841,
+      "volume": "147505"
     },
     {
       "asset": "SOL",
       "ticker": "GSOL",
       "name": "Grayscale Solana Trust",
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "sponsor_fee": 0.0035,
       "net_inflow": 0,
       "cum_inflow": 115663313.754,
-      "net_assets": 92798318.49000001,
-      "mkt_price": 5.36,
+      "net_assets": 96663831.71000001,
+      "mkt_price": 5.475,
       "prem_dsc": null,
-      "value_traded": 2953049,
-      "volume": "551056"
+      "value_traded": 180797.112,
+      "volume": "33091"
     }
   ],
   "news": [
     {
-      "id": "2127764341463289856",
-      "title": "Grayscale GBTC and ETHE approved for listing on Abu Dhabi Securities Exchange, to be listed on December 9",
-      "source_link": "https://sosovalue.com/research/2127764341463289856?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_147704.html",
-      "release_time": 1796133518000
+      "id": "2128139914207399936",
+      "title": "Delcy Rodríguez rebuilds Venezuela's international ties, but remains far from María Corina Machado. A survey by AtlasIntel shows Machado receives 54% of electoral preferences compared to Rodríguez's 18%.",
+      "source_link": "https://sosovalue.com/research/2128139914207399936?from=888001",
+      "original_link": "https://twitter.com/business/status/2128139664921907466",
+      "release_time": 1796223009000
     },
     {
-      "id": "2127764138375090176",
-      "title": "The European Central Bank's digital euro innovation call received responses from 130 institutions",
-      "source_link": "https://sosovalue.com/research/2127764138375090176?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_147703.html",
-      "release_time": 1796133470000
+      "id": "2128139177889325056",
+      "title": "Price Drop: ETH is now at $1,664.642",
+      "source_link": "https://sosovalue.com/research/2128139177889325056?from=888001",
+      "original_link": "https://sosovalue.com/coins/ethereum",
+      "release_time": 1796222893593
     },
     {
-      "id": "2127763678440677376",
-      "title": "Jensen Huang stated: he did not leak any sensitive information, and Nvidia has complied with all export control regulations.",
-      "source_link": "https://sosovalue.com/research/2127763678440677376?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2309327",
-      "release_time": 1796133364000
-    },
-    {
-      "id": "2127763621093019648",
-      "title": "Tencent will cut loss-making businesses to buy chips",
-      "source_link": "https://sosovalue.com/research/2127763621093019648?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_147702.html",
-      "release_time": 1796133343000
-    },
-    {
-      "id": "2127763693917659136",
-      "title": "Israel’s prospective leader, Gadi Eisenkot, agreed to a coalition pact with Naftali Bennett, the latest in a series of deals he needs to formally replace Benjamin Netanyahu as prime minister",
-      "source_link": "https://sosovalue.com/research/2127763693917659136?from=888001",
-      "original_link": "https://twitter.com/business/status/2127763403032707497",
-      "release_time": 1796133301000
-    },
-    {
-      "id": "2127763495876268032",
-      "title": "Tencent's capital expenditures in the first three quarters of this year have reached 166.1 billion yuan, and ByteDance's capital expenditures this year are about 450 billion yuan",
-      "source_link": "https://sosovalue.com/research/2127763495876268032?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a231e3-5900-74cd-8b1d-14001d56ad66",
-      "release_time": 1796133300000
-    },
-    {
-      "id": "2127763286541688832",
-      "title": "Jensen Huang stated: No sensitive information was leaked, and Nvidia has complied with all export control regulations",
-      "source_link": "https://sosovalue.com/research/2127763286541688832?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_147701.html",
-      "release_time": 1796133265000
-    },
-    {
-      "id": "2127764021756661760",
-      "title": "ECB digital euro initiative draws interest from 130 institutions",
-      "source_link": "https://sosovalue.com/research/2127764021756661760?from=888001",
-      "original_link": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone",
-      "release_time": 1796133215000
-    },
-    {
-      "id": "2127762973822771200",
-      "title": "NVIDIA CEO Jensen Huang: Welcome the opportunity to engage in constructive cooperation with Congress",
-      "source_link": "https://sosovalue.com/research/2127762973822771200?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a231e1-7b46-776a-8e0e-a89e3ac47984",
-      "release_time": 1796133178000
-    },
-    {
-      "id": "2127763734808989696",
+      "id": "2128139196039139328",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2127763734808989696?from=888001",
-      "original_link": "https://twitter.com/rbthreek/status/2127762699484565623",
-      "release_time": 1796133134000
+      "source_link": "https://sosovalue.com/research/2128139196039139328?from=888001",
+      "original_link": "https://twitter.com/Kalshi/status/2128138865147793772",
+      "release_time": 1796222819000
     },
     {
-      "id": "2127763248500412416",
+      "id": "2128139213347971072",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2127763248500412416?from=888001",
-      "original_link": "https://twitter.com/ClearpoolFin/status/2127762390033084684",
-      "release_time": 1796133060000
+      "source_link": "https://sosovalue.com/research/2128139213347971072?from=888001",
+      "original_link": "https://twitter.com/Core_Scientific/status/2128138845636215260",
+      "release_time": 1796222814000
     },
     {
-      "id": "2127763442164011008",
-      "title": "Putin urges prompt adoption of cryptocurrency tax and regulatory rules, aiming for them to take effect early next year\n",
-      "source_link": "https://sosovalue.com/research/2127763442164011008?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/540965",
-      "release_time": 1796133037000
+      "id": "2128138907336806400",
+      "title": "U.S. lawmaker says Jensen Huang testified behind closed doors that Vance once called Nvidia’s board to urge reinstatement",
+      "source_link": "https://sosovalue.com/research/2128138907336806400?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a23739-0bec-73ed-b035-a323a4c94109",
+      "release_time": 1796222799000
     },
     {
-      "id": "2127762342210920448",
-      "title": "Jensen Huang's written statement for the hearing: Nvidia has complied with all export control regulations",
-      "source_link": "https://sosovalue.com/research/2127762342210920448?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a231df-32db-72d8-8983-c3c7e2611d96",
-      "release_time": 1796133028000
+      "id": "2128138802918547456",
+      "title": "MoonPay and Fireblocks are applying for a national trust charter in the United States",
+      "source_link": "https://sosovalue.com/research/2128138802918547456?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_147880.html",
+      "release_time": 1796222791000
     },
     {
-      "id": "2127762711573532672",
+      "id": "2128138844829093888",
+      "title": "OpenAI expands the availability of Dots agents, launching a 24/7 AI assistant for more users",
+      "source_link": "https://sosovalue.com/research/2128138844829093888?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a23738-db8d-75d7-9a0e-b80305deaf03",
+      "release_time": 1796222788000
+    },
+    {
+      "id": "2128138720316985344",
+      "title": "Tom Lee: Has already purchased 6,944 shares of BMNR in the public market for his personal account, at an average price of $14.2396",
+      "source_link": "https://sosovalue.com/research/2128138720316985344?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2309672",
+      "release_time": 1796222779000
+    },
+    {
+      "id": "2128138671154487296",
+      "title": "Wall Street financial trading platform Tradeweb is studying the expansion of its perpetual futures business",
+      "source_link": "https://sosovalue.com/research/2128138671154487296?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a23738-3369-7756-98cc-c421d5dfe045",
+      "release_time": 1796222745000
+    },
+    {
+      "id": "2128138658080841728",
+      "title": "Claudia Sheinbaum's popularity reached its highest level in a year. Her approval rating rose to 64% in November, amid new trade and immigration tensions with Donald Trump.",
+      "source_link": "https://sosovalue.com/research/2128138658080841728?from=888001",
+      "original_link": "https://twitter.com/business/status/2128138411873595785",
+      "release_time": 1796222710000
+    },
+    {
+      "id": "2128137721724506112",
+      "title": "Data: November Meteora tokenized stock spot trading volume reached $949 million",
+      "source_link": "https://sosovalue.com/research/2128137721724506112?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a23734-bcde-717e-9aaa-5374d8975509",
+      "release_time": 1796222519000
+    },
+    {
+      "id": "2128138563335708672",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2127762711573532672?from=888001",
-      "original_link": "https://twitter.com/y_cryptoanalyst/status/2127762188471570607",
-      "release_time": 1796133012000
+      "source_link": "https://sosovalue.com/research/2128138563335708672?from=888001",
+      "original_link": "https://twitter.com/thinkingcrypto/status/2128137304438899120",
+      "release_time": 1796222446000
     },
     {
-      "id": "2127762423089303552",
-      "title": "Nvidia CEO Jensen Huang arrived on Capitol Hill Tuesday for a highly anticipated hearing where he will face questions over alleged Chinese espionage and export controls over advanced AI chips.",
-      "source_link": "https://sosovalue.com/research/2127762423089303552?from=888001",
-      "original_link": "https://twitter.com/business/status/2127762148478660875",
-      "release_time": 1796133002000
+      "id": "2128137404299579392",
+      "title": "Most Colombians believe security has deteriorated in the nation’s conflict zones in the decade since the government signed a peace deal with armed rebels",
+      "source_link": "https://sosovalue.com/research/2128137404299579392?from=888001",
+      "original_link": "https://twitter.com/business/status/2128137152642854993",
+      "release_time": 1796222410000
     },
     {
-      "id": "2127762102703579136",
-      "title": "After the new address withdrew 600 thousand EVAA from KuCoin, it transferred them into Aster",
-      "source_link": "https://sosovalue.com/research/2127762102703579136?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_147700.html",
-      "release_time": 1796132986000
+      "id": "2128137124644360192",
+      "title": "OCC announced the list of digital asset-related licenses pending approval, including MoonPay, Fireblocks, and others\n",
+      "source_link": "https://sosovalue.com/research/2128137124644360192?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/541483",
+      "release_time": 1796222390000
     },
     {
-      "id": "2127762198682898432",
-      "title": "Jensen Huang, CEO of Nvidia, issued a statement before the closed-door hearing on Tuesday\n",
-      "source_link": "https://sosovalue.com/research/2127762198682898432?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/540964",
-      "release_time": 1796132985000
+      "id": "2128139642577326080",
+      "title": "For the first time in over 16 months, Tom Lee publicly increased his stake in the open market by purchasing 6,944 shares of BitMine stock\n",
+      "source_link": "https://sosovalue.com/research/2128139642577326080?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/541482",
+      "release_time": 1796222370000
     },
     {
-      "id": "2127762066788814848",
-      "title": "Binance hacking case judge supports six-week handover deadline, $2.86 billion frozen or recovered",
-      "source_link": "https://sosovalue.com/research/2127762066788814848?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a231de-4420-734d-9886-99c82c3716e9",
-      "release_time": 1796132965000
+      "id": "2128139660045541376",
+      "title": "BitMine Chairman Tom Lee increased his holdings by 6,944 shares of BMNR, marking his first public market purchase in over 16 months",
+      "source_link": "https://sosovalue.com/research/2128139660045541376?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/119051",
+      "release_time": 1796222319000
     },
     {
-      "id": "2127761934798262272",
-      "title": "Putin urges Russia to pass crypto taxation and trading regulations before early next year",
-      "source_link": "https://sosovalue.com/research/2127761934798262272?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_147699.html",
-      "release_time": 1796132942000
+      "id": "2128136796356186112",
+      "title": "Tom Lee increased his holding by 6,944 shares of BitMine stock, spending nearly $100,000",
+      "source_link": "https://sosovalue.com/research/2128136796356186112?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a23731-7d7e-73e2-8ec0-20beec173598",
+      "release_time": 1796222305000
     },
     {
-      "id": "2127761946026414080",
-      "title": "Putin urges prompt adoption of cryptocurrency tax and regulatory rules, aiming for them to take effect early next year",
-      "source_link": "https://sosovalue.com/research/2127761946026414080?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a231dd-89c2-71cf-91f3-307544b700d5",
-      "release_time": 1796132919000
+      "id": "2128137133526835200",
+      "title": "GoMining acquires a 17 megawatt Bitcoin mining facility in Texas for $7 million, with plans to deploy approximately 5,500 mining machines\n",
+      "source_link": "https://sosovalue.com/research/2128137133526835200?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/541480",
+      "release_time": 1796222252000
+    },
+    {
+      "id": "2128136117351833600",
+      "title": "Polymarket will launch on Nex on December 14, with order processing speed increased by 204 times",
+      "source_link": "https://sosovalue.com/research/2128136117351833600?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2372e-eb7d-750e-99db-e744f8d202be",
+      "release_time": 1796222137000
+    },
+    {
+      "id": "2128136049596665856",
+      "title": "UK Supreme Court overturns Apple's $500 million patent fee ruling",
+      "source_link": "https://sosovalue.com/research/2128136049596665856?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_147878.html",
+      "release_time": 1796222126000
     }
   ],
   "news_sentiment": {
-    "score": 0.2,
-    "bullish": 3,
-    "bearish": 2,
+    "score": 0.6,
+    "bullish": 4,
+    "bearish": 1,
     "contested": 12,
     "total": 17,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
