@@ -1,5 +1,50 @@
 [
   {
+    "fetched_at": "2026-12-05T23:46:44.966Z",
+    "source": "live",
+    "regime": "RISK-OFF — flows, price and news mostly agree downward",
+    "regimeScore": -18.5,
+    "profile": "Balanced",
+    "signals": [
+      {
+        "asset": "BTC",
+        "direction": "REDUCE",
+        "strength": -60.3,
+        "capPct": 3
+      },
+      {
+        "asset": "ETH",
+        "direction": "WAIT",
+        "strength": -10.4,
+        "capPct": 0
+      },
+      {
+        "asset": "DOGE",
+        "direction": "WAIT",
+        "strength": -10.3,
+        "capPct": 0
+      },
+      {
+        "asset": "SOL",
+        "direction": "WAIT",
+        "strength": -10.1,
+        "capPct": 0
+      },
+      {
+        "asset": "BNB",
+        "direction": "WAIT",
+        "strength": -10.1,
+        "capPct": 0
+      },
+      {
+        "asset": "XRP",
+        "direction": "WAIT",
+        "strength": -10,
+        "capPct": 0
+      }
+    ]
+  },
+  {
     "fetched_at": "2026-12-05T15:08:36.074Z",
     "source": "live",
     "regime": "NEUTRAL — no confirmed market edge",

@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-05T15:08:36.074Z",
-  "fetch_commit": "a02c072",
+  "fetched_at": "2026-12-05T23:46:44.966Z",
+  "fetch_commit": "19b9dc4",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-05T15:08:21.401Z",
+      "fetched_at": "2026-12-05T23:46:31.830Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-05T15:08:34.727Z",
+      "fetched_at": "2026-12-05T23:46:43.734Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-05T15:08:36.074Z",
+      "fetched_at": "2026-12-05T23:46:44.965Z",
       "error": null
     }
   },
@@ -29,14 +29,14 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 42814.94,
-      "change_pct_24h": -0.166,
-      "turnover_24h": 115019938925,
-      "turnover_rate": 0.13364225,
-      "high_24h": 51464.01,
+      "price": 42934.5,
+      "change_pct_24h": -0.0543,
+      "turnover_24h": 90460003554,
+      "turnover_rate": 0.1047186,
+      "high_24h": 45937.5,
       "low_24h": 40832.87,
-      "marketcap": 860655507335.8434,
-      "fdv": 860655507335.8434,
+      "marketcap": 863838919912.5,
+      "fdv": 863838919912.5,
       "marketcap_rank": 1,
       "ath": 126199.63,
       "down_from_ath": 0.66,
@@ -47,91 +47,91 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1307.3,
-      "change_pct_24h": -0.1623,
-      "turnover_24h": 42858321047,
-      "turnover_rate": 0.26835241,
-      "high_24h": 1567.7,
+      "price": 1325,
+      "change_pct_24h": -0.0696,
+      "turnover_24h": 36794549331,
+      "turnover_rate": 0.22710195,
+      "high_24h": 1432.97,
       "low_24h": 1243.2,
-      "marketcap": 159709097376.03168,
-      "fdv": 159709097376.03168,
+      "marketcap": 162017757725,
+      "fdv": 162017757725,
       "marketcap_rank": 3,
       "ath": 4956.78,
-      "down_from_ath": 0.74,
+      "down_from_ath": 0.73,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.05
+      "up_from_cycle_low": 0.07
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 55.26,
-      "change_pct_24h": -0.1451,
-      "turnover_24h": 9916418417,
-      "turnover_rate": 0.30285832,
-      "high_24h": 64.81,
-      "low_24h": 52,
-      "marketcap": 32742763459.121647,
-      "fdv": 35263254153.53625,
+      "price": 56.38,
+      "change_pct_24h": -0.0224,
+      "turnover_24h": 7609280566,
+      "turnover_rate": 0.22757368,
+      "high_24h": 58.21,
+      "low_24h": 53.02,
+      "marketcap": 33436558621.44,
+      "fdv": 36013912250.04,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.81,
       "cycle_low": 52,
-      "up_from_cycle_low": 0.06
+      "up_from_cycle_low": 0.08
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 418.68,
-      "change_pct_24h": -0.1658,
-      "turnover_24h": 2444598793,
-      "turnover_rate": 0.04443875,
-      "high_24h": 502.39,
-      "low_24h": 398.65,
-      "marketcap": 55010522731.076866,
-      "fdv": 55010522731.076866,
+      "price": 423.54,
+      "change_pct_24h": -0.0135,
+      "turnover_24h": 1847509120,
+      "turnover_rate": 0.0331693,
+      "high_24h": 447.72,
+      "low_24h": 403.96,
+      "marketcap": 55699364214,
+      "fdv": 55699364214,
       "marketcap_rank": 5,
       "ath": 1375.11,
-      "down_from_ath": 0.7,
+      "down_from_ath": 0.69,
       "cycle_low": 398.65,
-      "up_from_cycle_low": 0.05
+      "up_from_cycle_low": 0.06
     },
     {
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.719,
-      "change_pct_24h": -0.1135,
-      "turnover_24h": 5437921662,
-      "turnover_rate": 0.11918157,
-      "high_24h": 0.8132,
-      "low_24h": 0.6461,
-      "marketcap": 45627201797.52652,
-      "fdv": 71824718024.10936,
+      "price": 0.734,
+      "change_pct_24h": 0.0005,
+      "turnover_24h": 3950616287,
+      "turnover_rate": 0.08473864,
+      "high_24h": 0.7641,
+      "low_24h": 0.6996,
+      "marketcap": 46621189503.502,
+      "fdv": 73389418112.84,
       "marketcap_rank": 6,
       "ath": 3.6607,
       "down_from_ath": 0.8,
       "cycle_low": 0.6461,
-      "up_from_cycle_low": 0.11
+      "up_from_cycle_low": 0.14
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04307,
-      "change_pct_24h": -0.222,
-      "turnover_24h": 1531993015,
-      "turnover_rate": 0.22672277,
-      "high_24h": 0.05544,
+      "price": 0.04438,
+      "change_pct_24h": -0.0521,
+      "turnover_24h": 1281254868,
+      "turnover_rate": 0.18385232,
+      "high_24h": 0.04719,
       "low_24h": 0.04156,
-      "marketcap": 6757120329.782743,
-      "fdv": 6757242107.81779,
-      "marketcap_rank": 14,
+      "marketcap": 6968935164.28242,
+      "fdv": 6969260469.68242,
+      "marketcap_rank": 13,
       "ath": 0.73995,
       "down_from_ath": 0.94,
       "cycle_low": 0.04156,
-      "up_from_cycle_low": 0.04
+      "up_from_cycle_low": 0.07
     }
   ],
   "etf": [
@@ -236,152 +236,152 @@
   ],
   "news": [
     {
-      "id": "2129230885378035712",
-      "title": "Apple's first Product(RED) collection in years has left some fans wanting more",
-      "source_link": "https://sosovalue.com/research/2129230885378035712?from=888001",
-      "original_link": "https://twitter.com/business/status/2129230598749208932",
-      "release_time": 1796483108000
+      "id": "2129360827440926720",
+      "title": "Data: 5,359 BTC transferred from an unknown wallet to an unknown new wallet, worth approximately $229 million",
+      "source_link": "https://sosovalue.com/research/2129360827440926720?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a24896-6ada-717c-9cbc-8f4d2b6aea95",
+      "release_time": 1796514132000
     },
     {
-      "id": "2129229607222611968",
-      "title": "They talk, remember, cuddle and never reject you. AI is turning sex dolls into romantic companions — and raising questions about whether humans can compete.",
-      "source_link": "https://sosovalue.com/research/2129229607222611968?from=888001",
-      "original_link": "https://twitter.com/business/status/2129229386343735795",
-      "release_time": 1796482819000
-    },
-    {
-      "id": "2129229442705231872",
-      "title": "A miner who mined in late 2009 and early 2010 has cumulatively activated and transferred 8,850 BTC",
-      "source_link": "https://sosovalue.com/research/2129229442705231872?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a246b8-7346-76f6-92a4-d604b4789ffc",
-      "release_time": 1796482810000
-    },
-    {
-      "id": "2129229607309631488",
-      "title": "On this episode of the Power On podcast, Meta Chief Design Officer Alan Dye joins @markgurman  to discuss the Muse Charm designed around a very personalized AI agent. Listen at",
-      "source_link": "https://sosovalue.com/research/2129229607309631488?from=888001",
-      "original_link": "https://twitter.com/business/status/2129229341678501949",
-      "release_time": 1796482808000
-    },
-    {
-      "id": "2129228505012985856",
-      "title": "Embers: Early Bitcoin miners have collectively transferred 8,850 BTC",
-      "source_link": "https://sosovalue.com/research/2129228505012985856?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_148490.html",
-      "release_time": 1796482603000
-    },
-    {
-      "id": "2129228731207606272",
-      "title": "Data: Miners who mined between the end of 2009 and early 2010 collectively activated and transferred 8,850 BTC",
-      "source_link": "https://sosovalue.com/research/2129228731207606272?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2310615",
-      "release_time": 1796482545000
-    },
-    {
-      "id": "2129230602630553600",
-      "title": "A total of 8,850 BTC were activated and transferred, and miners who mined between the end of 2009 and the beginning of 2010 transferred assets worth about $378 million\n",
-      "source_link": "https://sosovalue.com/research/2129230602630553600?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/543235",
-      "release_time": 1796482522000
-    },
-    {
-      "id": "2129229480059703296",
+      "id": "2129361274200350720",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129229480059703296?from=888001",
-      "original_link": "https://twitter.com/DyorNetCrypto/status/2129227742189093350",
-      "release_time": 1796482427000
+      "source_link": "https://sosovalue.com/research/2129361274200350720?from=888001",
+      "original_link": "https://twitter.com/DCinvestor/status/2129360457186377931",
+      "release_time": 1796514069000
     },
     {
-      "id": "2129229343848620032",
+      "id": "2129361570340245504",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129229343848620032?from=888001",
-      "original_link": "https://twitter.com/ryandcrypto/status/2129227726683045970",
-      "release_time": 1796482423000
+      "source_link": "https://sosovalue.com/research/2129361570340245504?from=888001",
+      "original_link": "https://twitter.com/whale_alert/status/2129360441142882579",
+      "release_time": 1796514065000
     },
     {
-      "id": "2129229344658120704",
+      "id": "2129361560528326656",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129229344658120704?from=888001",
-      "original_link": "https://twitter.com/NintendoDoomed/status/2129227449947099538",
-      "release_time": 1796482357000
+      "source_link": "https://sosovalue.com/research/2129361560528326656?from=888001",
+      "original_link": "https://twitter.com/whale_alert/status/2129360373539065936",
+      "release_time": 1796514049000
     },
     {
-      "id": "2129227004015251456",
-      "title": "Bitcoin's quantum-resistant upgrade sparks potential divisions: freezing dormant coins will become a central controversy",
-      "source_link": "https://sosovalue.com/research/2129227004015251456?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_148489.html",
-      "release_time": 1796482245000
-    },
-    {
-      "id": "2129227390967713792",
+      "id": "2129360307769413632",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129227390967713792?from=888001",
-      "original_link": "https://twitter.com/gumsays/status/2129226942146818554",
-      "release_time": 1796482236000
+      "source_link": "https://sosovalue.com/research/2129360307769413632?from=888001",
+      "original_link": "https://twitter.com/kernel1983/status/2129359790379782374",
+      "release_time": 1796513910000
     },
     {
-      "id": "2129227090945335296",
-      "title": "Canada is in discussions with liquefied natural gas developer Western LNG and Indigenous groups about a financial package for a proposed pipeline to a new west coast export facility, according to people familiar with the matter",
-      "source_link": "https://sosovalue.com/research/2129227090945335296?from=888001",
-      "original_link": "https://twitter.com/business/status/2129226824689328303",
-      "release_time": 1796482208000
-    },
-    {
-      "id": "2129229371690409984",
+      "id": "2129360296810078208",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129229371690409984?from=888001",
-      "original_link": "https://twitter.com/gajria/status/2129226815038504969",
-      "release_time": 1796482206000
+      "source_link": "https://sosovalue.com/research/2129360296810078208?from=888001",
+      "original_link": "https://twitter.com/hantengri/status/2129359036118397388",
+      "release_time": 1796513730000
     },
     {
-      "id": "2129229380045463552",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2129229380045463552?from=888001",
-      "original_link": "https://twitter.com/econoar/status/2129226735610937756",
-      "release_time": 1796482187000
+      "id": "2129359224200335360",
+      "title": "Australia’s Victoria has launched a review of a contentious A$34.5 billion ($22.7 billion) Melbourne rail project that was a cornerstone of the Labor administration ousted in last weekend’s state election",
+      "source_link": "https://sosovalue.com/research/2129359224200335360?from=888001",
+      "original_link": "https://twitter.com/business/status/2129358941729571252",
+      "release_time": 1796513707000
     },
     {
-      "id": "2129227446379044864",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2129227446379044864?from=888001",
-      "original_link": "https://twitter.com/QuintenFrancois/status/2129226650852475371",
-      "release_time": 1796482167000
+      "id": "2129358388847415296",
+      "title": "Spot Bitcoin ETF net outflow exceeded $1.25 billion over the past 48 hours",
+      "source_link": "https://sosovalue.com/research/2129358388847415296?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2310644",
+      "release_time": 1796513569000
     },
     {
-      "id": "2129229357488496640",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2129229357488496640?from=888001",
-      "original_link": "https://twitter.com/CoWSwap/status/2129226537404604486",
-      "release_time": 1796482140000
+      "id": "2129356695606890496",
+      "title": "Australian Treasurer Jim Chalmers said his upcoming budget update will include about half a dozen savings measures worth more than A$1 billion ($660 million) each",
+      "source_link": "https://sosovalue.com/research/2129356695606890496?from=888001",
+      "original_link": "https://twitter.com/business/status/2129356426552213844",
+      "release_time": 1796513108000
     },
     {
-      "id": "2129230689721081856",
+      "id": "2129357679652462592",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129230689721081856?from=888001",
-      "original_link": "https://twitter.com/DreadBong0/status/2129226483306520620",
-      "release_time": 1796482127000
+      "source_link": "https://sosovalue.com/research/2129357679652462592?from=888001",
+      "original_link": "https://twitter.com/Jackkk/status/2129356338799288764",
+      "release_time": 1796513087000
     },
     {
-      "id": "2129227439732133888",
+      "id": "2129357221894131712",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129227439732133888?from=888001",
-      "original_link": "https://twitter.com/BTCdayu/status/2129226473219477975",
-      "release_time": 1796482124000
+      "source_link": "https://sosovalue.com/research/2129357221894131712?from=888001",
+      "original_link": "https://twitter.com/DeeZe/status/2129356295685718379",
+      "release_time": 1796513077000
     },
     {
-      "id": "2129229382469771264",
+      "id": "2129357222029791232",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129229382469771264?from=888001",
-      "original_link": "https://twitter.com/DeFi_Made_Here/status/2129226368223461836",
-      "release_time": 1796482099000
+      "source_link": "https://sosovalue.com/research/2129357222029791232?from=888001",
+      "original_link": "https://twitter.com/DeeZe/status/2129356170490175791",
+      "release_time": 1796513047000
+    },
+    {
+      "id": "2129356986090360832",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2129356986090360832?from=888001",
+      "original_link": "https://twitter.com/whale_alert/status/2129355450600583469",
+      "release_time": 1796512875000
+    },
+    {
+      "id": "2129355423574089728",
+      "title": "The US military needs $45 billion in additional funding to replenish and build up a dwindling munitions stockpile, a senior Pentagon official said Saturday, as Congress wrestles over the size and scope of a supplemental spending package",
+      "source_link": "https://sosovalue.com/research/2129355423574089728?from=888001",
+      "original_link": "https://twitter.com/business/status/2129355177291288997",
+      "release_time": 1796512810000
+    },
+    {
+      "id": "2129354687058247680",
+      "title": "Price Drop: BTC is now at $42,927.7",
+      "source_link": "https://sosovalue.com/research/2129354687058247680?from=888001",
+      "original_link": "https://sosovalue.com/coins/bitcoin",
+      "release_time": 1796512693566
+    },
+    {
+      "id": "2129354651966640128",
+      "title": "Price Drop: ZEC is now at $833.52",
+      "source_link": "https://sosovalue.com/research/2129354651966640128?from=888001",
+      "original_link": "https://sosovalue.com/coins/zcash",
+      "release_time": 1796512685198
+    },
+    {
+      "id": "2129355252991365120",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2129355252991365120?from=888001",
+      "original_link": "https://twitter.com/CookerFlips/status/2129354617024835972",
+      "release_time": 1796512676000
+    },
+    {
+      "id": "2129357814599999488",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2129357814599999488?from=888001",
+      "original_link": "https://twitter.com/catmoneyz/status/2129354504277737539",
+      "release_time": 1796512649000
+    },
+    {
+      "id": "2129357815602438144",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2129357815602438144?from=888001",
+      "original_link": "https://twitter.com/abbaskhan/status/2129354486317728124",
+      "release_time": 1796512645000
+    },
+    {
+      "id": "2129354174388723712",
+      "title": "“It's like a pinball machine. It could go anywhere,” former US Ambassador to the European Union Gordon Sondland tells @davidgura about where the Nvidia investigations may go. “This really isn't about sex or money. This is about national security.”",
+      "source_link": "https://sosovalue.com/research/2129354174388723712?from=888001",
+      "original_link": "https://twitter.com/business/status/2129353908438860020",
+      "release_time": 1796512507000
     }
   ],
   "news_sentiment": {
-    "score": 0,
-    "bullish": 0,
-    "bearish": 0,
-    "contested": 9,
-    "total": 9,
+    "score": -0.5,
+    "bullish": 1,
+    "bearish": 3,
+    "contested": 4,
+    "total": 8,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
