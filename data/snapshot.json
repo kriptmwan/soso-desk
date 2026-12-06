@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-06T05:36:05.141Z",
-  "fetch_commit": "a88c8aa",
+  "fetched_at": "2026-12-06T15:09:21.739Z",
+  "fetch_commit": "39ed009",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-06T05:35:51.807Z",
+      "fetched_at": "2026-12-06T15:09:08.226Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-06T05:36:03.826Z",
+      "fetched_at": "2026-12-06T15:09:20.441Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-06T05:36:05.141Z",
+      "fetched_at": "2026-12-06T15:09:21.738Z",
       "error": null
     }
   },
@@ -29,109 +29,109 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 43955.77,
-      "change_pct_24h": -0.0228,
-      "turnover_24h": 71950941052,
-      "turnover_rate": 0.08142298,
-      "high_24h": 45427.81,
-      "low_24h": 40832.87,
-      "marketcap": 883668673639.1276,
-      "fdv": 883668673639.1276,
+      "price": 46013.1,
+      "change_pct_24h": 0.0793,
+      "turnover_24h": 54080212177,
+      "turnover_rate": 0.0584609,
+      "high_24h": 47314.31,
+      "low_24h": 41987.84,
+      "marketcap": 925066344544.1956,
+      "fdv": 925066344544.1956,
       "marketcap_rank": 1,
       "ath": 126199.63,
-      "down_from_ath": 0.65,
+      "down_from_ath": 0.64,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.08
+      "up_from_cycle_low": 0.13
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1386.83,
-      "change_pct_24h": -0.0156,
-      "turnover_24h": 32090098544,
-      "turnover_rate": 0.18938599,
-      "high_24h": 1424.1,
-      "low_24h": 1243.2,
-      "marketcap": 169442830113.88287,
-      "fdv": 169442830113.88287,
-      "marketcap_rank": 3,
+      "price": 1426.13,
+      "change_pct_24h": 0.0952,
+      "turnover_24h": 21281686790,
+      "turnover_rate": 0.12213191,
+      "high_24h": 1454.21,
+      "low_24h": 1273.13,
+      "marketcap": 174251650839.0639,
+      "fdv": 174251650839.0639,
+      "marketcap_rank": 2,
       "ath": 4956.78,
-      "down_from_ath": 0.72,
+      "down_from_ath": 0.71,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.12
+      "up_from_cycle_low": 0.15
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 58.76,
-      "change_pct_24h": 0.0196,
-      "turnover_24h": 6714452600,
-      "turnover_rate": 0.1928347,
-      "high_24h": 59.8,
-      "low_24h": 53.02,
-      "marketcap": 34819732896.32902,
-      "fdv": 37503703208.29785,
+      "price": 61.13,
+      "change_pct_24h": 0.1135,
+      "turnover_24h": 5134178522,
+      "turnover_rate": 0.14172785,
+      "high_24h": 62.14,
+      "low_24h": 53.77,
+      "marketcap": 36225615513.10277,
+      "fdv": 39017954049.99956,
       "marketcap_rank": 7,
       "ath": 295.83,
-      "down_from_ath": 0.8,
+      "down_from_ath": 0.79,
       "cycle_low": 52,
-      "up_from_cycle_low": 0.13
+      "up_from_cycle_low": 0.18
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 437.53,
-      "change_pct_24h": -0.0088,
-      "turnover_24h": 1457255580,
-      "turnover_rate": 0.0253469,
-      "high_24h": 447.72,
-      "low_24h": 403.96,
-      "marketcap": 57492450339.91607,
-      "fdv": 57492450339.91607,
+      "price": 453.44,
+      "change_pct_24h": 0.0879,
+      "turnover_24h": 979267114,
+      "turnover_rate": 0.01643466,
+      "high_24h": 462.55,
+      "low_24h": 409.55,
+      "marketcap": 59585495476.07649,
+      "fdv": 59585495476.07649,
       "marketcap_rank": 5,
       "ath": 1375.11,
-      "down_from_ath": 0.68,
+      "down_from_ath": 0.67,
       "cycle_low": 398.65,
-      "up_from_cycle_low": 0.1
+      "up_from_cycle_low": 0.14
     },
     {
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7404,
-      "change_pct_24h": -0.0023,
-      "turnover_24h": 3196827390,
-      "turnover_rate": 0.06803279,
-      "high_24h": 0.7641,
-      "low_24h": 0.6996,
-      "marketcap": 46989509299.02134,
-      "fdv": 73969214033.1173,
+      "price": 0.7705,
+      "change_pct_24h": 0.0746,
+      "turnover_24h": 2431244576,
+      "turnover_rate": 0.04971686,
+      "high_24h": 0.7838,
+      "low_24h": 0.7061,
+      "marketcap": 48901813267.58473,
+      "fdv": 76979494916.17369,
       "marketcap_rank": 6,
       "ath": 3.6607,
-      "down_from_ath": 0.8,
+      "down_from_ath": 0.79,
       "cycle_low": 0.6461,
-      "up_from_cycle_low": 0.15
+      "up_from_cycle_low": 0.19
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04544,
-      "change_pct_24h": -0.0264,
-      "turnover_24h": 969843266,
-      "turnover_rate": 0.1360234,
-      "high_24h": 0.04686,
-      "low_24h": 0.04156,
-      "marketcap": 7129973528.082492,
-      "fdv": 7130076139.094639,
+      "price": 0.04822,
+      "change_pct_24h": 0.1235,
+      "turnover_24h": 742555029,
+      "turnover_rate": 0.09813728,
+      "high_24h": 0.0492,
+      "low_24h": 0.04173,
+      "marketcap": 7566492761.437882,
+      "fdv": 7566872923.906461,
       "marketcap_rank": 13,
       "ath": 0.73995,
-      "down_from_ath": 0.94,
+      "down_from_ath": 0.93,
       "cycle_low": 0.04156,
-      "up_from_cycle_low": 0.09
+      "up_from_cycle_low": 0.16
     }
   ],
   "etf": [
@@ -187,6 +187,7 @@
       "cum_inflow": -5530639881,
       "net_assets": 1046121795,
       "mkt_price": 12.26,
+      "prem_dsc": null,
       "value_traded": 51923974,
       "volume": "4241199"
     },
@@ -200,6 +201,7 @@
       "cum_inflow": 389657332.09,
       "net_assets": 164753423.01000002,
       "mkt_price": 10.96,
+      "prem_dsc": null,
       "value_traded": 13455204,
       "volume": "1225176"
     },
@@ -234,152 +236,152 @@
   ],
   "news": [
     {
-      "id": "2129448678843846656",
-      "title": "Author of Rich Dad Poor Dad: Liquidation does not amount to rejecting cryptocurrencies; some loopholes, defects, and technical challenges currently need to be overcome",
-      "source_link": "https://sosovalue.com/research/2129448678843846656?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a249d6-0596-74a8-998d-aaf0606b6571",
-      "release_time": 1796535076000
-    },
-    {
-      "id": "2129448312706654208",
-      "title": "Planet Noon Briefing\n",
-      "source_link": "https://sosovalue.com/research/2129448312706654208?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/543382",
-      "release_time": 1796535000000
-    },
-    {
-      "id": "2129448321908957184",
-      "title": "Hanba Dragon King: has converted most of his U.S. stock positions into selling BTC put options, expecting BTC to enter a range-bound market in the medium term\n",
-      "source_link": "https://sosovalue.com/research/2129448321908957184?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/543384",
-      "release_time": 1796534870000
-    },
-    {
-      "id": "2129448290116132864",
+      "id": "2129593811833151488",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129448290116132864?from=888001",
-      "original_link": "https://twitter.com/CredibleCrypto/status/2129447449643069822",
-      "release_time": 1796534809000
+      "source_link": "https://sosovalue.com/research/2129593811833151488?from=888001",
+      "original_link": "https://twitter.com/fede_intern/status/2129593133390553412",
+      "release_time": 1796569543000
     },
     {
-      "id": "2129446761972862976",
-      "title": "Yale and New York University professors demonstrate quantum-resistant Bitcoin transactions: signing takes about 20 seconds on an ordinary laptop, no blockchain changes needed",
-      "source_link": "https://sosovalue.com/research/2129446761972862976?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a249cf-15e2-722d-8ab4-3594ea74f26c",
-      "release_time": 1796534623000
+      "id": "2129593265298563072",
+      "title": "Apple needs to rethink the iPhone’s software for the AI era, not replace the iPhone itself, @MarkGurman explains in this week’s Power On.",
+      "source_link": "https://sosovalue.com/research/2129593265298563072?from=888001",
+      "original_link": "https://twitter.com/business/status/2129592990909755784",
+      "release_time": 1796569509000
     },
     {
-      "id": "2129445838490918912",
+      "id": "2129592715178905600",
+      "title": "Analysis: Large-scale BTC sell-offs resulting in significant losses are being absorbed by multiple parties, with wallets of various sizes all buying in.",
+      "source_link": "https://sosovalue.com/research/2129592715178905600?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_148594.html",
+      "release_time": 1796569435000
+    },
+    {
+      "id": "2129592781753651200",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129445838490918912?from=888001",
-      "original_link": "https://twitter.com/chainyoda/status/2129444883052314962",
-      "release_time": 1796534197000
+      "source_link": "https://sosovalue.com/research/2129592781753651200?from=888001",
+      "original_link": "https://twitter.com/veH0rny/status/2129592283938926972",
+      "release_time": 1796569341000
     },
     {
-      "id": "2129448466058797056",
+      "id": "2129591903223504896",
+      "title": "Linea responds to BN254 security risk: no exploit has been discovered yet, users need not take any action",
+      "source_link": "https://sosovalue.com/research/2129591903223504896?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_148593.html",
+      "release_time": 1796569243000
+    },
+    {
+      "id": "2129591753601159168",
+      "title": "Linea: has started migrating to an RISC-V proving system, BN254 risk will not by itself cause forged proofs to complete state updates\n",
+      "source_link": "https://sosovalue.com/research/2129591753601159168?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/543489",
+      "release_time": 1796569154000
+    },
+    {
+      "id": "2129591397643161600",
+      "title": "Binance transferred 66,000 BTC to a new wallet",
+      "source_link": "https://sosovalue.com/research/2129591397643161600?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_148592.html",
+      "release_time": 1796569120000
+    },
+    {
+      "id": "2129590931218337792",
+      "title": "Data: Binance transferred 66 thousand BTC to a new wallet in a single transaction, equivalent to approximately $3.05 billion",
+      "source_link": "https://sosovalue.com/research/2129590931218337792?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2310770",
+      "release_time": 1796569016000
+    },
+    {
+      "id": "2129591760013189120",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129448466058797056?from=888001",
-      "original_link": "https://twitter.com/QuintenFrancois/status/2129444724964807071",
-      "release_time": 1796534160000
+      "source_link": "https://sosovalue.com/research/2129591760013189120?from=888001",
+      "original_link": "https://twitter.com/Polymarket/status/2129590843552002342",
+      "release_time": 1796568997000
     },
     {
-      "id": "2129445871688835072",
+      "id": "2129590721842876416",
+      "title": "The US Department of Justice has no evidence that Nvidia or its CEO Jensen Huang committed any crimes, Attorney General Todd Blanche said on ABC’s This Week.",
+      "source_link": "https://sosovalue.com/research/2129590721842876416?from=888001",
+      "original_link": "https://twitter.com/business/status/2129590473052340604",
+      "release_time": 1796568909000
+    },
+    {
+      "id": "2129590347891314688",
+      "title": "ARK Invest: Bitcoin emits a key bottoming signal, potentially poised to resume its upward trend",
+      "source_link": "https://sosovalue.com/research/2129590347891314688?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2310769",
+      "release_time": 1796568878000
+    },
+    {
+      "id": "2129590485699747840",
+      "title": "$3.05 billion, Binance transferred 66,000 BTC in a single transaction to a new wallet\n",
+      "source_link": "https://sosovalue.com/research/2129590485699747840?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/543487",
+      "release_time": 1796568770000
+    },
+    {
+      "id": "2129591724692955136",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129445871688835072?from=888001",
-      "original_link": "https://twitter.com/QuintenFrancois/status/2129444725308735594",
-      "release_time": 1796534160000
+      "source_link": "https://sosovalue.com/research/2129591724692955136?from=888001",
+      "original_link": "https://twitter.com/EliBenSasson/status/2129589779117551828",
+      "release_time": 1796568743000
     },
     {
-      "id": "2129448476917850112",
+      "id": "2129589878163202048",
+      "title": "Data: 350 million USDC transferred from Aave to Poloniex",
+      "source_link": "https://sosovalue.com/research/2129589878163202048?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a24bd7-bb25-7499-b417-2d0a5cb05725",
+      "release_time": 1796568742000
+    },
+    {
+      "id": "2129589750995718144",
+      "title": "U.S. tech giants establish 'war rooms' to rehearse congressional questioning",
+      "source_link": "https://sosovalue.com/research/2129589750995718144?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_148591.html",
+      "release_time": 1796568730000
+    },
+    {
+      "id": "2129589812481462272",
+      "title": "Nasdaq will start 23-hour trading from tomorrow, overlapping with A-share trading hours for 3.5 hours",
+      "source_link": "https://sosovalue.com/research/2129589812481462272?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a24bd7-7efc-74e9-81d2-1355ec64efcd",
+      "release_time": 1796568727000
+    },
+    {
+      "id": "2129591748881506304",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129448476917850112?from=888001",
-      "original_link": "https://twitter.com/whale_alert/status/2129444621637820859",
-      "release_time": 1796534135000
+      "source_link": "https://sosovalue.com/research/2129591748881506304?from=888001",
+      "original_link": "https://twitter.com/splinter0n/status/2129589240321466843",
+      "release_time": 1796568615000
     },
     {
-      "id": "2129448476091572224",
+      "id": "2129589481905950720",
+      "title": "Ukraine and the IMF have reached a deal on a new tranche of its loan as Kyiv attempts to secure more foreign funding to meet its growing wartime needs",
+      "source_link": "https://sosovalue.com/research/2129589481905950720?from=888001",
+      "original_link": "https://twitter.com/business/status/2129589221446807906",
+      "release_time": 1796568610000
+    },
+    {
+      "id": "2129588812525834240",
+      "title": "Grayscale: mainstream blockchains such as BTC and ETH will roll out post-quantum upgrades, and the current pullback provides an entry opportunity for long-term investors",
+      "source_link": "https://sosovalue.com/research/2129588812525834240?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_148590.html",
+      "release_time": 1796568504000
+    },
+    {
+      "id": "2129591757593075713",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129448476091572224?from=888001",
-      "original_link": "https://twitter.com/whale_alert/status/2129444616378200390",
-      "release_time": 1796534134000
-    },
-    {
-      "id": "2129446172625952768",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2129446172625952768?from=888001",
-      "original_link": "https://twitter.com/EyeOnChain/status/2129444561273618882",
-      "release_time": 1796534121000
-    },
-    {
-      "id": "2129448838354669568",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2129448838354669568?from=888001",
-      "original_link": "https://twitter.com/Cryptotea/status/2129444250341486883",
-      "release_time": 1796534047000
-    },
-    {
-      "id": "2129444814716899328",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2129444814716899328?from=888001",
-      "original_link": "https://twitter.com/chainyoda/status/2129444185996656688",
-      "release_time": 1796534031000
-    },
-    {
-      "id": "2129448390888480768",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2129448390888480768?from=888001",
-      "original_link": "https://twitter.com/EyeOnChain/status/2129443869997637802",
-      "release_time": 1796533956000
-    },
-    {
-      "id": "2129448494764613632",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2129448494764613632?from=888001",
-      "original_link": "https://twitter.com/CryptoCurb/status/2129443527453016270",
-      "release_time": 1796533874000
-    },
-    {
-      "id": "2129448494693310464",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2129448494693310464?from=888001",
-      "original_link": "https://twitter.com/_FORAB/status/2129443485346583011",
-      "release_time": 1796533864000
-    },
-    {
-      "id": "2129448328443682816",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2129448328443682816?from=888001",
-      "original_link": "https://twitter.com/hotornot_dapp/status/2129443231624736859",
-      "release_time": 1796533804000
-    },
-    {
-      "id": "2129443255131004928",
-      "title": "UXLINK hacker lost over $17.6 million in the past three days due to going long on ETH.",
-      "source_link": "https://sosovalue.com/research/2129443255131004928?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a249c2-336e-7785-85d2-e62a9ddefb75",
-      "release_time": 1796533780000
-    },
-    {
-      "id": "2129448408156430336",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2129448408156430336?from=888001",
-      "original_link": "https://twitter.com/EyeOnChain/status/2129443064867360851",
-      "release_time": 1796533764000
-    },
-    {
-      "id": "2129448498698870784",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2129448498698870784?from=888001",
-      "original_link": "https://twitter.com/epr510/status/2129442675984302404",
-      "release_time": 1796533671000
+      "source_link": "https://sosovalue.com/research/2129591757593075713?from=888001",
+      "original_link": "https://twitter.com/ericonomic/status/2129588713151967332",
+      "release_time": 1796568489000
     }
   ],
   "news_sentiment": {
     "score": -1,
     "bullish": 0,
-    "bearish": 3,
-    "contested": 2,
-    "total": 5,
+    "bearish": 2,
+    "contested": 12,
+    "total": 14,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
