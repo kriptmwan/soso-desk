@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-06T23:52:28.768Z",
-  "fetch_commit": "399cd9b",
+  "fetched_at": "2026-12-07T05:59:07.655Z",
+  "fetch_commit": "5d6f2c5",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-06T23:52:15.511Z",
+      "fetched_at": "2026-12-07T05:57:15.486Z",
       "error": null
     },
     "etf": {
-      "status": "ok",
+      "status": "partial",
       "source": "live",
-      "fetched_at": "2026-12-06T23:52:27.517Z",
-      "error": null
+      "fetched_at": "2026-12-07T05:59:06.349Z",
+      "error": "IBIT: network error on /etfs/IBIT/market-snapshot: The operation was aborted due to timeout; FBTC: network error on /etfs/FBTC/market-snapshot: The operation was aborted due to timeout; ARKB: network error on /etfs/ARKB/market-snapshot: The operation was aborted due to timeout; BSOL: network error on /etfs/BSOL/market-snapshot: The operation was aborted due to timeout; GSOL: network error on /etfs/GSOL/market-snapshot: The operation was aborted due to timeout"
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-06T23:52:28.768Z",
+      "fetched_at": "2026-12-07T05:59:07.654Z",
       "error": null
     }
   },
@@ -29,50 +29,50 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 46465.5,
-      "change_pct_24h": 0.0838,
-      "turnover_24h": 45716747329,
-      "turnover_rate": 0.04893278,
-      "high_24h": 47314.31,
-      "low_24h": 42938.99,
-      "marketcap": 934276571308.4434,
-      "fdv": 934276571308.4434,
+      "price": 47753.9,
+      "change_pct_24h": 0.0863,
+      "turnover_24h": 47083497510,
+      "turnover_rate": 0.04900422,
+      "high_24h": 48000,
+      "low_24h": 43420,
+      "marketcap": 960804886457.5,
+      "fdv": 960804886457.5,
       "marketcap_rank": 1,
       "ath": 126199.63,
-      "down_from_ath": 0.63,
+      "down_from_ath": 0.62,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.14
+      "up_from_cycle_low": 0.17
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1434.05,
-      "change_pct_24h": 0.0812,
-      "turnover_24h": 15887557390,
-      "turnover_rate": 0.09066123,
-      "high_24h": 1464.74,
-      "low_24h": 1326.51,
-      "marketcap": 175240924409.2541,
-      "fdv": 175240924409.2541,
+      "price": 1483.94,
+      "change_pct_24h": 0.0704,
+      "turnover_24h": 15593025277,
+      "turnover_rate": 0.08593119,
+      "high_24h": 1495.27,
+      "low_24h": 1384.16,
+      "marketcap": 181459444900.12,
+      "fdv": 181459444900.12,
       "marketcap_rank": 2,
       "ath": 4956.78,
-      "down_from_ath": 0.71,
+      "down_from_ath": 0.7,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.15
+      "up_from_cycle_low": 0.19
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 61.26,
-      "change_pct_24h": 0.0864,
-      "turnover_24h": 4527667326,
-      "turnover_rate": 0.12469312,
+      "price": 61.37,
+      "change_pct_24h": 0.0448,
+      "turnover_24h": 4118450455,
+      "turnover_rate": 0.11302365,
       "high_24h": 63,
-      "low_24h": 56.43,
-      "marketcap": 36310483437.76868,
-      "fdv": 39109461266.71145,
+      "low_24h": 58.35,
+      "marketcap": 36438839289.39,
+      "fdv": 39205086700.2,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.79,
@@ -83,97 +83,58 @@
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 458.45,
-      "change_pct_24h": 0.0825,
-      "turnover_24h": 821424895,
-      "turnover_rate": 0.01363332,
-      "high_24h": 465.31,
-      "low_24h": 424.1,
-      "marketcap": 60251252635.495346,
-      "fdv": 60251252635.495346,
+      "price": 460.63,
+      "change_pct_24h": 0.0531,
+      "turnover_24h": 838103059,
+      "turnover_rate": 0.01383533,
+      "high_24h": 466.24,
+      "low_24h": 434.27,
+      "marketcap": 60577004949.53,
+      "fdv": 60577004949.53,
       "marketcap_rank": 5,
       "ath": 1375.11,
       "down_from_ath": 0.67,
       "cycle_low": 398.65,
-      "up_from_cycle_low": 0.15
+      "up_from_cycle_low": 0.16
     },
     {
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7694,
-      "change_pct_24h": 0.0477,
-      "turnover_24h": 2038342743,
-      "turnover_rate": 0.04173681,
-      "high_24h": 0.786,
-      "low_24h": 0.735,
-      "marketcap": 48838009838.68971,
-      "fdv": 76879057828.01537,
+      "price": 0.7816,
+      "change_pct_24h": 0.0549,
+      "turnover_24h": 2007040424,
+      "turnover_rate": 0.04042819,
+      "high_24h": 0.7875,
+      "low_24h": 0.7382,
+      "marketcap": 49644579994.4648,
+      "fdv": 78148731876.016,
       "marketcap_rank": 6,
       "ath": 3.6607,
       "down_from_ath": 0.79,
       "cycle_low": 0.6461,
-      "up_from_cycle_low": 0.19
+      "up_from_cycle_low": 0.21
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04905,
-      "change_pct_24h": 0.1045,
-      "turnover_24h": 619190947,
-      "turnover_rate": 0.080432,
-      "high_24h": 0.04992,
-      "low_24h": 0.04446,
-      "marketcap": 7698316292.126795,
-      "fdv": 7698330507.409318,
+      "price": 0.04964,
+      "change_pct_24h": 0.0924,
+      "turnover_24h": 624038897,
+      "turnover_rate": 0.08004637,
+      "high_24h": 0.05026,
+      "low_24h": 0.04541,
+      "marketcap": 7795967602.32076,
+      "fdv": 7796108579.92076,
       "marketcap_rank": 13,
       "ath": 0.73995,
       "down_from_ath": 0.93,
       "cycle_low": 0.04156,
-      "up_from_cycle_low": 0.18
+      "up_from_cycle_low": 0.19
     }
   ],
   "etf": [
-    {
-      "asset": "BTC",
-      "ticker": "IBIT",
-      "name": "iShares Bitcoin Trust",
-      "date": "2026-12-04",
-      "sponsor_fee": 0.0025,
-      "net_inflow": -528353760,
-      "cum_inflow": 59947794343.659996,
-      "net_assets": 34222914000,
-      "mkt_price": 27.55,
-      "value_traded": 4779418016,
-      "volume": "171874565"
-    },
-    {
-      "asset": "BTC",
-      "ticker": "FBTC",
-      "name": "Fidelity Wise Origin Bitcoin Fund",
-      "date": "2026-12-04",
-      "sponsor_fee": 0,
-      "net_inflow": 0,
-      "cum_inflow": 9697963555.6,
-      "net_assets": 7958287287.607039,
-      "mkt_price": 42.34,
-      "value_traded": 646048226,
-      "volume": "14996925"
-    },
-    {
-      "asset": "BTC",
-      "ticker": "ARKB",
-      "name": "ARK 21Shares Bitcoin ETF",
-      "date": "2026-12-04",
-      "sponsor_fee": 0.0021,
-      "net_inflow": 6719511.96,
-      "cum_inflow": 801059759.755,
-      "net_assets": 1282146877.32,
-      "mkt_price": 16.15,
-      "value_traded": 71274714,
-      "volume": "4339954"
-    },
     {
       "asset": "ETH",
       "ticker": "ETHE",
@@ -201,184 +162,156 @@
       "prem_dsc": null,
       "value_traded": 13455204,
       "volume": "1225176"
-    },
-    {
-      "asset": "SOL",
-      "ticker": "BSOL",
-      "name": "Bitwise Solana Staking ETF",
-      "date": "2026-12-04",
-      "sponsor_fee": 0.002,
-      "net_inflow": 0,
-      "cum_inflow": 1095629019.83,
-      "net_assets": 615313093.1999999,
-      "mkt_price": 8.64,
-      "prem_dsc": null,
-      "value_traded": 42385951,
-      "volume": "4867136"
-    },
-    {
-      "asset": "SOL",
-      "ticker": "GSOL",
-      "name": "Grayscale Solana Trust",
-      "date": "2026-12-04",
-      "sponsor_fee": 0.0035,
-      "net_inflow": 0,
-      "cum_inflow": 115663313.754,
-      "net_assets": 81428856.06400001,
-      "mkt_price": 4.7,
-      "prem_dsc": null,
-      "value_traded": 8697120,
-      "volume": "1842198"
     }
   ],
   "news": [
     {
-      "id": "2129725379243368448",
-      "title": "Warburg Pincus and the consortium have decided to no longer progress the proposal, according to a statement on Monday",
-      "source_link": "https://sosovalue.com/research/2129725379243368448?from=888001",
-      "original_link": "https://twitter.com/business/status/2129725111712281002",
-      "release_time": 1796601009000
+      "id": "2129816971790991360",
+      "title": "Bitcoin ETFs Suffer Second-Worst Weekly Outflow. Who Will Buy the Dip?",
+      "source_link": "https://sosovalue.com/research/2129816971790991360?from=888001",
+      "original_link": null,
+      "release_time": 1796622910826
     },
     {
-      "id": "2129724088501899264",
-      "title": "The US has rebuffed requests by Japan to build more Patriot missiles domestically, according to people familiar with the matter.",
-      "source_link": "https://sosovalue.com/research/2129724088501899264?from=888001",
-      "original_link": "https://twitter.com/business/status/2129723861423833316",
-      "release_time": 1796600711000
+      "id": "2129816769344520192",
+      "title": "Bitcoin ETFs Suffer Second-Worst Weekly Outflow. Who Will Buy the Dip?",
+      "source_link": "https://sosovalue.com/research/2129816769344520192?from=888001",
+      "original_link": null,
+      "release_time": 1796622862557
     },
     {
-      "id": "2129723658991525888",
+      "id": "2129816954610868224",
+      "title": "Anthropic CEO: Will not deviate from commitment, will continue to support five AI safety regulatory measures\n",
+      "source_link": "https://sosovalue.com/research/2129816954610868224?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/543672",
+      "release_time": 1796622715000
+    },
+    {
+      "id": "2129815994405720064",
+      "title": "Moody's economist Mark Zandi warns that raising interest rates by the Federal Reserve could be a serious mistake",
+      "source_link": "https://sosovalue.com/research/2129815994405720064?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_148653.html",
+      "release_time": 1796622670000
+    },
+    {
+      "id": "2129815974414225408",
+      "title": "Polish Prime Minister Donald Tusk heads to Beijing aiming to prevent the EU’s trade tensions with China from turning into full-blown hostility",
+      "source_link": "https://sosovalue.com/research/2129815974414225408?from=888001",
+      "original_link": "https://twitter.com/business/status/2129815708267618581",
+      "release_time": 1796622609000
+    },
+    {
+      "id": "2129815349481148416",
+      "title": "Dario Amodei responds to criticism: Anthropic will support five key elements of AI legislation, acknowledging mistakes in the leaked draft",
+      "source_link": "https://sosovalue.com/research/2129815349481148416?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a24f0b-f2a5-7157-bcfd-da0e0c35cd12",
+      "release_time": 1796622495000
+    },
+    {
+      "id": "2129817517693046784",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129723658991525888?from=888001",
-      "original_link": "https://twitter.com/MacroCRG/status/2129722720619286960",
-      "release_time": 1796600439000
+      "source_link": "https://sosovalue.com/research/2129817517693046784?from=888001",
+      "original_link": "https://twitter.com/whale_alert/status/2129814672614277569",
+      "release_time": 1796622362000
     },
     {
-      "id": "2129723155762745344",
+      "id": "2129817029538975744",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129723155762745344?from=888001",
-      "original_link": "https://twitter.com/DefiantNews/status/2129720794771238935",
-      "release_time": 1796599980000
+      "source_link": "https://sosovalue.com/research/2129817029538975744?from=888001",
+      "original_link": "https://twitter.com/stats_feed/status/2129814662367887520",
+      "release_time": 1796622360000
     },
     {
-      "id": "2129720321491558400",
-      "title": "Major US stock exchanges are switching to 23-hour trading, five days a week, opening for business on Monday morning in Asia when markets across the region are in full swing.",
-      "source_link": "https://sosovalue.com/research/2129720321491558400?from=888001",
-      "original_link": "https://twitter.com/business/status/2129720112689115624",
-      "release_time": 1796599817000
-    },
-    {
-      "id": "2129720076133163008",
+      "id": "2129815244122984448",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129720076133163008?from=888001",
-      "original_link": "https://twitter.com/notthreadguy/status/2129718932646862853",
-      "release_time": 1796599536000
+      "source_link": "https://sosovalue.com/research/2129815244122984448?from=888001",
+      "original_link": "https://twitter.com/DigiByteCoin/status/2129814289368440973",
+      "release_time": 1796622271000
     },
     {
-      "id": "2129717821157892096",
-      "title": "Electric vehicle sales in Thailand are getting a boost as consumers look to upgrade or trade in their combustion engine models ahead of tax changes coming into effect early next year.",
-      "source_link": "https://sosovalue.com/research/2129717821157892096?from=888001",
-      "original_link": "https://twitter.com/business/status/2129717563202424837",
-      "release_time": 1796599209000
+      "id": "2129813980200275968",
+      "title": "Pompliano: Bitcoin and AI will be the core advantages over the next decade, 'AI is offense, Bitcoin is defense'",
+      "source_link": "https://sosovalue.com/research/2129813980200275968?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a24f06-f37f-76c3-9e08-54a40303ac6a",
+      "release_time": 1796622168000
     },
     {
-      "id": "2129720192999055360",
+      "id": "2129813754587602944",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129720192999055360?from=888001",
-      "original_link": "https://twitter.com/Wajahat/status/2129716988616565076",
-      "release_time": 1796599072000
+      "source_link": "https://sosovalue.com/research/2129813754587602944?from=888001",
+      "original_link": "https://twitter.com/CryptoTimes_io/status/2129812519191822541",
+      "release_time": 1796621849000
     },
     {
-      "id": "2129717554879369216",
-      "title": "First movement this year, Patoshi era and late 2010 transfer of 17,950 bitcoins\n",
-      "source_link": "https://sosovalue.com/research/2129717554879369216?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/543553",
-      "release_time": 1796598970000
+      "id": "2129813199237648384",
+      "title": "Anthony Pompliano: Those who master Bitcoin and AI over the next decade will gain a significant advantage",
+      "source_link": "https://sosovalue.com/research/2129813199237648384?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/119453",
+      "release_time": 1796621800000
     },
     {
-      "id": "2129721671328698368",
+      "id": "2129812206001295360",
+      "title": "Pakistan sought to reassure foreign investors that their investments remain safe after a deadly attack on Barrick’s flagship copper and gold project threatened to undermine the country’s efforts to attract overseas capital",
+      "source_link": "https://sosovalue.com/research/2129812206001295360?from=888001",
+      "original_link": "https://twitter.com/business/status/2129811932420940212",
+      "release_time": 1796621709000
+    },
+    {
+      "id": "2129811537290825728",
+      "title": "Investment in data centers by new AI compute cloud service providers is expected to be 40% lower than previously forecasted",
+      "source_link": "https://sosovalue.com/research/2129811537290825728?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a24efe-1546-70ad-adf2-d97fd0d04ff8",
+      "release_time": 1796621587000
+    },
+    {
+      "id": "2129812229911961600",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129721671328698368?from=888001",
-      "original_link": "https://twitter.com/Coiniseasy/status/2129716520842580044",
-      "release_time": 1796598961000
+      "source_link": "https://sosovalue.com/research/2129812229911961600?from=888001",
+      "original_link": "https://twitter.com/_morkie/status/2129811390902980685",
+      "release_time": 1796621580000
     },
     {
-      "id": "2129720197717647360",
+      "id": "2129811487331409920",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2129720197717647360?from=888001",
-      "original_link": "https://twitter.com/BSCNews/status/2129716012463563219",
-      "release_time": 1796598840000
+      "source_link": "https://sosovalue.com/research/2129811487331409920?from=888001",
+      "original_link": "https://twitter.com/whale_alert/status/2129811353938387355",
+      "release_time": 1796621571000
     },
     {
-      "id": "2129720205858791424",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2129720205858791424?from=888001",
-      "original_link": "https://twitter.com/whale_alert/status/2129715935816581444",
-      "release_time": 1796598821000
+      "id": "2129811934473576448",
+      "title": "Hao Ying: BTC contracts have been fully liquidated, half of spot holdings have been reduced, and the subsequent plan is to wait for a QQQ pullback to go long\n",
+      "source_link": "https://sosovalue.com/research/2129811934473576448?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/543669",
+      "release_time": 1796621479000
     },
     {
-      "id": "2129716298306772992",
-      "title": "Gold rose above $3,800 per ounce, up 0.1% from the previous trading session's close\n",
-      "source_link": "https://sosovalue.com/research/2129716298306772992?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/543552",
-      "release_time": 1796598724000
+      "id": "2129810926608551936",
+      "title": "Australia's IFM is looking to significantly boost its domestic defense assets as it seeks to tap the country’s military spending programs, including plans to build nuclear-powered submarines",
+      "source_link": "https://sosovalue.com/research/2129810926608551936?from=888001",
+      "original_link": "https://twitter.com/business/status/2129810682480590972",
+      "release_time": 1796621411000
     },
     {
-      "id": "2129715460724981760",
-      "title": "Price Surge: XRP is now at $0.76853",
-      "source_link": "https://sosovalue.com/research/2129715460724981760?from=888001",
-      "original_link": "https://sosovalue.com/coins/xrp",
-      "release_time": 1796598708710
+      "id": "2129810725147742208",
+      "title": "Vitalik: AI may weaken the security of existing cryptographic algorithms, but very few algorithms will be completely broken\n",
+      "source_link": "https://sosovalue.com/research/2129810725147742208?from=888001",
+      "original_link": "https://www.wublock123.com/news/vitalik-ai-may-weaken-the-security-of-existing-cryptographic-algorithms-but-few-algorithms-will-be-completely-cracked-73302",
+      "release_time": 1796621357000
     },
     {
-      "id": "2129715305145917440",
-      "title": "Spot gold breaks through the $3,800 mark",
-      "source_link": "https://sosovalue.com/research/2129715305145917440?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a24d9f-fdae-731c-bbd1-8d147977724b",
-      "release_time": 1796598646000
-    },
-    {
-      "id": "2129720201890979840",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2129720201890979840?from=888001",
-      "original_link": "https://twitter.com/DigiByteCoin/status/2129715108792480119",
-      "release_time": 1796598624000
-    },
-    {
-      "id": "2129715127128133632",
-      "title": "Axios: AI lab cryptography research progress exceeded expectations, and the U.S. government once requested suspension of the related work",
-      "source_link": "https://sosovalue.com/research/2129715127128133632?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_148615.html",
-      "release_time": 1796598622000
-    },
-    {
-      "id": "2129715296108253184",
-      "title": "Overseas traders are increasingly acting to protect themselves from a further drop in the yuan against the dollar, reflecting growing expectations of US interest-rate hikes and China’s efforts to slow its currency’s gains",
-      "source_link": "https://sosovalue.com/research/2129715296108253184?from=888001",
-      "original_link": "https://twitter.com/business/status/2129715046972289275",
-      "release_time": 1796598610000
-    },
-    {
-      "id": "2129720268186148864",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2129720268186148864?from=888001",
-      "original_link": "https://twitter.com/whale_alert/status/2129714872308891932",
-      "release_time": 1796598568000
-    },
-    {
-      "id": "2129720348263800832",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2129720348263800832?from=888001",
-      "original_link": "https://twitter.com/DigiByteCoin/status/2129714866369999320",
-      "release_time": 1796598566000
+      "id": "2129810264244883456",
+      "title": "BTC is now at $48,000",
+      "source_link": "https://sosovalue.com/research/2129810264244883456?from=888001",
+      "original_link": "https://sosovalue.com/coins/bitcoin",
+      "release_time": 1796621311625
     }
   ],
   "news_sentiment": {
-    "score": 1,
+    "score": 0,
     "bullish": 1,
-    "bearish": 0,
-    "contested": 9,
-    "total": 10,
+    "bearish": 1,
+    "contested": 12,
+    "total": 14,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
