@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-12T09:08:48.158Z",
-  "fetch_commit": "e4eb818",
+  "fetched_at": "2026-12-13T03:51:39.206Z",
+  "fetch_commit": "3d70589",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-12T09:08:35.059Z",
+      "fetched_at": "2026-12-13T03:51:25.763Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-12T09:08:46.906Z",
+      "fetched_at": "2026-12-13T03:51:37.926Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-12T09:08:48.158Z",
+      "fetched_at": "2026-12-13T03:51:39.206Z",
       "error": null
     }
   },
@@ -29,53 +29,53 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 47653.88,
-      "change_pct_24h": 0.0252,
-      "turnover_24h": 25531943233,
-      "turnover_rate": 0.02663365,
-      "high_24h": 47791.72,
-      "low_24h": 45649.23,
-      "marketcap": 958634692832.9012,
-      "fdv": 958635407368.7593,
+      "price": 48031.77,
+      "change_pct_24h": 0.0114,
+      "turnover_24h": 16418614269,
+      "turnover_rate": 0.01699094,
+      "high_24h": 48287.99,
+      "low_24h": 47387.67,
+      "marketcap": 966316078356.9464,
+      "fdv": 966316078356.9464,
       "marketcap_rank": 1,
       "ath": 126199.63,
       "down_from_ath": 0.62,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.17
+      "up_from_cycle_low": 0.18
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1465.97,
-      "change_pct_24h": 0.0185,
-      "turnover_24h": 7061316485,
-      "turnover_rate": 0.0394014,
-      "high_24h": 1467.44,
-      "low_24h": 1411.77,
-      "marketcap": 179214845684.7524,
-      "fdv": 179214845684.7524,
+      "price": 1473.58,
+      "change_pct_24h": 0.0108,
+      "turnover_24h": 4702767872,
+      "turnover_rate": 0.02610342,
+      "high_24h": 1479.44,
+      "low_24h": 1451.89,
+      "marketcap": 180159044718.0844,
+      "fdv": 180159044718.0844,
       "marketcap_rank": 2,
       "ath": 4956.78,
       "down_from_ath": 0.7,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.18
+      "up_from_cycle_low": 0.19
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 57.9,
-      "change_pct_24h": 0.0194,
-      "turnover_24h": 3233236320,
-      "turnover_rate": 0.09400817,
-      "high_24h": 58.15,
-      "low_24h": 55.96,
-      "marketcap": 34393142359.21532,
-      "fdv": 36991766949.88355,
+      "price": 57.66,
+      "change_pct_24h": -0.0003,
+      "turnover_24h": 1727650607,
+      "turnover_rate": 0.05042987,
+      "high_24h": 58.36,
+      "low_24h": 56.84,
+      "marketcap": 34258480822.73536,
+      "fdv": 36841256315.4632,
       "marketcap_rank": 7,
       "ath": 295.83,
-      "down_from_ath": 0.8,
+      "down_from_ath": 0.81,
       "cycle_low": 52,
       "up_from_cycle_low": 0.11
     },
@@ -83,32 +83,32 @@
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 450.85,
-      "change_pct_24h": 0.0269,
-      "turnover_24h": 535576140,
-      "turnover_rate": 0.0090365,
-      "high_24h": 451.11,
-      "low_24h": 433.1,
-      "marketcap": 59268105385.901375,
-      "fdv": 59268105385.901375,
+      "price": 454.11,
+      "change_pct_24h": 0.0136,
+      "turnover_24h": 324925541,
+      "turnover_rate": 0.00544253,
+      "high_24h": 454.68,
+      "low_24h": 447.58,
+      "marketcap": 59701241987.78795,
+      "fdv": 59701241987.78795,
       "marketcap_rank": 5,
       "ath": 1375.11,
       "down_from_ath": 0.67,
       "cycle_low": 398.65,
-      "up_from_cycle_low": 0.13
+      "up_from_cycle_low": 0.14
     },
     {
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7802,
-      "change_pct_24h": 0.0046,
-      "turnover_24h": 1210372915,
-      "turnover_rate": 0.02434566,
-      "high_24h": 0.7853,
-      "low_24h": 0.7604,
-      "marketcap": 49716159748.36694,
-      "fdv": 77978990517.8113,
+      "price": 0.7827,
+      "change_pct_24h": 0.005,
+      "turnover_24h": 763092737,
+      "turnover_rate": 0.01529878,
+      "high_24h": 0.788,
+      "low_24h": 0.7743,
+      "marketcap": 49879307441.18424,
+      "fdv": 78234885028.88365,
       "marketcap_rank": 6,
       "ath": 3.6607,
       "down_from_ath": 0.79,
@@ -119,19 +119,19 @@
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04786,
-      "change_pct_24h": 0.0189,
-      "turnover_24h": 320093225,
-      "turnover_rate": 0.04258252,
-      "high_24h": 0.04799,
-      "low_24h": 0.04594,
-      "marketcap": 7517010256.731302,
-      "fdv": 7517099242.414835,
+      "price": 0.04809,
+      "change_pct_24h": 0.0071,
+      "turnover_24h": 240928086,
+      "turnover_rate": 0.03189335,
+      "high_24h": 0.04828,
+      "low_24h": 0.04725,
+      "marketcap": 7554178444.402961,
+      "fdv": 7554268345.3647585,
       "marketcap_rank": 13,
       "ath": 0.73995,
       "down_from_ath": 0.94,
       "cycle_low": 0.04156,
-      "up_from_cycle_low": 0.15
+      "up_from_cycle_low": 0.16
     }
   ],
   "etf": [
@@ -236,152 +236,152 @@
   ],
   "news": [
     {
-      "id": "2131677012964364288",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2131677012964364288?from=888001",
-      "original_link": "https://twitter.com/Chain_GPT/status/2131675465727578425",
-      "release_time": 1797066010000
+      "id": "2131959851278004224",
+      "title": "Unlock Protocol, the NFT protocol for members and subscriptions developed by Unlock Labs, will cease operations",
+      "source_link": "https://sosovalue.com/research/2131959851278004224?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/119981",
+      "release_time": 1797133802000
     },
     {
-      "id": "2131675532374179840",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2131675532374179840?from=888001",
-      "original_link": "https://twitter.com/NintendoDoomed/status/2131674629941174725",
-      "release_time": 1797065811000
+      "id": "2131959847444410368",
+      "title": "The minimum capital requirement is $5 million, and the FDIC has finalized the rules for state-chartered banks to issue stablecoins\n",
+      "source_link": "https://sosovalue.com/research/2131959847444410368?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/546260",
+      "release_time": 1797133627000
     },
     {
-      "id": "2131675451332710400",
+      "id": "2131956375336644608",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2131675451332710400?from=888001",
-      "original_link": "https://twitter.com/ahboyash/status/2131673926791274644",
-      "release_time": 1797065643000
+      "source_link": "https://sosovalue.com/research/2131956375336644608?from=888001",
+      "original_link": "https://twitter.com/_morkie/status/2131955519107863032",
+      "release_time": 1797132780000
     },
     {
-      "id": "2131675470513262592",
+      "id": "2131960169018118144",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2131675470513262592?from=888001",
-      "original_link": "https://twitter.com/aixbt_agent/status/2131672781024850205",
-      "release_time": 1797065370000
+      "source_link": "https://sosovalue.com/research/2131960169018118144?from=888001",
+      "original_link": "https://twitter.com/DiaryofaMadeMan/status/2131953758494216684",
+      "release_time": 1797132360000
     },
     {
-      "id": "2131675460862169088",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2131675460862169088?from=888001",
-      "original_link": "https://twitter.com/Pumpbtcxyz/status/2131672485792002286",
-      "release_time": 1797065299000
+      "id": "2131956046096363520",
+      "title": "The world's first ISO international standard for digital fiat currency, led by China, has been released, specifying hardware wallet security requirements.\n",
+      "source_link": "https://sosovalue.com/research/2131956046096363520?from=888001",
+      "original_link": "https://www.wublock123.com/news/china-led-first-global-fiat-digital-currency-iso-standard-hardware-wallet-security-73750",
+      "release_time": 1797132268000
     },
     {
-      "id": "2131675484933279744",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2131675484933279744?from=888001",
-      "original_link": "https://twitter.com/cryptopunksbot/status/2131672375133450549",
-      "release_time": 1797065273000
+      "id": "2131954836698779648",
+      "title": "The world's first ISO international standard for legal digital currency, led by China, has been released, clearly defining hardware wallet security requirements\n",
+      "source_link": "https://sosovalue.com/research/2131954836698779648?from=888001",
+      "original_link": "https://www.wublock123.com/news/news-73750",
+      "release_time": 1797132268000
     },
     {
-      "id": "2131675493535797248",
+      "id": "2131954792373374976",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2131675493535797248?from=888001",
-      "original_link": "https://twitter.com/CookerFlips/status/2131672177158344893",
-      "release_time": 1797065226000
+      "source_link": "https://sosovalue.com/research/2131954792373374976?from=888001",
+      "original_link": "https://twitter.com/ercwl/status/2131951959607243127",
+      "release_time": 1797131931000
     },
     {
-      "id": "2131675580118814720",
+      "id": "2131954790662098944",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2131675580118814720?from=888001",
-      "original_link": "https://twitter.com/tmel0211/status/2131671905526493362",
-      "release_time": 1797065161000
+      "source_link": "https://sosovalue.com/research/2131954790662098944?from=888001",
+      "original_link": "https://twitter.com/AshCrypto/status/2131951895090810996",
+      "release_time": 1797131916000
     },
     {
-      "id": "2131675491509948416",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2131675491509948416?from=888001",
-      "original_link": "https://twitter.com/CookerFlips/status/2131671734139195876",
-      "release_time": 1797065120000
+      "id": "2131951667336511488",
+      "title": "Price Surge: LIT is now at $2.09427",
+      "source_link": "https://sosovalue.com/research/2131951667336511488?from=888001",
+      "original_link": "https://sosovalue.com/coins/lighter",
+      "release_time": 1797131861915
     },
     {
-      "id": "2131671516203143168",
+      "id": "2131952355662491648",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2131671516203143168?from=888001",
-      "original_link": "https://twitter.com/MartiniGuyYT/status/2131670720916676983",
-      "release_time": 1797064879000
+      "source_link": "https://sosovalue.com/research/2131952355662491648?from=888001",
+      "original_link": "https://twitter.com/AltcoinSherpa/status/2131951226636136549",
+      "release_time": 1797131756000
     },
     {
-      "id": "2131675461516480512",
+      "id": "2131951315191562240",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2131675461516480512?from=888001",
-      "original_link": "https://twitter.com/Crypto_Potato/status/2131670666210410910",
-      "release_time": 1797064866000
+      "source_link": "https://sosovalue.com/research/2131951315191562240?from=888001",
+      "original_link": "https://twitter.com/Ministerr/status/2131950891343151201",
+      "release_time": 1797131676000
     },
     {
-      "id": "2131670992543416320",
+      "id": "2131954810618597376",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2131670992543416320?from=888001",
-      "original_link": "https://twitter.com/Kalshi/status/2131670390267150406",
-      "release_time": 1797064800000
+      "source_link": "https://sosovalue.com/research/2131954810618597376?from=888001",
+      "original_link": "https://twitter.com/EyeOnChain/status/2131950002583068691",
+      "release_time": 1797131464000
     },
     {
-      "id": "2131675641200463872",
+      "id": "2131954842134597632",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2131675641200463872?from=888001",
-      "original_link": "https://twitter.com/Altsteinn/status/2131669627466138090",
-      "release_time": 1797064618000
+      "source_link": "https://sosovalue.com/research/2131954842134597632?from=888001",
+      "original_link": "https://twitter.com/laurashin/status/2131949782197572095",
+      "release_time": 1797131412000
     },
     {
-      "id": "2131671220765818880",
+      "id": "2131951094767243264",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2131671220765818880?from=888001",
-      "original_link": "https://twitter.com/CryptoTimes_io/status/2131669298628431930",
-      "release_time": 1797064539000
+      "source_link": "https://sosovalue.com/research/2131951094767243264?from=888001",
+      "original_link": "https://twitter.com/whalewatchalert/status/2131949659820011715",
+      "release_time": 1797131383000
     },
     {
-      "id": "2131675722100199424",
+      "id": "2131954860912496640",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2131675722100199424?from=888001",
-      "original_link": "https://twitter.com/waleswoosh/status/2131669141501235229",
-      "release_time": 1797064502000
+      "source_link": "https://sosovalue.com/research/2131954860912496640?from=888001",
+      "original_link": "https://twitter.com/whalewatchalert/status/2131949075649953906",
+      "release_time": 1797131243000
     },
     {
-      "id": "2131675671000993792",
+      "id": "2131948826730295296",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2131675671000993792?from=888001",
-      "original_link": "https://twitter.com/GpaAndy/status/2131669132324028760",
-      "release_time": 1797064500000
+      "source_link": "https://sosovalue.com/research/2131948826730295296?from=888001",
+      "original_link": "https://twitter.com/DyorNetCrypto/status/2131948114693271791",
+      "release_time": 1797131014000
     },
     {
-      "id": "2131675717805232128",
+      "id": "2131954937349492736",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2131675717805232128?from=888001",
-      "original_link": "https://twitter.com/0xGeeGee/status/2131669121376846030",
-      "release_time": 1797064497000
+      "source_link": "https://sosovalue.com/research/2131954937349492736?from=888001",
+      "original_link": "https://twitter.com/lanhubiji/status/2131948027820859673",
+      "release_time": 1797130994000
     },
     {
-      "id": "2131675710817521664",
+      "id": "2131948340190773248",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2131675710817521664?from=888001",
-      "original_link": "https://twitter.com/Fityeth/status/2131668984290558127",
-      "release_time": 1797064465000
+      "source_link": "https://sosovalue.com/research/2131948340190773248?from=888001",
+      "original_link": "https://twitter.com/ashrobin/status/2131947996203958768",
+      "release_time": 1797130986000
     },
     {
-      "id": "2131675746435551232",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2131675746435551232?from=888001",
-      "original_link": "https://twitter.com/DyorNetCrypto/status/2131668372039319756",
-      "release_time": 1797064319000
+      "id": "2131957057063714816",
+      "title": "David Sacks Warns Of 'Very High Chance' Of US-China Trade War In 2027 — 'People Are Sleeping'",
+      "source_link": "https://sosovalue.com/research/2131957057063714816?from=888001",
+      "original_link": "https://www.benzinga.com/markets/macro-economic-events/26/12/64104312/david-sacks-warns-us-china-trade-war-2027",
+      "release_time": 1797130933000
     },
     {
-      "id": "2131675643524108288",
+      "id": "2131954871280816128",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2131675643524108288?from=888001",
-      "original_link": "https://twitter.com/Cointelegraph/status/2131668155516727514",
-      "release_time": 1797064267000
+      "source_link": "https://sosovalue.com/research/2131954871280816128?from=888001",
+      "original_link": "https://twitter.com/Gate/status/2131947432439103879",
+      "release_time": 1797130852000
     }
   ],
   "news_sentiment": {
     "score": 0,
-    "bullish": 0,
-    "bearish": 0,
-    "contested": 0,
-    "total": 0,
+    "bullish": 1,
+    "bearish": 1,
+    "contested": 4,
+    "total": 6,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
