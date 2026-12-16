@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-15T13:41:13.020Z",
-  "fetch_commit": "2541b7a",
+  "fetched_at": "2026-12-16T08:21:13.772Z",
+  "fetch_commit": "671b02b",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-15T13:41:00.106Z",
+      "fetched_at": "2026-12-16T08:21:00.645Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-15T13:41:11.785Z",
+      "fetched_at": "2026-12-16T08:21:12.514Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-15T13:41:13.019Z",
+      "fetched_at": "2026-12-16T08:21:13.771Z",
       "error": null
     }
   },
@@ -29,32 +29,32 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 45756.06,
-      "change_pct_24h": -0.0251,
-      "turnover_24h": 36619858307,
-      "turnover_rate": 0.03979803,
-      "high_24h": 47300.99,
-      "low_24h": 43675,
-      "marketcap": 920142444587.6912,
-      "fdv": 920142444587.6912,
+      "price": 44491.84,
+      "change_pct_24h": 0.0127,
+      "turnover_24h": 33909337847,
+      "turnover_rate": 0.03791034,
+      "high_24h": 46185.45,
+      "low_24h": 43776.56,
+      "marketcap": 894461442899.3828,
+      "fdv": 894461442899.3828,
       "marketcap_rank": 1,
       "ath": 126199.63,
-      "down_from_ath": 0.64,
+      "down_from_ath": 0.65,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.12
+      "up_from_cycle_low": 0.09
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1395.84,
-      "change_pct_24h": -0.0398,
-      "turnover_24h": 10899430353,
-      "turnover_rate": 0.06389082,
-      "high_24h": 1474.9,
+      "price": 1388,
+      "change_pct_24h": 0.0192,
+      "turnover_24h": 9848382430,
+      "turnover_rate": 0.05807115,
+      "high_24h": 1422.93,
       "low_24h": 1351.2,
-      "marketcap": 170594635517.92743,
-      "fdv": 170594635517.92743,
+      "marketcap": 169591649631.9322,
+      "fdv": 169591649631.9322,
       "marketcap_rank": 3,
       "ath": 4956.78,
       "down_from_ath": 0.72,
@@ -65,73 +65,73 @@
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 56.25,
-      "change_pct_24h": -0.0216,
-      "turnover_24h": 2920361630,
-      "turnover_rate": 0.08724054,
-      "high_24h": 58.18,
-      "low_24h": 54.62,
-      "marketcap": 33474823861.6827,
-      "fdv": 35935279132.7934,
+      "price": 55.74,
+      "change_pct_24h": 0.0129,
+      "turnover_24h": 2566984151,
+      "turnover_rate": 0.0774008,
+      "high_24h": 56.7,
+      "low_24h": 54.75,
+      "marketcap": 33164828761.846764,
+      "fdv": 35599185620.14358,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.81,
       "cycle_low": 52,
-      "up_from_cycle_low": 0.08
+      "up_from_cycle_low": 0.07
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 436.26,
-      "change_pct_24h": -0.024,
-      "turnover_24h": 731130662,
-      "turnover_rate": 0.01275299,
-      "high_24h": 450.49,
+      "price": 430.27,
+      "change_pct_24h": 0.0265,
+      "turnover_24h": 587964364,
+      "turnover_rate": 0.01040154,
+      "high_24h": 439.95,
       "low_24h": 417.57,
-      "marketcap": 57330120133.60065,
-      "fdv": 57330120133.60065,
+      "marketcap": 56526643557.47478,
+      "fdv": 56526643557.47478,
       "marketcap_rank": 5,
       "ath": 1375.11,
-      "down_from_ath": 0.68,
+      "down_from_ath": 0.69,
       "cycle_low": 398.65,
-      "up_from_cycle_low": 0.09
+      "up_from_cycle_low": 0.08
     },
     {
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7542,
-      "change_pct_24h": -0.0295,
-      "turnover_24h": 1540094257,
-      "turnover_rate": 0.03205678,
-      "high_24h": 0.7805,
+      "price": 0.7444,
+      "change_pct_24h": 0.0136,
+      "turnover_24h": 1246450373,
+      "turnover_rate": 0.02629378,
+      "high_24h": 0.7621,
       "low_24h": 0.732,
-      "marketcap": 48042696278.13264,
-      "fdv": 75354190196.59198,
+      "marketcap": 47404767789.225204,
+      "fdv": 74353609704.46762,
       "marketcap_rank": 6,
       "ath": 3.6607,
-      "down_from_ath": 0.79,
+      "down_from_ath": 0.8,
       "cycle_low": 0.6461,
-      "up_from_cycle_low": 0.17
+      "up_from_cycle_low": 0.15
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04553,
-      "change_pct_24h": -0.0443,
-      "turnover_24h": 569552336,
-      "turnover_rate": 0.07965198,
-      "high_24h": 0.04787,
-      "low_24h": 0.04416,
-      "marketcap": 7150510939.243701,
-      "fdv": 7150642880.120765,
-      "marketcap_rank": 13,
+      "price": 0.04443,
+      "change_pct_24h": 0.0005,
+      "turnover_24h": 488307912,
+      "turnover_rate": 0.06999515,
+      "high_24h": 0.046,
+      "low_24h": 0.04369,
+      "marketcap": 6976310642.006143,
+      "fdv": 6976310642.006143,
+      "marketcap_rank": 14,
       "ath": 0.73995,
       "down_from_ath": 0.94,
       "cycle_low": 0.04156,
-      "up_from_cycle_low": 0.1
+      "up_from_cycle_low": 0.07
     }
   ],
   "etf": [
@@ -139,39 +139,39 @@
       "asset": "BTC",
       "ticker": "IBIT",
       "name": "iShares Bitcoin Trust",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "sponsor_fee": 0.0025,
-      "net_inflow": -153889840,
-      "cum_inflow": 59836044903.659996,
-      "net_assets": 32927155560,
-      "mkt_price": 26.3,
+      "net_inflow": -140666120,
+      "cum_inflow": 59695378783.659996,
+      "net_assets": 31934289520,
+      "mkt_price": 25.67,
       "prem_dsc": null,
-      "value_traded": 1320420841.553,
-      "volume": "49924038"
+      "value_traded": 1600959314.768,
+      "volume": "62678173"
     },
     {
       "asset": "BTC",
       "ticker": "FBTC",
       "name": "Fidelity Wise Origin Bitcoin Fund",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "sponsor_fee": 0,
-      "net_inflow": -115355271.9,
-      "cum_inflow": 10188739352.075,
-      "net_assets": 8152925290.808321,
-      "mkt_price": 40.4,
+      "net_inflow": -111420474.7,
+      "cum_inflow": 10077318877.375,
+      "net_assets": 7833095227.84848,
+      "mkt_price": 39.43,
       "prem_dsc": null,
-      "value_traded": 149963784,
-      "volume": "3695127"
+      "value_traded": 315845366,
+      "volume": "8044218"
     },
     {
       "asset": "BTC",
       "ticker": "TBIT",
       "name": "21Shares Bitcoin ETF",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "sponsor_fee": 0.0021,
-      "net_inflow": -4167635.7600000002,
+      "net_inflow": 0,
       "cum_inflow": 826873502.6949999,
-      "net_assets": 1262176207.76,
+      "net_assets": 1229613185.97,
       "mkt_price": 15.4,
       "prem_dsc": null,
       "value_traded": 31919507,
@@ -181,207 +181,207 @@
       "asset": "ETH",
       "ticker": "ETHE",
       "name": "Grayscale Ethereum Trust",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "sponsor_fee": 0.025,
-      "net_inflow": -9491216,
+      "net_inflow": 0,
       "cum_inflow": -5535720235,
-      "net_assets": 969802159.2,
-      "mkt_price": 11.44,
+      "net_assets": 949889123.4,
+      "mkt_price": 11.19,
       "prem_dsc": null,
-      "value_traded": 24032976,
-      "volume": "2071736"
+      "value_traded": 25445742,
+      "volume": "2285468"
     },
     {
       "asset": "ETH",
       "ticker": "ETHW",
       "name": "Bitwise Ethereum ETF",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "sponsor_fee": 0.002,
       "net_inflow": 0,
       "cum_inflow": 386427191.2,
-      "net_assets": 151590395.52,
-      "mkt_price": 10.24,
+      "net_assets": 148329955.8,
+      "mkt_price": 10.01,
       "prem_dsc": null,
-      "value_traded": 6144034,
-      "volume": "595886"
+      "value_traded": 5732403,
+      "volume": "574930"
     },
     {
       "asset": "SOL",
       "ticker": "BSOL",
       "name": "Bitwise Solana Staking ETF",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "sponsor_fee": 0.002,
       "net_inflow": 0,
       "cum_inflow": 1083734144.23,
-      "net_assets": 557119318.5,
-      "mkt_price": 7.84,
+      "net_assets": 551438235,
+      "mkt_price": 7.76,
       "prem_dsc": null,
-      "value_traded": 11923487.711,
-      "volume": "1500312"
+      "value_traded": 11986131.987,
+      "volume": "1546604"
     },
     {
       "asset": "SOL",
       "ticker": "GSOL",
       "name": "Grayscale Solana Trust",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "sponsor_fee": 0.0035,
       "net_inflow": 0,
       "cum_inflow": 118592009.754,
-      "net_assets": 76761201.826,
-      "mkt_price": 4.27,
+      "net_assets": 75895683.692,
+      "mkt_price": 4.22,
       "prem_dsc": null,
-      "value_traded": 3879108,
-      "volume": "899967"
+      "value_traded": 3041424,
+      "volume": "722072"
     }
   ],
   "news": [
     {
-      "id": "2132833003272798208",
-      "title": "RedStone tests quantum-resistant signatures for tokenized fund data with Securitize",
-      "source_link": "https://sosovalue.com/research/2132833003272798208?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_149889.html",
-      "release_time": 1797341980000
+      "id": "2133113947545096192",
+      "title": "Banks could be targeted by AI-enabled cyberattacks, leaving people unable to withdraw money from their accounts, UK Prime Minister Andy Burnham warned",
+      "source_link": "https://sosovalue.com/research/2133113947545096192?from=888001",
+      "original_link": "https://twitter.com/business/status/2133113692195586090",
+      "release_time": 1797408910000
     },
     {
-      "id": "2132833015949918208",
-      "title": "Reserve Bank of Australia sold nearly half of its gold reserves, says it has not considered allocating digital assets",
-      "source_link": "https://sosovalue.com/research/2132833015949918208?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a279ee-24e0-74ee-aa0f-2c52fa27754c",
-      "release_time": 1797341959000
+      "id": "2133112825686216704",
+      "title": "Interlace partners with WIDTH WideMap to host an in-person salon: A cross-border payment’s journey through the gauntlet",
+      "source_link": "https://sosovalue.com/research/2133112825686216704?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_150000.html",
+      "release_time": 1797408694000
     },
     {
-      "id": "2132833081891704832",
-      "title": "RedStone and Securitize test quantum-resistant signatures covering valuation data for tokenized funds such as BlackRock BUIDL.\n",
-      "source_link": "https://sosovalue.com/research/2132833081891704832?from=888001",
-      "original_link": "https://www.wublock123.com/news/redstone-securitize-post-quantum-signatures-tokenized-fund-valuation-73889",
-      "release_time": 1797341941000
-    },
-    {
-      "id": "2132832633486438400",
-      "title": "GenLayer officially launches its native token GEN and positions itself as an economic adjudication layer for AI agents.",
-      "source_link": "https://sosovalue.com/research/2132832633486438400?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_149888.html",
-      "release_time": 1797341889000
-    },
-    {
-      "id": "2132833091600904192",
-      "title": "Virtune plans to privately raise approximately 1 billion Swedish krona from institutional investors for the Virtune Bitcoin Prime ETP\n",
-      "source_link": "https://sosovalue.com/research/2132833091600904192?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/547183",
-      "release_time": 1797341836000
-    },
-    {
-      "id": "2132832176739315712",
-      "title": "Virtune plans to privately raise approximately 1 billion Swedish krona in Bitcoin ETPs from institutional investors",
-      "source_link": "https://sosovalue.com/research/2132832176739315712?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a279eb-295e-73d7-8334-2f94dc6139e8",
-      "release_time": 1797341763000
-    },
-    {
-      "id": "2132833100549029888",
-      "title": "FFR CEO Jia Yueting and multiple senior executives purchased company shares at no discount using their own funds\n",
-      "source_link": "https://sosovalue.com/research/2132833100549029888?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/547182",
-      "release_time": 1797341722000
-    },
-    {
-      "id": "2132832066194239488",
-      "title": "Bitcoin downturn exposes industry financial pressure points",
-      "source_link": "https://sosovalue.com/research/2132832066194239488?from=888001",
-      "original_link": "https://twitter.com/business/status/2132831823247900865",
-      "release_time": 1797341707000
-    },
-    {
-      "id": "2132831886220849152",
-      "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock's BUIDL and other tokenized funds on Ethereum",
-      "source_link": "https://sosovalue.com/research/2132831886220849152?from=888001",
-      "original_link": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
-      "release_time": 1797341702000
-    },
-    {
-      "id": "2132831814318510080",
-      "title": "The year-on-year core PPI in the United States came in at 4.9% in November, the lowest since August 2026\n",
-      "source_link": "https://sosovalue.com/research/2132831814318510080?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/547181",
-      "release_time": 1797341612000
-    },
-    {
-      "id": "2132831440177590272",
-      "title": "Lookonchain: Bitcoin ETF net outflow was approximately $160 million in a single day",
-      "source_link": "https://sosovalue.com/research/2132831440177590272?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_149887.html",
-      "release_time": 1797341606000
-    },
-    {
-      "id": "2132831823215689728",
-      "title": "BNB Chain's new L1 native transfer benchmark test consistently exceeds 100 thousand TPS, with a median block interval of 200 milliseconds\n",
-      "source_link": "https://sosovalue.com/research/2132831823215689728?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/547179",
-      "release_time": 1797341573000
-    },
-    {
-      "id": "2132831738178695168",
-      "title": "Data: Four new addresses suspected to belong to the same whale withdrew 9,856 ETH from Binance and are now sitting on $190 thousand in unrealized profit.",
-      "source_link": "https://sosovalue.com/research/2132831738178695168?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2313160",
-      "release_time": 1797341573000
-    },
-    {
-      "id": "2132831351825190912",
-      "title": "The New York Times expands collaboration with Google, licensing content for Google's AI products",
-      "source_link": "https://sosovalue.com/research/2132831351825190912?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a279e8-2d3b-7709-b2c5-b943165566d0",
-      "release_time": 1797341567000
-    },
-    {
-      "id": "2132831197444571136",
-      "title": "Four new addresses have withdrawn approximately 9,856 ETH from Binance in total",
-      "source_link": "https://sosovalue.com/research/2132831197444571136?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_149886.html",
-      "release_time": 1797341548000
-    },
-    {
-      "id": "2132831274984927232",
-      "title": "The U.S. November PPI year-on-year rate recorded 5.7%, the lowest since August 2026",
-      "source_link": "https://sosovalue.com/research/2132831274984927232?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a279e7-d610-7665-9e53-ee010002c91c",
-      "release_time": 1797341545000
-    },
-    {
-      "id": "2132831144101670912",
-      "title": "Chainlink brings real-time NYSE data to over 70 blockchains",
-      "source_link": "https://sosovalue.com/research/2132831144101670912?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_149885.html",
-      "release_time": 1797341537000
-    },
-    {
-      "id": "2132831832080515072",
-      "title": "$13.65 million worth, four new addresses疑似 the same whale withdrew 9,856 ETH from Binance, now with a floating profit of $190,000\n",
-      "source_link": "https://sosovalue.com/research/2132831832080515072?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/547178",
-      "release_time": 1797341533000
-    },
-    {
-      "id": "2132833237633728512",
+      "id": "2133113012742914048",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2132833237633728512?from=888001",
-      "original_link": "https://twitter.com/virtualbacon/status/2132831069862760830",
-      "release_time": 1797341527000
+      "source_link": "https://sosovalue.com/research/2133113012742914048?from=888001",
+      "original_link": "https://twitter.com/BSCNews/status/2133112324798177739",
+      "release_time": 1797408584000
     },
     {
-      "id": "2132831153278808064",
-      "title": "BNB Chain’s new Layer 1 benchmark tests continue to exceed 100 thousand TPS, with a median block interval of 200 milliseconds.",
-      "source_link": "https://sosovalue.com/research/2132831153278808064?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a279e7-680e-7340-8955-6930ddb5fd1c",
-      "release_time": 1797341517000
+      "id": "2133112418401906688",
+      "title": "General Gordon James deposited 10.37 million USDC into Hyperliquid to buy SOL, and has already purchased 63.6 thousand",
+      "source_link": "https://sosovalue.com/research/2133112418401906688?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a27de6-985b-70d3-bad9-d0b74bc4d6de",
+      "release_time": 1797408574000
+    },
+    {
+      "id": "2133112458027171840",
+      "title": "BNB Standard holds more than 515 thousand BNB, planning to stake up to 375 thousand BNB\n",
+      "source_link": "https://sosovalue.com/research/2133112458027171840?from=888001",
+      "original_link": "https://www.wublock123.com/news/bnb-standard-holds-515k-bnb-to-stake-up-to-375k-73934",
+      "release_time": 1797408559000
+    },
+    {
+      "id": "2133112453815029760",
+      "title": "The Zcash Foundation has released the mandatory update Zebra 8.0.0, and older versions will cease operation approximately two hours before NU8 activation.\n",
+      "source_link": "https://sosovalue.com/research/2133112453815029760?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/547547",
+      "release_time": 1797408527000
+    },
+    {
+      "id": "2133113042826395648",
+      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+      "source_link": "https://sosovalue.com/research/2133113042826395648?from=888001",
+      "original_link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade",
+      "release_time": 1797408449000
+    },
+    {
+      "id": "2133111487442321408",
+      "title": "Swissquote and Taurus execute first post-quantum bank transactions on Arc",
+      "source_link": "https://sosovalue.com/research/2133111487442321408?from=888001",
+      "original_link": "https://crypto.news/swissquote-and-taurus-execute-first-post-quantum-bank-transactions-on-arc/",
+      "release_time": 1797408326000
+    },
+    {
+      "id": "2133114518053453824",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2133114518053453824?from=888001",
+      "original_link": "https://twitter.com/coinscreener_ai/status/2133110977147351088",
+      "release_time": 1797408262000
+    },
+    {
+      "id": "2133111522238267392",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2133111522238267392?from=888001",
+      "original_link": "https://twitter.com/HaedalProtocol/status/2133110701829018017",
+      "release_time": 1797408197000
+    },
+    {
+      "id": "2133110655439466496",
+      "title": "Data: General Gordon James purchased over 63.5 thousand SOL at an average price of $54.86, equivalent to approximately $3.49 million",
+      "source_link": "https://sosovalue.com/research/2133110655439466496?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2313386",
+      "release_time": 1797408183000
+    },
+    {
+      "id": "2133112505397641216",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2133112505397641216?from=888001",
+      "original_link": "https://twitter.com/Cointelegraph/status/2133110220834341000",
+      "release_time": 1797408082000
+    },
+    {
+      "id": "2133112446013624320",
+      "title": "Newton Labs’ legacy Agent product experienced an unauthorized wallet transfer, resulting in losses of approximately $54 thousand.",
+      "source_link": "https://sosovalue.com/research/2133112446013624320?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/120210",
+      "release_time": 1797408072000
+    },
+    {
+      "id": "2133110215360507904",
+      "title": "Justin Sun challenges World Liberty’s account of court ruling, cites judge’s remarks",
+      "source_link": "https://sosovalue.com/research/2133110215360507904?from=888001",
+      "original_link": "https://crypto.news/justin-sun-world-liberty-financial-court-ruling-dispute/",
+      "release_time": 1797408034000
+    },
+    {
+      "id": "2133110988913475584",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2133110988913475584?from=888001",
+      "original_link": "https://twitter.com/shahh/status/2133109936498569241",
+      "release_time": 1797408014000
+    },
+    {
+      "id": "2133110840140451840",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2133110840140451840?from=888001",
+      "original_link": "https://twitter.com/CrypNuevo/status/2133109892453982539",
+      "release_time": 1797408004000
+    },
+    {
+      "id": "2133109985554591744",
+      "title": "General Gordon James purchased 63,588 SOL at an average price of $54.86 per token, worth approximately $3.49 million",
+      "source_link": "https://sosovalue.com/research/2133109985554591744?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/120209",
+      "release_time": 1797407945000
+    },
+    {
+      "id": "2133109969578487808",
+      "title": "General6316 deposited 10.37 million USDC into Hyperliquid to buy SOL, has already purchased 63.6 thousand units and has 6.88 million USDC remaining\n",
+      "source_link": "https://sosovalue.com/research/2133109969578487808?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/547545",
+      "release_time": 1797407938000
+    },
+    {
+      "id": "2133109646872932352",
+      "title": "General Gordon James has accumulated approximately 63.6 thousand SOL",
+      "source_link": "https://sosovalue.com/research/2133109646872932352?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_149999.html",
+      "release_time": 1797407935000
+    },
+    {
+      "id": "2133110100532789248",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2133110100532789248?from=888001",
+      "original_link": "https://twitter.com/DefiantNews/status/2133108874924405066",
+      "release_time": 1797407761000
     }
   ],
   "news_sentiment": {
-    "score": 0.6,
-    "bullish": 4,
-    "bearish": 1,
-    "contested": 14,
-    "total": 19,
+    "score": -0.33,
+    "bullish": 1,
+    "bearish": 2,
+    "contested": 10,
+    "total": 13,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
