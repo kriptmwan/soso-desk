@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-17T04:30:01.964Z",
-  "fetch_commit": "1575897",
+  "fetched_at": "2026-12-17T12:17:52.606Z",
+  "fetch_commit": "d40ee50",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-17T04:29:48.159Z",
+      "fetched_at": "2026-12-17T12:17:38.478Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-17T04:30:00.669Z",
+      "fetched_at": "2026-12-17T12:17:51.274Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-17T04:30:01.964Z",
+      "fetched_at": "2026-12-17T12:17:52.606Z",
       "error": null
     }
   },
@@ -29,109 +29,109 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 45057.82,
-      "change_pct_24h": 0.0005,
-      "turnover_24h": 34201856407,
-      "turnover_rate": 0.03775359,
-      "high_24h": 45363,
+      "price": 45774.05,
+      "change_pct_24h": 0.0406,
+      "turnover_24h": 34272791847,
+      "turnover_rate": 0.03723624,
+      "high_24h": 45864.09,
       "low_24h": 42507,
-      "marketcap": 905923294934.3796,
-      "fdv": 905923294934.3796,
+      "marketcap": 920414864841.3844,
+      "fdv": 920414864841.3844,
       "marketcap_rank": 1,
       "ath": 126199.63,
       "down_from_ath": 0.64,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.1
+      "up_from_cycle_low": 0.12
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1397.77,
-      "change_pct_24h": -0.0065,
-      "turnover_24h": 10432054074,
-      "turnover_rate": 0.0610772,
-      "high_24h": 1414.79,
+      "price": 1439.81,
+      "change_pct_24h": 0.0512,
+      "turnover_24h": 11934175988,
+      "turnover_rate": 0.06782327,
+      "high_24h": 1442.62,
       "low_24h": 1304.55,
-      "marketcap": 170801117361.06586,
-      "fdv": 170801117361.06586,
-      "marketcap_rank": 3,
+      "marketcap": 175959892940.35626,
+      "fdv": 175959892940.35626,
+      "marketcap_rank": 2,
       "ath": 4956.78,
-      "down_from_ath": 0.72,
+      "down_from_ath": 0.71,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.12
+      "up_from_cycle_low": 0.16
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 55.56,
-      "change_pct_24h": -0.0068,
-      "turnover_24h": 2132158224,
-      "turnover_rate": 0.064492,
-      "high_24h": 56.22,
+      "price": 57.17,
+      "change_pct_24h": 0.0351,
+      "turnover_24h": 2276938075,
+      "turnover_rate": 0.06691884,
+      "high_24h": 57.29,
       "low_24h": 52.97,
-      "marketcap": 33060819594.415012,
-      "fdv": 35490848515.39286,
+      "marketcap": 34025368294.20943,
+      "fdv": 36526373540.83875,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.81,
       "cycle_low": 52,
-      "up_from_cycle_low": 0.07
+      "up_from_cycle_low": 0.1
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 434.44,
-      "change_pct_24h": -0.0001,
-      "turnover_24h": 496988965,
-      "turnover_rate": 0.00870693,
-      "high_24h": 437,
+      "price": 436.8,
+      "change_pct_24h": 0.0236,
+      "turnover_24h": 510559491,
+      "turnover_rate": 0.00889547,
+      "high_24h": 437.5,
       "low_24h": 416.11,
-      "marketcap": 57079711478.75468,
-      "fdv": 57079711478.75468,
+      "marketcap": 57395459986.07148,
+      "fdv": 57395459986.07148,
       "marketcap_rank": 5,
       "ath": 1375.11,
       "down_from_ath": 0.68,
       "cycle_low": 398.65,
-      "up_from_cycle_low": 0.09
+      "up_from_cycle_low": 0.1
     },
     {
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7449,
-      "change_pct_24h": -0.002,
-      "turnover_24h": 1033894872,
-      "turnover_rate": 0.02179329,
-      "high_24h": 0.7502,
+      "price": 0.7682,
+      "change_pct_24h": 0.045,
+      "turnover_24h": 1170452484,
+      "turnover_rate": 0.02392108,
+      "high_24h": 0.7688,
       "low_24h": 0.7152,
-      "marketcap": 47440977319.82375,
-      "fdv": 74410403766.14676,
+      "marketcap": 48929749074.5827,
+      "fdv": 76745518126.04755,
       "marketcap_rank": 6,
       "ath": 3.6607,
-      "down_from_ath": 0.8,
+      "down_from_ath": 0.79,
       "cycle_low": 0.6461,
-      "up_from_cycle_low": 0.15
+      "up_from_cycle_low": 0.19
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04505,
-      "change_pct_24h": 0.0047,
-      "turnover_24h": 369957716,
-      "turnover_rate": 0.05229407,
-      "high_24h": 0.04505,
+      "price": 0.04615,
+      "change_pct_24h": 0.0597,
+      "turnover_24h": 385191153,
+      "turnover_rate": 0.0531443,
+      "high_24h": 0.04619,
       "low_24h": 0.0426,
-      "marketcap": 7074563949.983996,
-      "fdv": 7074798443.611494,
+      "marketcap": 7248023946.880985,
+      "fdv": 7248518266.730385,
       "marketcap_rank": 14,
       "ath": 0.73995,
       "down_from_ath": 0.94,
       "cycle_low": 0.04156,
-      "up_from_cycle_low": 0.08
+      "up_from_cycle_low": 0.11
     }
   ],
   "etf": [
@@ -141,9 +141,9 @@
       "name": "iShares Bitcoin Trust",
       "date": "2026-12-16",
       "sponsor_fee": 0.0025,
-      "net_inflow": -140666120,
-      "cum_inflow": 59695378783.659996,
-      "net_assets": 31934289520,
+      "net_inflow": -120809280,
+      "cum_inflow": 59574569503.659996,
+      "net_assets": 30677635200,
       "mkt_price": 24.76,
       "prem_dsc": null,
       "value_traded": 1685061646,
@@ -236,152 +236,152 @@
   ],
   "news": [
     {
-      "id": "2133418989363003392",
-      "title": "USDD launches WBTC/ETH/wstETH Vault opening gift event. Participate for a chance to win limited gift boxes and other rewards.",
-      "source_link": "https://sosovalue.com/research/2133418989363003392?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_150132.html",
-      "release_time": 1797481693000
+      "id": "2133536066153607168",
+      "title": "Bullish's acquisition of Equiniti has received full regulatory approval, and the $4.2 billion transaction is expected to be completed on January 6 of next year.",
+      "source_link": "https://sosovalue.com/research/2133536066153607168?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_150193.html",
+      "release_time": 1797509607000
     },
     {
-      "id": "2133418441642299392",
-      "title": "The US has not changed its policies regarding semiconductor exports or the status of Taiwan, according to an American official, after a Chinese account of a meeting between Trump and Xi raised the prospect of a significant shift",
-      "source_link": "https://sosovalue.com/research/2133418441642299392?from=888001",
-      "original_link": "https://twitter.com/business/status/2133418164172001469",
-      "release_time": 1797481501000
+      "id": "2133535805125033984",
+      "title": "CZ jokingly responds to the controversy over BNB's level of attention: BNB holdings are worth far more than BTC",
+      "source_link": "https://sosovalue.com/research/2133535805125033984?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_150192.html",
+      "release_time": 1797509544000
     },
     {
-      "id": "2133417173688483840",
-      "title": "Indian technology stocks are headed for their biggest quarterly outperformance against Asian peers since 2000",
-      "source_link": "https://sosovalue.com/research/2133417173688483840?from=888001",
-      "original_link": "https://twitter.com/business/status/2133416911283060891",
-      "release_time": 1797481203000
+      "id": "2133535625890099200",
+      "title": "Zhao Changpeng: In terms of dollar value, he personally holds far more BNB than BTC",
+      "source_link": "https://sosovalue.com/research/2133535625890099200?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2313766",
+      "release_time": 1797509504000
     },
     {
-      "id": "2133416982178824192",
-      "title": "India's Parliamentary Committee on Finance opposes legalizing cryptocurrency at this stage and plans to strengthen regulation of overseas trading platforms\n",
-      "source_link": "https://sosovalue.com/research/2133416982178824192?from=888001",
-      "original_link": "https://www.wublock123.com/news/india-parliament-finance-panel-opposes-crypto-legalization-strengthens-offshore-exchange-regulation-73998",
-      "release_time": 1797481053000
+      "id": "2133535473263570944",
+      "title": "Binance Flash Exchange and Buy/Sell functions now support fiat-to-fiat trading.",
+      "source_link": "https://sosovalue.com/research/2133535473263570944?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a283e9-bcc1-776a-b5b9-5ff2a98cccbb",
+      "release_time": 1797509441000
     },
     {
-      "id": "2133415923993673728",
-      "title": "PJM is looking to overhaul how it lines up power capacity in a bid to meet surging demand from data centers",
-      "source_link": "https://sosovalue.com/research/2133415923993673728?from=888001",
-      "original_link": "https://twitter.com/business/status/2133415659094585499",
-      "release_time": 1797480904000
+      "id": "2133536467338784768",
+      "title": "CZ: In terms of USD value, individuals hold far more BNB than BTC\n",
+      "source_link": "https://sosovalue.com/research/2133536467338784768?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/548139",
+      "release_time": 1797509428000
     },
     {
-      "id": "2133415263952703488",
-      "title": "BTC is now at $45,000",
-      "source_link": "https://sosovalue.com/research/2133415263952703488?from=888001",
-      "original_link": "https://sosovalue.com/coins/bitcoin",
-      "release_time": 1797480810542
+      "id": "2133535457497182208",
+      "title": "US envoys Steve Witkoff and Jared Kushner traveled to Belarus to oversee an exchange of thousands of Ukrainian and Russian prisoners ahead of a series of short-term ceasefires\n\n@KateSullivanDC witnessed the exchange",
+      "source_link": "https://sosovalue.com/research/2133535457497182208?from=888001",
+      "original_link": "https://twitter.com/business/status/2133535238814933352",
+      "release_time": 1797509414000
     },
     {
-      "id": "2133415829685620736",
+      "id": "2133536646867320832",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2133415829685620736?from=888001",
-      "original_link": "https://twitter.com/wublockchain12/status/2133414440431452236",
-      "release_time": 1797480614000
+      "source_link": "https://sosovalue.com/research/2133536646867320832?from=888001",
+      "original_link": "https://twitter.com/eliz883/status/2133535229134733363",
+      "release_time": 1797509412000
     },
     {
-      "id": "2133414665627848704",
-      "title": "Some Google workers who wanted to impose time limits on kids' use of its AI chatbot worried their managers would \"barf all over\" the idea, new documents show",
-      "source_link": "https://sosovalue.com/research/2133414665627848704?from=888001",
-      "original_link": "https://twitter.com/business/status/2133414397091422499",
-      "release_time": 1797480603000
+      "id": "2133535171584675840",
+      "title": "Arkham clarifies rumors of U.S. government buying coins: related social media users fabricated screenshots using AI to gain traffic",
+      "source_link": "https://sosovalue.com/research/2133535171584675840?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_150191.html",
+      "release_time": 1797509389000
     },
     {
-      "id": "2133414466020306944",
-      "title": "The U.S. plans to seize 1.167 billion USDC, and a Binance-affiliated company claims that 342 million of these had never fallen into the hands of hackers\n",
-      "source_link": "https://sosovalue.com/research/2133414466020306944?from=888001",
-      "original_link": "https://www.wublock123.com/news/us-government-seizes-1-167b-usdc-binance-affiliate-claims-342m-not-stolen-73997",
-      "release_time": 1797480595000
+      "id": "2133535204290985984",
+      "title": "KuCoin Global: Strongly opposes the EU sanctions decision, questions procedural fairness, and will file an appeal",
+      "source_link": "https://sosovalue.com/research/2133535204290985984?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a283e8-beb5-754b-8250-b1a391a5ff6f",
+      "release_time": 1797509376000
     },
     {
-      "id": "2133415787888766976",
+      "id": "2133535823043973120",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2133415787888766976?from=888001",
-      "original_link": "https://twitter.com/mrwagmibtc/status/2133414354129227997",
-      "release_time": 1797480593000
+      "source_link": "https://sosovalue.com/research/2133535823043973120?from=888001",
+      "original_link": "https://twitter.com/Techub_News/status/2133535014696391149",
+      "release_time": 1797509361000
     },
     {
-      "id": "2133414991849291776",
+      "id": "2133535811399970816",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2133414991849291776?from=888001",
-      "original_link": "https://twitter.com/BSCNews/status/2133414130208129327",
-      "release_time": 1797480540000
+      "source_link": "https://sosovalue.com/research/2133535811399970816?from=888001",
+      "original_link": "https://twitter.com/Techub_News/status/2133535002507817234",
+      "release_time": 1797509358000
     },
     {
-      "id": "2133415011187552256",
+      "id": "2133535457582743552",
+      "title": "Amazon built custom cloud tools to meet the secrecy needs of the Israeli military, part of a yearslong push to gain a foothold within the country’s defense and intelligence services.",
+      "source_link": "https://sosovalue.com/research/2133535457582743552?from=888001",
+      "original_link": "https://twitter.com/business/status/2133534931271688395",
+      "release_time": 1797509341000
+    },
+    {
+      "id": "2133535224277716992",
+      "title": "Bullish's acquisition of Equiniti has received full regulatory approval, with settlement expected on January 6, 2027\n",
+      "source_link": "https://sosovalue.com/research/2133535224277716992?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/548138",
+      "release_time": 1797509307000
+    },
+    {
+      "id": "2133535249371623424",
+      "title": "Bullish has obtained all regulatory approvals required for the acquisition of Equiniti, and the $4.2 billion acquisition is expected to be completed on January 6, 2027.\n",
+      "source_link": "https://sosovalue.com/research/2133535249371623424?from=888001",
+      "original_link": "https://www.wublock123.com/news/bullish-acquires-equiniti-receives-all-regulatory-approvals-2027-01-06-closing-74014",
+      "release_time": 1797509237000
+    },
+    {
+      "id": "2133536656363483136",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2133415011187552256?from=888001",
-      "original_link": "https://twitter.com/walsxbt/status/2133413606683467832",
-      "release_time": 1797480415000
+      "source_link": "https://sosovalue.com/research/2133536656363483136?from=888001",
+      "original_link": "https://twitter.com/whalewatchalert/status/2133534281980846533",
+      "release_time": 1797509186000
     },
     {
-      "id": "2133412933442596864",
-      "title": "Zcash mainnet activates NU8 upgrade, adding Bonsai quantum-resistant transparent addresses",
-      "source_link": "https://sosovalue.com/research/2133412933442596864?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a2822b-f57e-70a0-8675-0ad5d1b3c683",
-      "release_time": 1797480226000
+      "id": "2133534213982515200",
+      "title": "OpenAI’s chatbot stores more sensitive information about users than they might realize",
+      "source_link": "https://sosovalue.com/research/2133534213982515200?from=888001",
+      "original_link": "https://twitter.com/business/status/2133534182491979846",
+      "release_time": 1797509162000
     },
     {
-      "id": "2133417265202069504",
+      "id": "2133535242115219456",
+      "title": "KuCoin Global: Strongly opposes the EU's sanction decision, questions procedural fairness, and will file an appeal\n",
+      "source_link": "https://sosovalue.com/research/2133535242115219456?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/548135",
+      "release_time": 1797509145000
+    },
+    {
+      "id": "2133534280512565248",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2133417265202069504?from=888001",
-      "original_link": "https://twitter.com/MikybullCrypto/status/2133412673232547883",
-      "release_time": 1797480192000
+      "source_link": "https://sosovalue.com/research/2133534280512565248?from=888001",
+      "original_link": "https://twitter.com/eckoWALLET/status/2133533601501421616",
+      "release_time": 1797509024000
     },
     {
-      "id": "2133415053172535296",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2133415053172535296?from=888001",
-      "original_link": "https://twitter.com/CoinWOfficial/status/2133412560506438021",
-      "release_time": 1797480165000
+      "id": "2133534214059687936",
+      "title": "Hon Hai said it dismissed all employees at a subsidiary linked to the alleged sale of stolen Nvidia chips to China, adding to concern about smuggling powerful AI semiconductors",
+      "source_link": "https://sosovalue.com/research/2133534214059687936?from=888001",
+      "original_link": "https://twitter.com/business/status/2133533422731534517",
+      "release_time": 1797508981000
     },
     {
-      "id": "2133412542130810880",
-      "title": "Supreme Court: Hao, former deputy director of a Beijing bureau, sentenced to 11 years in prison for selling Bitcoin and other assets obtained through bribery to cash out over 7 million yuan",
-      "source_link": "https://sosovalue.com/research/2133412542130810880?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a28227-3f76-71ec-998b-e00c3c910a53",
-      "release_time": 1797480131000
-    },
-    {
-      "id": "2133412243351240704",
-      "title": "A whale transferred 4,235.19 ETH to a new wallet and staked 4,235.05 ETH",
-      "source_link": "https://sosovalue.com/research/2133412243351240704?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a28229-5733-7520-93a2-8bc2aa119d51",
-      "release_time": 1797480057000
-    },
-    {
-      "id": "2133412187393970176",
-      "title": "South Bow and Bridger’s planned revival of a version of the canceled Keystone XL pipeline faces delays in the US that could push back a regulatory decision on the project by nearly five months",
-      "source_link": "https://sosovalue.com/research/2133412187393970176?from=888001",
-      "original_link": "https://twitter.com/business/status/2133411950155497542",
-      "release_time": 1797480020000
-    },
-    {
-      "id": "2133411857763004416",
-      "title": "CryptoQuant: Bitcoin exchange net outflow over the past seven days is 46,601 BTC, reaching a one-year high",
-      "source_link": "https://sosovalue.com/research/2133411857763004416?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_150131.html",
-      "release_time": 1797479988000
-    },
-    {
-      "id": "2133411920081973248",
-      "title": "The Supreme People’s Court released typical cases of money laundering crimes, including money laundering involving virtual currencies.",
-      "source_link": "https://sosovalue.com/research/2133411920081973248?from=888001",
-      "original_link": "https://foresightnews.pro/news/detail/120282",
-      "release_time": 1797479915000
+      "id": "2133534213382729728",
+      "title": "Bank of England holds interest rates at 4%, against expectations\n",
+      "source_link": "https://sosovalue.com/research/2133534213382729728?from=888001",
+      "original_link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "release_time": 1797508951000
     }
   ],
   "news_sentiment": {
-    "score": -0.2,
-    "bullish": 2,
-    "bearish": 3,
-    "contested": 9,
-    "total": 14,
+    "score": 1,
+    "bullish": 7,
+    "bearish": 0,
+    "contested": 8,
+    "total": 15,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
