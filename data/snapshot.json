@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-18T03:47:14.274Z",
-  "fetch_commit": "82bf9c1",
+  "fetched_at": "2026-12-18T11:55:51.045Z",
+  "fetch_commit": "3e3a2a9",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-18T03:46:59.925Z",
+      "fetched_at": "2026-12-18T11:55:37.313Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-18T03:47:12.959Z",
+      "fetched_at": "2026-12-18T11:55:49.776Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-18T03:47:14.274Z",
+      "fetched_at": "2026-12-18T11:55:51.045Z",
       "error": null
     }
   },
@@ -29,68 +29,68 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 44716.63,
-      "change_pct_24h": -0.0083,
-      "turnover_24h": 29810371295,
-      "turnover_rate": 0.03316813,
+      "price": 44532.52,
+      "change_pct_24h": -0.0272,
+      "turnover_24h": 28111940098,
+      "turnover_rate": 0.03140016,
       "high_24h": 46493.32,
-      "low_24h": 44343.18,
-      "marketcap": 898765533504.1848,
-      "fdv": 898765533504.1848,
+      "low_24h": 44206.3,
+      "marketcap": 895280167515.6348,
+      "fdv": 895280167515.6348,
       "marketcap_rank": 1,
       "ath": 126199.63,
       "down_from_ath": 0.65,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.1
+      "up_from_cycle_low": 0.09
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1427.85,
-      "change_pct_24h": 0.0214,
-      "turnover_24h": 13335097039,
-      "turnover_rate": 0.07645256,
+      "price": 1440.98,
+      "change_pct_24h": 0.0047,
+      "turnover_24h": 11881786252,
+      "turnover_rate": 0.06748191,
       "high_24h": 1508.54,
-      "low_24h": 1393.28,
-      "marketcap": 174423159214.84116,
-      "fdv": 174423159214.84116,
+      "low_24h": 1415.08,
+      "marketcap": 176073655896.19974,
+      "fdv": 176073655896.19974,
       "marketcap_rank": 2,
       "ath": 4956.78,
       "down_from_ath": 0.71,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.15
+      "up_from_cycle_low": 0.16
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 55.57,
-      "change_pct_24h": 0.0005,
-      "turnover_24h": 2228841132,
-      "turnover_rate": 0.0674204,
+      "price": 55.32,
+      "change_pct_24h": -0.0313,
+      "turnover_24h": 2300859563,
+      "turnover_rate": 0.06989013,
       "high_24h": 58.65,
-      "low_24h": 55.14,
-      "marketcap": 33058854924.608532,
-      "fdv": 35488821460.858246,
+      "low_24h": 54.89,
+      "marketcap": 32921094850.971466,
+      "fdv": 35337645357.96662,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.81,
       "cycle_low": 52,
-      "up_from_cycle_low": 0.07
+      "up_from_cycle_low": 0.06
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 433.6,
-      "change_pct_24h": -0.0009,
-      "turnover_24h": 477282592,
-      "turnover_rate": 0.00838066,
+      "price": 433.8,
+      "change_pct_24h": -0.006,
+      "turnover_24h": 425000013,
+      "turnover_rate": 0.0074574,
       "high_24h": 447.8,
-      "low_24h": 431,
-      "marketcap": 56950444499.46641,
-      "fdv": 56950444499.46641,
+      "low_24h": 429.3,
+      "marketcap": 56990395648.23251,
+      "fdv": 56990395648.23251,
       "marketcap_rank": 5,
       "ath": 1375.11,
       "down_from_ath": 0.68,
@@ -101,32 +101,32 @@
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7675,
-      "change_pct_24h": 0.0312,
-      "turnover_24h": 1596903564,
-      "turnover_rate": 0.03268049,
+      "price": 0.76,
+      "change_pct_24h": -0.0105,
+      "turnover_24h": 1630875657,
+      "turnover_rate": 0.03369699,
       "high_24h": 0.7923,
-      "low_24h": 0.7431,
-      "marketcap": 48864125281.39897,
-      "fdv": 76642588270.39664,
+      "low_24h": 0.7537,
+      "marketcap": 48398253068.34493,
+      "fdv": 75911875257.402,
       "marketcap_rank": 6,
       "ath": 3.6607,
       "down_from_ath": 0.79,
       "cycle_low": 0.6461,
-      "up_from_cycle_low": 0.19
+      "up_from_cycle_low": 0.18
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04587,
-      "change_pct_24h": 0.0202,
-      "turnover_24h": 454865706,
-      "turnover_rate": 0.06316219,
+      "price": 0.04584,
+      "change_pct_24h": -0.0056,
+      "turnover_24h": 463253007,
+      "turnover_rate": 0.06435014,
       "high_24h": 0.04802,
-      "low_24h": 0.04486,
-      "marketcap": 7201551071.725589,
-      "fdv": 7201805788.853903,
+      "low_24h": 0.04537,
+      "marketcap": 7198943268.326612,
+      "fdv": 7199070574.179884,
       "marketcap_rank": 14,
       "ath": 0.73995,
       "down_from_ath": 0.94,
@@ -141,9 +141,9 @@
       "name": "iShares Bitcoin Trust",
       "date": "2026-12-17",
       "sponsor_fee": 0.0025,
-      "net_inflow": -120809280,
-      "cum_inflow": 59574569503.659996,
-      "net_assets": 30677635200,
+      "net_inflow": -36422400,
+      "cum_inflow": 59538147103.659996,
+      "net_assets": 32202604799.999996,
       "mkt_price": 26.05,
       "prem_dsc": null,
       "value_traded": 1717990399,
@@ -173,6 +173,7 @@
       "cum_inflow": 826873502.6949999,
       "net_assets": 1245942573.2,
       "mkt_price": 15.4,
+      "prem_dsc": null,
       "value_traded": 31919507,
       "volume": "2061041"
     },
@@ -235,151 +236,151 @@
   ],
   "news": [
     {
-      "id": "2133770767397154816",
-      "title": "Senoko Energy plans to invest as much as S$2.5 billion ($1.9 billion) in new gas-fired power capacity in Singapore to meet rising demand from data centers and advanced manufacturing.",
-      "source_link": "https://sosovalue.com/research/2133770767397154816?from=888001",
-      "original_link": "https://twitter.com/business/status/2133769731341500432",
-      "release_time": 1797565322000
+      "id": "2133893375104614400",
+      "title": "BNB Chain expands tokenized gold business, introducing physical gold supported by the Hong Kong Gold Exchange",
+      "source_link": "https://sosovalue.com/research/2133893375104614400?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_150376.html",
+      "release_time": 1797594794000
     },
     {
-      "id": "2133770623746179072",
+      "id": "2133892929856598016",
+      "title": "Binance Wallet will stop supporting the Cyber chain on January 22, 2027.",
+      "source_link": "https://sosovalue.com/research/2133892929856598016?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a288fe-0d7f-73bd-b77f-c75ae837adf4",
+      "release_time": 1797594658000
+    },
+    {
+      "id": "2133893640553725952",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2133770623746179072?from=888001",
-      "original_link": "https://twitter.com/whale_alert/status/2133769681148215621",
-      "release_time": 1797565310000
+      "source_link": "https://sosovalue.com/research/2133893640553725952?from=888001",
+      "original_link": "https://twitter.com/MetisL2/status/2133892616127397922",
+      "release_time": 1797594620000
     },
     {
-      "id": "2133770702305751040",
+      "id": "2133892857009926144",
+      "title": "Chainflip resumes deposits and withdrawals following $12.3M hack",
+      "source_link": "https://sosovalue.com/research/2133892857009926144?from=888001",
+      "original_link": "https://crypto.news/chainflip-restores-deposits-withdrawals-after-hack/",
+      "release_time": 1797594618000
+    },
+    {
+      "id": "2133893830106906624",
+      "title": "Starknet co-founder: Quantum-resistant migration cannot rely solely on timelines; cryptographic schemes and overall security must also be examined\n",
+      "source_link": "https://sosovalue.com/research/2133893830106906624?from=888001",
+      "original_link": "https://www.wublock123.com/news/starknet-cofounders-post-quantum-migration-crypto-crypto-scheme-security-74093",
+      "release_time": 1797594599000
+    },
+    {
+      "id": "2133893275643150336",
+      "title": "BNB Chain to introduce tokenized gold backed by the Hong Kong Gold Exchange, exploring trading, lending, and DeFi yield use cases",
+      "source_link": "https://sosovalue.com/research/2133893275643150336?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2314052",
+      "release_time": 1797594589000
+    },
+    {
+      "id": "2133892558803300352",
+      "title": "BNB Chain will introduce tokenized gold backed by the Hong Kong Gold Exchange and explore trading, lending, and DeFi yield use cases\n",
+      "source_link": "https://sosovalue.com/research/2133892558803300352?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/548591",
+      "release_time": 1797594577000
+    },
+    {
+      "id": "2133892423050457088",
+      "title": "Bitcoin's quantum-resistant upgrade plan undergoes adjustment: controversial mechanism removed, multiple signature combinations retained",
+      "source_link": "https://sosovalue.com/research/2133892423050457088?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_150375.html",
+      "release_time": 1797594565000
+    },
+    {
+      "id": "2133893627600039936",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2133770702305751040?from=888001",
-      "original_link": "https://twitter.com/whale_alert/status/2133769541909930495",
-      "release_time": 1797565276000
+      "source_link": "https://sosovalue.com/research/2133893627600039936?from=888001",
+      "original_link": "https://twitter.com/LorenzoProtocol/status/2133892232164126958",
+      "release_time": 1797594528000
     },
     {
-      "id": "2133769566727917568",
-      "title": "a16z Frontier launches post-quantum zero-knowledge zkVM Lattice Jolt, capable of proving 5 million RISC-V cycles per second on CPU",
-      "source_link": "https://sosovalue.com/research/2133769566727917568?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2313969",
-      "release_time": 1797565263000
+      "id": "2133892206012002304",
+      "title": "Starknet co-founder: Blockchain's post-quantum migration must balance upgrade progress and overall security",
+      "source_link": "https://sosovalue.com/research/2133892206012002304?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2314050",
+      "release_time": 1797594517000
     },
     {
-      "id": "2133769279602642944",
-      "title": "a16z Frontier research partner: Lattice Jolt has achieved native zero-knowledge and significantly improved performance",
-      "source_link": "https://sosovalue.com/research/2133769279602642944?from=888001",
-      "original_link": "https://foresightnews.pro/news/detail/120389",
-      "release_time": 1797565122000
+      "id": "2133891548169588736",
+      "title": "Eli Lilly is planning a fast launch across Europe for its new obesity and diabetes pill Foundayo",
+      "source_link": "https://sosovalue.com/research/2133891548169588736?from=888001",
+      "original_link": "https://twitter.com/business/status/2133891298801135687",
+      "release_time": 1797594306000
     },
     {
-      "id": "2133770729787445248",
+      "id": "2133892137649655808",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2133770729787445248?from=888001",
-      "original_link": "https://twitter.com/justinsuntron/status/2133768693616386265",
-      "release_time": 1797565074000
+      "source_link": "https://sosovalue.com/research/2133892137649655808?from=888001",
+      "original_link": "https://twitter.com/alt_layer/status/2133891275707543930",
+      "release_time": 1797594300000
     },
     {
-      "id": "2133769244185067520",
-      "title": "The Ethereum client is preparing to raise the Gas limit to 200 million, and Lodestar has merged the related changes.\n",
-      "source_link": "https://sosovalue.com/research/2133769244185067520?from=888001",
-      "original_link": "https://www.wublock123.com/news/ethereum-clients-raise-gas-limit-to-200m-lodestar-merged-74067",
-      "release_time": 1797565037000
+      "id": "2133891140151889920",
+      "title": "U.S. stock market 'Trifecta Day' arrives tonight: Citigroup expects record $7.6 trillion in options expiring",
+      "source_link": "https://sosovalue.com/research/2133891140151889920?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_150374.html",
+      "release_time": 1797594259000
     },
     {
-      "id": "2133769274489171968",
-      "title": "Completed the first institutional fund subscription transaction for USDC, and U.S. Bancorp will exchange USDC for USD\n",
-      "source_link": "https://sosovalue.com/research/2133769274489171968?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/548451",
-      "release_time": 1797565025000
+      "id": "2133891343446671360",
+      "title": "U.S. stocks may see the largest options expiration in history on “triple witching” day, with Citi estimating it at $7.6 trillion.\n",
+      "source_link": "https://sosovalue.com/research/2133891343446671360?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/548587",
+      "release_time": 1797594135000
     },
     {
-      "id": "2133769832126697472",
+      "id": "2133892567750365184",
+      "title": "Pieter Wuille revises the Bitcoin quantum-resistant upgrade proposal Waystone, removing the Tripwire mechanism\n",
+      "source_link": "https://sosovalue.com/research/2133892567750365184?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/548585",
+      "release_time": 1797594093000
+    },
+    {
+      "id": "2133891138126041088",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2133769832126697472?from=888001",
-      "original_link": "https://twitter.com/AstarNetwork/status/2133768425675833385",
-      "release_time": 1797565010000
+      "source_link": "https://sosovalue.com/research/2133891138126041088?from=888001",
+      "original_link": "https://twitter.com/z0r0zzz/status/2133890364616425674",
+      "release_time": 1797594083000
     },
     {
-      "id": "2133768241658331136",
-      "title": "Renesas Electronics agreed to buy Aras, a US maker of product development software, from private investment firm GI Partners in a $2.25 billion all-cash deal.",
-      "source_link": "https://sosovalue.com/research/2133768241658331136?from=888001",
-      "original_link": "https://twitter.com/business/status/2133768221861831081",
-      "release_time": 1797564962000
+      "id": "2133891352290525184",
+      "title": "Data: Open Interest in Gate USD-margined Perps reached $4.845 billion, ranking second among global CEXs.\n",
+      "source_link": "https://sosovalue.com/research/2133891352290525184?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/548584",
+      "release_time": 1797594040000
     },
     {
-      "id": "2133768266270765056",
-      "title": "U.S. Bancorp completes its first institutional fund subscription transaction using USDC",
-      "source_link": "https://sosovalue.com/research/2133768266270765056?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a28738-a8f3-77f9-a3a3-9cce8ea6eea5",
-      "release_time": 1797564945000
+      "id": "2133892573391089664",
+      "title": "MegaETH launches inference market Gray, Claude price drops to one-third of official rate\n",
+      "source_link": "https://sosovalue.com/research/2133892573391089664?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2314049",
+      "release_time": 1797594030000
     },
     {
-      "id": "2133767999031300096",
-      "title": "U.S. Bank Completes First USDC Stablecoin Fund Subscription Transaction\n",
-      "source_link": "https://sosovalue.com/research/2133767999031300096?from=888001",
-      "original_link": "https://www.wublock123.com/news/us-bank-completes-first-usdc-stablecoin-fund-subscription-74066",
-      "release_time": 1797564826000
-    },
-    {
-      "id": "2133768000750092288",
-      "title": "SlowMist: Auric Network attacked, loss of approximately 26.2 million AUSC and 1.464 WETH\n",
-      "source_link": "https://sosovalue.com/research/2133768000750092288?from=888001",
-      "original_link": "https://www.wublock123.com/news/auric-network-exploited-loss-26m-ausc-1-464-weth-74065",
-      "release_time": 1797564770000
-    },
-    {
-      "id": "2133767984002494464",
-      "title": "Justin Sun: Cryptocurrency will complete its underlying upgrade earlier than traditional finance and become the most trusted financial infrastructure for AI.\n",
-      "source_link": "https://sosovalue.com/research/2133767984002494464?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/548449",
-      "release_time": 1797564646000
-    },
-    {
-      "id": "2133768309880619008",
+      "id": "2133891385581588480",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2133768309880619008?from=888001",
-      "original_link": "https://twitter.com/BoredApeGazette/status/2133766874609721416",
-      "release_time": 1797564641000
+      "source_link": "https://sosovalue.com/research/2133891385581588480?from=888001",
+      "original_link": "https://twitter.com/ardizor/status/2133889873849233500",
+      "release_time": 1797593966000
     },
     {
-      "id": "2133767992992563200",
-      "title": "Four U.S. states sue AI giants including Anthropic and OpenAI, accusing them of developing high-risk technologies that threaten public safety\n",
-      "source_link": "https://sosovalue.com/research/2133767992992563200?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/548448",
-      "release_time": 1797564625000
-    },
-    {
-      "id": "2133766774805622784",
-      "title": "AguilaTrades' partial position was liquidated, resulting in consecutive losses of approximately $1.74 million within 8 hours",
-      "source_link": "https://sosovalue.com/research/2133766774805622784?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_150316.html",
-      "release_time": 1797564610000
-    },
-    {
-      "id": "2133766784764575744",
-      "title": "AguilaTrades was partially liquidated, suffering three consecutive losses within less than 8 hours, with a cumulative loss of $1.74 million\n",
-      "source_link": "https://sosovalue.com/research/2133766784764575744?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/548447",
-      "release_time": 1797564594000
-    },
-    {
-      "id": "2133766755016896512",
-      "title": "Vietnam’s new regulations on reporting and information disclosure in the crypto asset pilot market officially take effect\n",
-      "source_link": "https://sosovalue.com/research/2133766755016896512?from=888001",
-      "original_link": "https://www.wublock123.com/news/vietnam-crypto-asset-pilot-market-report-disclosure-rules-effective-74064",
-      "release_time": 1797564580000
-    },
-    {
-      "id": "2133766795663638528",
-      "title": "AguilaTrades suffered three consecutive trading losses within 8 hours, totaling $1.74 million in losses",
-      "source_link": "https://sosovalue.com/research/2133766795663638528?from=888001",
-      "original_link": "https://foresightnews.pro/news/detail/120388",
-      "release_time": 1797564557000
+      "id": "2133890304513376256",
+      "title": "Bain Capital-owned Bridge Data Centres is terminating its contract with a US tenant in Malaysia",
+      "source_link": "https://sosovalue.com/research/2133890304513376256?from=888001",
+      "original_link": "https://twitter.com/business/status/2133889778160472139",
+      "release_time": 1797593943000
     }
   ],
   "news_sentiment": {
-    "score": -0.6,
-    "bullish": 1,
-    "bearish": 4,
-    "contested": 10,
+    "score": 0.33,
+    "bullish": 2,
+    "bearish": 1,
+    "contested": 12,
     "total": 15,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
