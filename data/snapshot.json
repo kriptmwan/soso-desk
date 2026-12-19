@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-19T03:42:51.336Z",
-  "fetch_commit": "1bd21aa",
+  "fetched_at": "2026-12-19T11:26:14.802Z",
+  "fetch_commit": "834b617",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-19T03:42:38.228Z",
+      "fetched_at": "2026-12-19T11:26:01.875Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-19T03:42:50.066Z",
+      "fetched_at": "2026-12-19T11:26:13.564Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-19T03:42:51.335Z",
+      "fetched_at": "2026-12-19T11:26:14.801Z",
       "error": null
     }
   },
@@ -29,35 +29,35 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 46871.5,
-      "change_pct_24h": 0.0494,
-      "turnover_24h": 29164592971,
-      "turnover_rate": 0.03094225,
-      "high_24h": 47279.22,
+      "price": 47221.19,
+      "change_pct_24h": 0.06,
+      "turnover_24h": 28573008321,
+      "turnover_rate": 0.0300872,
+      "high_24h": 47478,
       "low_24h": 43817.8,
-      "marketcap": 942549127584.2028,
-      "fdv": 942549127584.2028,
+      "marketcap": 949673298272.1075,
+      "fdv": 949673298272.1075,
       "marketcap_rank": 1,
       "ath": 126199.63,
       "down_from_ath": 0.63,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.15
+      "up_from_cycle_low": 0.16
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1560.6,
-      "change_pct_24h": 0.0939,
-      "turnover_24h": 12028760319,
-      "turnover_rate": 0.06306216,
-      "high_24h": 1574.21,
+      "price": 1569.31,
+      "change_pct_24h": 0.0889,
+      "turnover_24h": 12483371575,
+      "turnover_rate": 0.06507596,
+      "high_24h": 1589.97,
       "low_24h": 1419.53,
-      "marketcap": 190744495325.4007,
-      "fdv": 190744495325.4007,
+      "marketcap": 191827695489.6935,
+      "fdv": 191827695489.6935,
       "marketcap_rank": 2,
       "ath": 4956.78,
-      "down_from_ath": 0.69,
+      "down_from_ath": 0.68,
       "cycle_low": 1243.2,
       "up_from_cycle_low": 0.26
     },
@@ -65,73 +65,73 @@
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 59.42,
-      "change_pct_24h": 0.0701,
-      "turnover_24h": 3320215085,
-      "turnover_rate": 0.09387093,
-      "high_24h": 59.97,
+      "price": 60.07,
+      "change_pct_24h": 0.0845,
+      "turnover_24h": 3503924095,
+      "turnover_rate": 0.09798341,
+      "high_24h": 60.66,
       "low_24h": 54.66,
-      "marketcap": 35370002703.55588,
-      "fdv": 37970174704.01272,
+      "marketcap": 35760382408.076515,
+      "fdv": 38389254260.92326,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.8,
       "cycle_low": 52,
-      "up_from_cycle_low": 0.14
+      "up_from_cycle_low": 0.16
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 450.6,
-      "change_pct_24h": 0.0404,
-      "turnover_24h": 485831598,
-      "turnover_rate": 0.00820482,
-      "high_24h": 454.8,
+      "price": 455.9,
+      "change_pct_24h": 0.0509,
+      "turnover_24h": 483498313,
+      "turnover_rate": 0.00806971,
+      "high_24h": 457.63,
       "low_24h": 428.1,
-      "marketcap": 59212939908.00419,
-      "fdv": 59212939908.00419,
+      "marketcap": 59915217350.654236,
+      "fdv": 59915217350.654236,
       "marketcap_rank": 5,
       "ath": 1375.11,
       "down_from_ath": 0.67,
       "cycle_low": 398.65,
-      "up_from_cycle_low": 0.13
+      "up_from_cycle_low": 0.14
     },
     {
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7887,
-      "change_pct_24h": 0.0283,
-      "turnover_24h": 1705394453,
-      "turnover_rate": 0.0339456,
-      "high_24h": 0.7947,
+      "price": 0.7984,
+      "change_pct_24h": 0.0497,
+      "turnover_24h": 1707867310,
+      "turnover_rate": 0.03357855,
+      "high_24h": 0.8028,
       "low_24h": 0.7483,
-      "marketcap": 50239046226.06237,
-      "fdv": 78799129480.52438,
+      "marketcap": 50861859002.937325,
+      "fdv": 79776001223.39665,
       "marketcap_rank": 6,
       "ath": 3.6607,
       "down_from_ath": 0.78,
       "cycle_low": 0.6461,
-      "up_from_cycle_low": 0.22
+      "up_from_cycle_low": 0.24
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04939,
-      "change_pct_24h": 0.0781,
-      "turnover_24h": 445331459,
-      "turnover_rate": 0.05739932,
-      "high_24h": 0.04998,
+      "price": 0.05058,
+      "change_pct_24h": 0.1017,
+      "turnover_24h": 460887153,
+      "turnover_rate": 0.05800107,
+      "high_24h": 0.05061,
       "low_24h": 0.04531,
-      "marketcap": 7758479545.731113,
-      "fdv": 7759076220.598788,
+      "marketcap": 7946183220.564721,
+      "fdv": 7946980848.578594,
       "marketcap_rank": 13,
       "ath": 0.73995,
       "down_from_ath": 0.93,
       "cycle_low": 0.04156,
-      "up_from_cycle_low": 0.19
+      "up_from_cycle_low": 0.22
     }
   ],
   "etf": [
@@ -141,10 +141,11 @@
       "name": "iShares Bitcoin Trust",
       "date": "2026-12-18",
       "sponsor_fee": 0.0025,
-      "net_inflow": -36422400,
-      "cum_inflow": 59538147103.659996,
-      "net_assets": 32202604799.999996,
+      "net_inflow": 18569520,
+      "cum_inflow": 59556716623.659996,
+      "net_assets": 31942669320,
       "mkt_price": 25.82,
+      "prem_dsc": null,
       "value_traded": 1386118399,
       "volume": "54225032"
     },
@@ -158,6 +159,7 @@
       "cum_inflow": 9909372954.825,
       "net_assets": 7698839949.72032,
       "mkt_price": 39.67,
+      "prem_dsc": null,
       "value_traded": 261338338,
       "volume": "6636212"
     },
@@ -171,6 +173,7 @@
       "cum_inflow": 826873502.6949999,
       "net_assets": 1235095700.93,
       "mkt_price": 15.4,
+      "prem_dsc": null,
       "value_traded": 31919507,
       "volume": "2061041"
     },
@@ -184,7 +187,6 @@
       "cum_inflow": -5536952995,
       "net_assets": 1011858434.0500001,
       "mkt_price": 11.96,
-      "prem_dsc": null,
       "value_traded": 38511488,
       "volume": "3251368"
     },
@@ -198,7 +200,6 @@
       "cum_inflow": 386427191.2,
       "net_assets": 157867233.12,
       "mkt_price": 10.72,
-      "prem_dsc": null,
       "value_traded": 7244773,
       "volume": "681392"
     },
@@ -226,158 +227,159 @@
       "cum_inflow": 118592009.754,
       "net_assets": 77970408.034,
       "mkt_price": 4.34,
+      "prem_dsc": null,
       "value_traded": 4449448,
       "volume": "1041598"
     }
   ],
   "news": [
     {
-      "id": "2134132199850635264",
+      "id": "2134248023434952704",
+      "title": "DWF Labs: The meme coin market has cooled, and no project launched this year has reached a $1 billion market cap",
+      "source_link": "https://sosovalue.com/research/2134248023434952704?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a28e09-fa6f-77a4-90f5-9cd92e93662e",
+      "release_time": 1797679325000
+    },
+    {
+      "id": "2134247414136799232",
+      "title": "Metaplanet's extraordinary general meeting was postponed to December 30 because the statutory quorum was not met.\n",
+      "source_link": "https://sosovalue.com/research/2134247414136799232?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/548940",
+      "release_time": 1797679070000
+    },
+    {
+      "id": "2134247422959681536",
+      "title": "Grayscale states that HYPE's valuation is 26 times lower than the average price-to-earnings ratio of listed exchanges and market data companies, with a forward P/E ratio ranging from 10 to 23 times\n",
+      "source_link": "https://sosovalue.com/research/2134247422959681536?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/548941",
+      "release_time": 1797678970000
+    },
+    {
+      "id": "2134246989239287808",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134132199850635264?from=888001",
-      "original_link": "https://twitter.com/Kalshi/status/2134132003083809091",
-      "release_time": 1797651694000
+      "source_link": "https://sosovalue.com/research/2134246989239287808?from=888001",
+      "original_link": "https://twitter.com/GEODNET/status/2134246161657598300",
+      "release_time": 1797678911000
     },
     {
-      "id": "2134131670853046272",
-      "title": "A trader altoshi with a position value of $19.23 million, who previously made a profit of over $2 million, is long 12.354 thousand ETH on Hyperliquid with 20x leverage.\n",
-      "source_link": "https://sosovalue.com/research/2134131670853046272?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/548870",
-      "release_time": 1797651478000
+      "id": "2134246225465176064",
+      "title": "Grayscale: HYPE's current P/E ratio is 12 to 27 times, and the 2027 earnings forecast corresponds to a forward P/E ratio of 10 to 23 times.",
+      "source_link": "https://sosovalue.com/research/2134246225465176064?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a28e03-64cb-7761-b5af-a817564dbd60",
+      "release_time": 1797678893000
     },
     {
-      "id": "2134131177050308608",
+      "id": "2134246505233641472",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134131177050308608?from=888001",
-      "original_link": "https://twitter.com/blockTVBee/status/2134129824163873215",
-      "release_time": 1797651174000
+      "source_link": "https://sosovalue.com/research/2134246505233641472?from=888001",
+      "original_link": "https://twitter.com/yuyue_chris/status/2134245373602582943",
+      "release_time": 1797678724000
     },
     {
-      "id": "2134129669443551232",
-      "title": "Bytedance Seedance 2.6 opens API, Flash version price drops nearly 40%",
-      "source_link": "https://sosovalue.com/research/2134129669443551232?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2314201",
-      "release_time": 1797651122000
+      "id": "2134244590803976192",
+      "title": "LayerZero: Governance will natively migrate to Zero, and the next fee switch vote will have no minimum voting threshold",
+      "source_link": "https://sosovalue.com/research/2134244590803976192?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a28dfd-7e31-75e4-aa83-052e9290be8a",
+      "release_time": 1797678507000
     },
     {
-      "id": "2134131663492042752",
-      "title": "Vitalik: Research on unadopted protocol improvements is equally important, providing Ethereum with more options and preparedness",
-      "source_link": "https://sosovalue.com/research/2134131663492042752?from=888001",
-      "original_link": "https://foresightnews.pro/news/detail/120469",
-      "release_time": 1797651050000
+      "id": "2134244899880562688",
+      "title": "Velo: A third-party cross-chain bridge partner's account was attacked, and approximately 829.2 million VELO was transferred out.",
+      "source_link": "https://sosovalue.com/research/2134244899880562688?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/120490",
+      "release_time": 1797678473000
     },
     {
-      "id": "2134130688115036160",
+      "id": "2134245465252384768",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134130688115036160?from=888001",
-      "original_link": "https://twitter.com/defiprime/status/2134129273384341631",
-      "release_time": 1797651043000
+      "source_link": "https://sosovalue.com/research/2134245465252384768?from=888001",
+      "original_link": "https://twitter.com/QuipuSwap/status/2134243733050912917",
+      "release_time": 1797678332000
     },
     {
-      "id": "2134129228821266432",
+      "id": "2134243443483996160",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134129228821266432?from=888001",
-      "original_link": "https://twitter.com/ChainCatcher_/status/2134128601473646654",
-      "release_time": 1797650883000
+      "source_link": "https://sosovalue.com/research/2134243443483996160?from=888001",
+      "original_link": "https://twitter.com/0xSweep/status/2134243072934662612",
+      "release_time": 1797678175000
     },
     {
-      "id": "2134129118971383808",
+      "id": "2134242629210820608",
+      "title": "A fire broke out Saturday at a Safran SA site in Molsheim, in eastern France, classified as a high-risk site under the Seveso label, Agence France-Presse reported on Saturday, citing local authorities.",
+      "source_link": "https://sosovalue.com/research/2134242629210820608?from=888001",
+      "original_link": "https://twitter.com/business/status/2134242401522729027",
+      "release_time": 1797678015000
+    },
+    {
+      "id": "2134243927764205568",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134129118971383808?from=888001",
-      "original_link": "https://twitter.com/AltcoinSherpa/status/2134128299249164442",
-      "release_time": 1797650811000
+      "source_link": "https://sosovalue.com/research/2134243927764205568?from=888001",
+      "original_link": "https://twitter.com/_WOO_X/status/2134242363673313499",
+      "release_time": 1797678006000
     },
     {
-      "id": "2134128332246843392",
-      "title": "Vitalik: Honoring contributors who have spent years working on Ethereum improvements that were never launched, whose proposals have preserved upgrade options for Ethereum",
-      "source_link": "https://sosovalue.com/research/2134128332246843392?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a28c56-7a3a-7422-bea4-e8c71a31fd94",
-      "release_time": 1797650784000
+      "id": "2134242351018799104",
+      "title": "Analyst: Continued institutional selling is deepening Bitcoin’s decline; $30 thousand to $35 thousand may mark the cycle bottom.",
+      "source_link": "https://sosovalue.com/research/2134242351018799104?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_150509.html",
+      "release_time": 1797677993000
     },
     {
-      "id": "2134128703965102080",
+      "id": "2134243424933203968",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134128703965102080?from=888001",
-      "original_link": "https://twitter.com/laurashin/status/2134127859816181886",
-      "release_time": 1797650706000
+      "source_link": "https://sosovalue.com/research/2134243424933203968?from=888001",
+      "original_link": "https://twitter.com/GordonGekko/status/2134242300373213436",
+      "release_time": 1797677991000
     },
     {
-      "id": "2134129170108338176",
+      "id": "2134247734692937728",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134129170108338176?from=888001",
-      "original_link": "https://twitter.com/NintendoDoomed/status/2134127299247341748",
-      "release_time": 1797650572000
+      "source_link": "https://sosovalue.com/research/2134247734692937728?from=888001",
+      "original_link": "https://twitter.com/CryptoTony__/status/2134242085742264423",
+      "release_time": 1797677940000
     },
     {
-      "id": "2134129120011571200",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2134129120011571200?from=888001",
-      "original_link": "https://twitter.com/MarioNawfal/status/2134127233199448132",
-      "release_time": 1797650557000
+      "id": "2134242212071571456",
+      "title": "Velo: Approximately 829.2 million VELO tokens were transferred without authorization from the Stellar accounts of Velo's third-party cross-chain bridge partners",
+      "source_link": "https://sosovalue.com/research/2134242212071571456?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a28df4-d111-7200-97ac-0661f0733678",
+      "release_time": 1797677938000
     },
     {
-      "id": "2134126593442533376",
-      "title": "Vitalik: Proposals not adopted also preserve upgrade options for Ethereum\n",
-      "source_link": "https://sosovalue.com/research/2134126593442533376?from=888001",
-      "original_link": "https://www.wublock123.com/news/vitalik-unadopted-proposals-preserve-ethereum-upgrade-options-74142",
-      "release_time": 1797650398000
+      "id": "2134242053202243584",
+      "title": "Data: Approximately 829.2 million VELO tokens were transferred unauthorizedly from a third-party cross-chain bridge partner's Stellar account; VELO has suspended related bridging services",
+      "source_link": "https://sosovalue.com/research/2134242053202243584?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2314251",
+      "release_time": 1797677904000
     },
     {
-      "id": "2134126533496926208",
-      "title": "Vitalik: Research on Ethereum protocol upgrades that were not adopted is equally important, and they may still be re-enabled in the future.",
-      "source_link": "https://sosovalue.com/research/2134126533496926208?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_150481.html",
-      "release_time": 1797650379000
+      "id": "2134242428405383168",
+      "title": "About 829.2 million VELO tokens were transferred unauthorizedly from the Stellar account of a third-party cross-chain bridge partner, and VELO has suspended related bridging services\n",
+      "source_link": "https://sosovalue.com/research/2134242428405383168?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/548938",
+      "release_time": 1797677862000
     },
     {
-      "id": "2134126251190906880",
-      "title": "Panoptic V2遭攻击，团队已暂停市场并关闭交易界面",
-      "source_link": "https://sosovalue.com/research/2134126251190906880?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2314199",
-      "release_time": 1797650311000
+      "id": "2134242413564260352",
+      "title": "EVAA Protocol confirms it has experienced a security incident, and the protocol has been temporarily frozen",
+      "source_link": "https://sosovalue.com/research/2134242413564260352?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/120489",
+      "release_time": 1797677779000
     },
     {
-      "id": "2134126225316245504",
-      "title": "Vitalik: Protocol improvement work that Ethereum has not yet adopted remains critical",
-      "source_link": "https://sosovalue.com/research/2134126225316245504?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2314198",
-      "release_time": 1797650269000
-    },
-    {
-      "id": "2134126620738449408",
-      "title": "Vitalik: Unadopted protocol improvement work on Ethereum remains critical\n",
-      "source_link": "https://sosovalue.com/research/2134126620738449408?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/548866",
-      "release_time": 1797650254000
-    },
-    {
-      "id": "2134127734621437952",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2134127734621437952?from=888001",
-      "original_link": "https://twitter.com/Pell_Network/status/2134125906507739263",
-      "release_time": 1797650240000
-    },
-    {
-      "id": "2134129265868492800",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2134129265868492800?from=888001",
-      "original_link": "https://twitter.com/JesusMartinez/status/2134125794108780775",
-      "release_time": 1797650214000
-    },
-    {
-      "id": "2134129259891609600",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2134129259891609600?from=888001",
-      "original_link": "https://twitter.com/VitalikButerin/status/2134125605926904042",
-      "release_time": 1797650169000
+      "id": "2134241332993851392",
+      "title": "VELO disclosed a cross-chain bridge security incident: approximately 829.2 million tokens were illicitly transferred from the partner's Stellar account",
+      "source_link": "https://sosovalue.com/research/2134241332993851392?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_150508.html",
+      "release_time": 1797677752000
     }
   ],
   "news_sentiment": {
     "score": 0,
     "bullish": 1,
     "bearish": 1,
-    "contested": 7,
-    "total": 9,
+    "contested": 11,
+    "total": 13,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
