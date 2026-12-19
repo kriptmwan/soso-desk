@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-19T16:28:11.102Z",
-  "fetch_commit": "aab2738",
+  "fetched_at": "2026-12-19T20:50:56.080Z",
+  "fetch_commit": "d0f73c4",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-19T16:27:57.572Z",
+      "fetched_at": "2026-12-19T20:50:42.986Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-19T16:28:09.809Z",
+      "fetched_at": "2026-12-19T20:50:54.781Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-19T16:28:11.102Z",
+      "fetched_at": "2026-12-19T20:50:56.080Z",
       "error": null
     }
   },
@@ -29,68 +29,68 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 47212.97,
-      "change_pct_24h": 0.034,
-      "turnover_24h": 23757086399,
-      "turnover_rate": 0.02501877,
+      "price": 47064.73,
+      "change_pct_24h": 0.0344,
+      "turnover_24h": 21685905164,
+      "turnover_rate": 0.02290931,
       "high_24h": 47478,
-      "low_24h": 45218.1,
-      "marketcap": 949570693195.489,
-      "fdv": 949570693195.489,
+      "low_24h": 45513.53,
+      "marketcap": 946597741057.313,
+      "fdv": 946597741057.313,
       "marketcap_rank": 1,
       "ath": 126199.63,
       "down_from_ath": 0.63,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.16
+      "up_from_cycle_low": 0.15
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1562.71,
-      "change_pct_24h": 0.0424,
-      "turnover_24h": 10446893881,
-      "turnover_rate": 0.05468617,
+      "price": 1551.09,
+      "change_pct_24h": 0.0396,
+      "turnover_24h": 9312319040,
+      "turnover_rate": 0.04911178,
       "high_24h": 1589.97,
-      "low_24h": 1485.99,
-      "marketcap": 191033547174.0743,
-      "fdv": 191033547174.0743,
+      "low_24h": 1493.25,
+      "marketcap": 189614767330.6392,
+      "fdv": 189614767330.6392,
       "marketcap_rank": 2,
       "ath": 4956.78,
-      "down_from_ath": 0.68,
+      "down_from_ath": 0.69,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.26
+      "up_from_cycle_low": 0.25
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 60.29,
-      "change_pct_24h": 0.0605,
-      "turnover_24h": 3203378590,
-      "turnover_rate": 0.08923794,
+      "price": 59.99,
+      "change_pct_24h": 0.049,
+      "turnover_24h": 2768863030,
+      "turnover_rate": 0.07751849,
       "high_24h": 60.69,
-      "low_24h": 56.68,
-      "marketcap": 35897048405.26109,
-      "fdv": 38536056588.224464,
+      "low_24h": 57.09,
+      "marketcap": 35718744381.19857,
+      "fdv": 38344643859.95879,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.8,
       "cycle_low": 52,
-      "up_from_cycle_low": 0.16
+      "up_from_cycle_low": 0.15
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 455.7,
-      "change_pct_24h": 0.0289,
-      "turnover_24h": 440544644,
-      "turnover_rate": 0.00735554,
+      "price": 453.4,
+      "change_pct_24h": 0.0253,
+      "turnover_24h": 393856980,
+      "turnover_rate": 0.00660932,
       "high_24h": 457.63,
-      "low_24h": 439.9,
-      "marketcap": 59892882330.02642,
-      "fdv": 59892882330.02642,
+      "low_24h": 441.7,
+      "marketcap": 59591124263.58014,
+      "fdv": 59591124263.58014,
       "marketcap_rank": 5,
       "ath": 1375.11,
       "down_from_ath": 0.67,
@@ -101,37 +101,37 @@
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7975,
-      "change_pct_24h": 0.0345,
-      "turnover_24h": 1487402405,
-      "turnover_rate": 0.02927503,
+      "price": 0.7914,
+      "change_pct_24h": 0.0311,
+      "turnover_24h": 1334931520,
+      "turnover_rate": 0.02647638,
       "high_24h": 0.8028,
-      "low_24h": 0.7617,
-      "marketcap": 50807880046.10638,
-      "fdv": 79691336104.7675,
+      "low_24h": 0.7657,
+      "marketcap": 50419709550.71479,
+      "fdv": 79082496976.14938,
       "marketcap_rank": 6,
       "ath": 3.6607,
       "down_from_ath": 0.78,
       "cycle_low": 0.6461,
-      "up_from_cycle_low": 0.23
+      "up_from_cycle_low": 0.22
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.05046,
-      "change_pct_24h": 0.0682,
-      "turnover_24h": 406468772,
-      "turnover_rate": 0.05127097,
+      "price": 0.04969,
+      "change_pct_24h": 0.049,
+      "turnover_24h": 393550665,
+      "turnover_rate": 0.0504103,
       "high_24h": 0.05062,
-      "low_24h": 0.0468,
-      "marketcap": 7927854613.651549,
-      "fdv": 7928794632.172078,
+      "low_24h": 0.0474,
+      "marketcap": 7806948935.092887,
+      "fdv": 7808017641.543526,
       "marketcap_rank": 13,
       "ath": 0.73995,
       "down_from_ath": 0.93,
       "cycle_low": 0.04156,
-      "up_from_cycle_low": 0.21
+      "up_from_cycle_low": 0.2
     }
   ],
   "etf": [
@@ -236,152 +236,152 @@
   ],
   "news": [
     {
-      "id": "2134323984396840960",
+      "id": "2134388365048119296",
+      "title": "Canton Network mainnet activates the post-quantum digital signature algorithm ML-DSA-65\n",
+      "source_link": "https://sosovalue.com/research/2134388365048119296?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/549026",
+      "release_time": 1797712770000
+    },
+    {
+      "id": "2134389888083787776",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134323984396840960?from=888001",
-      "original_link": "https://twitter.com/CryptoCurb/status/2134322868242587954",
-      "release_time": 1797697200000
+      "source_link": "https://sosovalue.com/research/2134389888083787776?from=888001",
+      "original_link": "https://twitter.com/Truthcoin/status/2134387976239034857",
+      "release_time": 1797712723000
     },
     {
-      "id": "2134321907213922304",
-      "title": "The US has tried to restrict China’s access to the most advanced American-designed AI chips since 2022, arguing that the technology could enhance Beijing’s military capabilities. Emily Harding, Director of the Intelligence, National Security, and Technology Program at CSIS says the US needs a “layered defense” because accessing these chips is a “high priority issue” for China.",
-      "source_link": "https://sosovalue.com/research/2134321907213922304?from=888001",
-      "original_link": "https://twitter.com/business/status/2134321624551711042",
-      "release_time": 1797696903000
-    },
-    {
-      "id": "2134324070170099712",
+      "id": "2134388450224369664",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134324070170099712?from=888001",
-      "original_link": "https://twitter.com/CryptoTimes_io/status/2134321235035337078",
-      "release_time": 1797696810000
+      "source_link": "https://sosovalue.com/research/2134388450224369664?from=888001",
+      "original_link": "https://twitter.com/alicharts/status/2134387665021923714",
+      "release_time": 1797712649000
     },
     {
-      "id": "2134319740595859456",
-      "title": "Hyperliquid restricts frontend access to KuCoin's往来 wallet",
-      "source_link": "https://sosovalue.com/research/2134319740595859456?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2314278",
-      "release_time": 1797696418000
+      "id": "2134385863108034560",
+      "title": "Binance confirms CITA Lab is the malware company behind the $6.3 billion theft; the FBI identifies it as a TraderTraitor front company\n",
+      "source_link": "https://sosovalue.com/research/2134385863108034560?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/549024",
+      "release_time": 1797712110000
     },
     {
-      "id": "2134319378136690688",
-      "title": "Seaport Global is selling claims tied to a federal court ruling that Google’s advertising practices violated antitrust law. Read more in The Brink.",
-      "source_link": "https://sosovalue.com/research/2134319378136690688?from=888001",
-      "original_link": "https://twitter.com/business/status/2134319358969085978",
-      "release_time": 1797696363000
-    },
-    {
-      "id": "2134318926003302400",
-      "title": "Bitcoin Core developer: Quantum upgrade plan simplified, Waystone offers optional migration only",
-      "source_link": "https://sosovalue.com/research/2134318926003302400?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2314277",
-      "release_time": 1797696252000
-    },
-    {
-      "id": "2134319437395492864",
+      "id": "2134385410341306368",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134319437395492864?from=888001",
-      "original_link": "https://twitter.com/THORChain/status/2134318269641232669",
-      "release_time": 1797696103000
+      "source_link": "https://sosovalue.com/research/2134385410341306368?from=888001",
+      "original_link": "https://twitter.com/Alecco/status/2134385027605463519",
+      "release_time": 1797712020000
     },
     {
-      "id": "2134320455259123712",
+      "id": "2134385856479973376",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134320455259123712?from=888001",
-      "original_link": "https://twitter.com/themafiaboss420/status/2134317767042224265",
-      "release_time": 1797695984000
+      "source_link": "https://sosovalue.com/research/2134385856479973376?from=888001",
+      "original_link": "https://twitter.com/wallstreetbets/status/2134383191263985732",
+      "release_time": 1797711582000
     },
     {
-      "id": "2134317634385838080",
-      "title": "Pantera partner: The AI disruption of cryptography has nearly reached panic peak and will usher in a stronger round of adoption",
-      "source_link": "https://sosovalue.com/research/2134317634385838080?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2314276",
-      "release_time": 1797695946000
+      "id": "2134383570103009280",
+      "title": "Hedge funds are taking a bigger role in purchasing high-grade corporate bonds as Wall Street increasingly leans on fast-money buyers to absorb an unprecedented wave of AI debt",
+      "source_link": "https://sosovalue.com/research/2134383570103009280?from=888001",
+      "original_link": "https://twitter.com/business/status/2134382776661000625",
+      "release_time": 1797711483000
     },
     {
-      "id": "2134317890430259200",
+      "id": "2134385902751535104",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134317890430259200?from=888001",
-      "original_link": "https://twitter.com/OttoSuwen/status/2134316290500341981",
-      "release_time": 1797695631000
+      "source_link": "https://sosovalue.com/research/2134385902751535104?from=888001",
+      "original_link": "https://twitter.com/CoinWOfficial/status/2134382230566731868",
+      "release_time": 1797711353000
     },
     {
-      "id": "2134316629660225536",
-      "title": "Hyperliquid restricts frontend access for wallets that have had fund transfers with KuCoin as of December 17, 2026.\n",
-      "source_link": "https://sosovalue.com/research/2134316629660225536?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/548994",
-      "release_time": 1797695603000
-    },
-    {
-      "id": "2134317878094811136",
+      "id": "2134386014785589248",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134317878094811136?from=888001",
-      "original_link": "https://twitter.com/JaysonCrypto/status/2134316120551137727",
-      "release_time": 1797695591000
+      "source_link": "https://sosovalue.com/research/2134386014785589248?from=888001",
+      "original_link": "https://twitter.com/DigiByteCoin/status/2134381703812812891",
+      "release_time": 1797711227000
     },
     {
-      "id": "2134316055094231040",
-      "title": "Hyperliquid restricts frontend access for wallets interacting with KuCoin, involving addresses from before December 17",
-      "source_link": "https://sosovalue.com/research/2134316055094231040?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a28f01-5f75-72d4-bb3f-04ef1acb478d",
-      "release_time": 1797695538000
-    },
-    {
-      "id": "2134318467914616832",
+      "id": "2134382117588434944",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134318467914616832?from=888001",
-      "original_link": "https://twitter.com/AnchorWatch/status/2134315830246605209",
-      "release_time": 1797695522000
+      "source_link": "https://sosovalue.com/research/2134382117588434944?from=888001",
+      "original_link": "https://twitter.com/whalewatchalert/status/2134381083080712428",
+      "release_time": 1797711079000
     },
     {
-      "id": "2134317880489758720",
+      "id": "2134386116023504896",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134317880489758720?from=888001",
-      "original_link": "https://twitter.com/game_for_one/status/2134315652328362182",
-      "release_time": 1797695479000
+      "source_link": "https://sosovalue.com/research/2134386116023504896?from=888001",
+      "original_link": "https://twitter.com/0xSweep/status/2134380982602285098",
+      "release_time": 1797711055000
     },
     {
-      "id": "2134317954234011648",
+      "id": "2134386030623281152",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134317954234011648?from=888001",
-      "original_link": "https://twitter.com/RWA_Inc_/status/2134315443892498582",
-      "release_time": 1797695430000
+      "source_link": "https://sosovalue.com/research/2134386030623281152?from=888001",
+      "original_link": "https://twitter.com/_gnoland/status/2134380749403115678",
+      "release_time": 1797711000000
     },
     {
-      "id": "2134314901430816768",
-      "title": "Data: Net outflows from spot Bitcoin ETFs this year have reached $7.55 billion, with total net assets shrinking by more than half",
-      "source_link": "https://sosovalue.com/research/2134314901430816768?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a28efd-459c-75ca-bf20-56665809ed66",
-      "release_time": 1797695269000
-    },
-    {
-      "id": "2134317965571215360",
+      "id": "2134381447067959296",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134317965571215360?from=888001",
-      "original_link": "https://twitter.com/QuintenFrancois/status/2134314563457970496",
-      "release_time": 1797695220000
+      "source_link": "https://sosovalue.com/research/2134381447067959296?from=888001",
+      "original_link": "https://twitter.com/BSCNews/status/2134380749755441482",
+      "release_time": 1797711000000
     },
     {
-      "id": "2134314905414791168",
+      "id": "2134382162987581440",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134314905414791168?from=888001",
-      "original_link": "https://twitter.com/defiprime/status/2134314237904490561",
-      "release_time": 1797695142000
+      "source_link": "https://sosovalue.com/research/2134382162987581440?from=888001",
+      "original_link": "https://twitter.com/arc/status/2134380695976116226",
+      "release_time": 1797710987000
     },
     {
-      "id": "2134314319541825536",
-      "title": "The French parliament passed the 2027 national budget, excluding the three previously proposed crypto-related tax measures",
-      "source_link": "https://sosovalue.com/research/2134314319541825536?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a28efb-21f6-7759-9546-82d71f18e0dc",
-      "release_time": 1797695129000
+      "id": "2134386148906848256",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2134386148906848256?from=888001",
+      "original_link": "https://twitter.com/Greensmokegroup/status/2134380301686018334",
+      "release_time": 1797710893000
+    },
+    {
+      "id": "2134386170130026496",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2134386170130026496?from=888001",
+      "original_link": "https://twitter.com/HeyTaiZen/status/2134380284108030165",
+      "release_time": 1797710889000
+    },
+    {
+      "id": "2134382191890788352",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2134382191890788352?from=888001",
+      "original_link": "https://twitter.com/whalewatchalert/status/2134380211974062222",
+      "release_time": 1797710872000
+    },
+    {
+      "id": "2134381364430721024",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2134381364430721024?from=888001",
+      "original_link": "https://twitter.com/Techub_News/status/2134380005236847045",
+      "release_time": 1797710822000
+    },
+    {
+      "id": "2134386241936510976",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2134386241936510976?from=888001",
+      "original_link": "https://twitter.com/Techub_News/status/2134379995787116576",
+      "release_time": 1797710820000
+    },
+    {
+      "id": "2134386124986732544",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2134386124986732544?from=888001",
+      "original_link": "https://twitter.com/virtualbacon/status/2134379612918481026",
+      "release_time": 1797710729000
     }
   ],
   "news_sentiment": {
     "score": 0,
-    "bullish": 1,
-    "bearish": 1,
-    "contested": 7,
-    "total": 9,
+    "bullish": 0,
+    "bearish": 0,
+    "contested": 3,
+    "total": 3,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
