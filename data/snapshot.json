@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-19T20:50:56.080Z",
-  "fetch_commit": "d0f73c4",
+  "fetched_at": "2026-12-20T03:29:22.407Z",
+  "fetch_commit": "f1aac8d",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-19T20:50:42.986Z",
+      "fetched_at": "2026-12-20T03:29:09.041Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-19T20:50:54.781Z",
+      "fetched_at": "2026-12-20T03:29:21.133Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-19T20:50:56.080Z",
+      "fetched_at": "2026-12-20T03:29:22.407Z",
       "error": null
     }
   },
@@ -29,109 +29,109 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 47064.73,
-      "change_pct_24h": 0.0344,
-      "turnover_24h": 21685905164,
-      "turnover_rate": 0.02290931,
+      "price": 46418.42,
+      "change_pct_24h": -0.0101,
+      "turnover_24h": 16533951885,
+      "turnover_rate": 0.0177105,
       "high_24h": 47478,
-      "low_24h": 45513.53,
-      "marketcap": 946597741057.313,
-      "fdv": 946597741057.313,
+      "low_24h": 46147.98,
+      "marketcap": 933567889695.6328,
+      "fdv": 933567889695.6328,
       "marketcap_rank": 1,
       "ath": 126199.63,
       "down_from_ath": 0.63,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.15
+      "up_from_cycle_low": 0.14
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1551.09,
-      "change_pct_24h": 0.0396,
-      "turnover_24h": 9312319040,
-      "turnover_rate": 0.04911178,
+      "price": 1544.35,
+      "change_pct_24h": -0.0079,
+      "turnover_24h": 6822128379,
+      "turnover_rate": 0.03613622,
       "high_24h": 1589.97,
-      "low_24h": 1493.25,
-      "marketcap": 189614767330.6392,
-      "fdv": 189614767330.6392,
+      "low_24h": 1531.21,
+      "marketcap": 188789203205.89102,
+      "fdv": 188789203205.89102,
       "marketcap_rank": 2,
       "ath": 4956.78,
       "down_from_ath": 0.69,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.25
+      "up_from_cycle_low": 0.24
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 59.99,
-      "change_pct_24h": 0.049,
-      "turnover_24h": 2768863030,
-      "turnover_rate": 0.07751849,
+      "price": 59.23,
+      "change_pct_24h": -0.0032,
+      "turnover_24h": 1985121182,
+      "turnover_rate": 0.056282,
       "high_24h": 60.69,
-      "low_24h": 57.09,
-      "marketcap": 35718744381.19857,
-      "fdv": 38344643859.95879,
+      "low_24h": 58.89,
+      "marketcap": 35270980034.65289,
+      "fdv": 37857607729.86104,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.8,
       "cycle_low": 52,
-      "up_from_cycle_low": 0.15
+      "up_from_cycle_low": 0.14
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 453.4,
-      "change_pct_24h": 0.0253,
-      "turnover_24h": 393856980,
-      "turnover_rate": 0.00660932,
+      "price": 449,
+      "change_pct_24h": -0.0031,
+      "turnover_24h": 280551997,
+      "turnover_rate": 0.00475424,
       "high_24h": 457.63,
-      "low_24h": 441.7,
-      "marketcap": 59591124263.58014,
-      "fdv": 59591124263.58014,
+      "low_24h": 446.8,
+      "marketcap": 59010871821.70779,
+      "fdv": 59010871821.70779,
       "marketcap_rank": 5,
       "ath": 1375.11,
       "down_from_ath": 0.67,
       "cycle_low": 398.65,
-      "up_from_cycle_low": 0.14
+      "up_from_cycle_low": 0.13
     },
     {
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7914,
-      "change_pct_24h": 0.0311,
-      "turnover_24h": 1334931520,
-      "turnover_rate": 0.02647638,
+      "price": 0.7806,
+      "change_pct_24h": -0.0093,
+      "turnover_24h": 978294673,
+      "turnover_rate": 0.01967212,
       "high_24h": 0.8028,
-      "low_24h": 0.7657,
-      "marketcap": 50419709550.71479,
-      "fdv": 79082496976.14938,
+      "low_24h": 0.7767,
+      "marketcap": 49730004697.1331,
+      "fdv": 78000706095.48303,
       "marketcap_rank": 6,
       "ath": 3.6607,
-      "down_from_ath": 0.78,
+      "down_from_ath": 0.79,
       "cycle_low": 0.6461,
-      "up_from_cycle_low": 0.22
+      "up_from_cycle_low": 0.21
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04969,
-      "change_pct_24h": 0.049,
-      "turnover_24h": 393550665,
-      "turnover_rate": 0.0504103,
+      "price": 0.04917,
+      "change_pct_24h": -0.0055,
+      "turnover_24h": 326534911,
+      "turnover_rate": 0.04226992,
       "high_24h": 0.05062,
-      "low_24h": 0.0474,
-      "marketcap": 7806948935.092887,
-      "fdv": 7808017641.543526,
+      "low_24h": 0.04893,
+      "marketcap": 7724995051.886692,
+      "fdv": 7726229934.0668,
       "marketcap_rank": 13,
       "ath": 0.73995,
       "down_from_ath": 0.93,
       "cycle_low": 0.04156,
-      "up_from_cycle_low": 0.2
+      "up_from_cycle_low": 0.18
     }
   ],
   "etf": [
@@ -167,7 +167,7 @@
       "asset": "BTC",
       "ticker": "TBIT",
       "name": "21Shares Bitcoin ETF",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "sponsor_fee": 0.0021,
       "net_inflow": 0,
       "cum_inflow": 826873502.6949999,
@@ -236,152 +236,152 @@
   ],
   "news": [
     {
-      "id": "2134388365048119296",
-      "title": "Canton Network mainnet activates the post-quantum digital signature algorithm ML-DSA-65\n",
-      "source_link": "https://sosovalue.com/research/2134388365048119296?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/549026",
-      "release_time": 1797712770000
+      "id": "2134490550851305472",
+      "title": "Kaspa advances post-quantum signature verification feature, planning to charge computational fees differentiated by verification duration",
+      "source_link": "https://sosovalue.com/research/2134490550851305472?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_150561.html",
+      "release_time": 1797737172000
     },
     {
-      "id": "2134389888083787776",
+      "id": "2134488879508180992",
+      "title": "Tom Lee: The risk-reward ratio of the US stock market has turned favorable, and excessive pessimism in the market may bring rebound opportunities",
+      "source_link": "https://sosovalue.com/research/2134488879508180992?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_150560.html",
+      "release_time": 1797736775000
+    },
+    {
+      "id": "2134488713413128192",
+      "title": "The total market capitalization of stablecoins has decreased by 0.68% over the past 7 days, and by a cumulative 1.02% over the past 30 days",
+      "source_link": "https://sosovalue.com/research/2134488713413128192?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2314314",
+      "release_time": 1797736729000
+    },
+    {
+      "id": "2134489008486608896",
+      "title": "Tom Lee lists four reasons to be bullish on U.S. stocks: Strong fundamentals and large-scale deleveraging may present opportunities\n",
+      "source_link": "https://sosovalue.com/research/2134489008486608896?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/549067",
+      "release_time": 1797736695000
+    },
+    {
+      "id": "2134489017379147776",
+      "title": "The total market capitalization of stablecoins has decreased by 0.68% over the past 7 days and by 1.02% over the past 30 days\n",
+      "source_link": "https://sosovalue.com/research/2134489017379147776?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/549066",
+      "release_time": 1797736607000
+    },
+    {
+      "id": "2134487090272620544",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134389888083787776?from=888001",
-      "original_link": "https://twitter.com/Truthcoin/status/2134387976239034857",
-      "release_time": 1797712723000
+      "source_link": "https://sosovalue.com/research/2134487090272620544?from=888001",
+      "original_link": "https://twitter.com/BSCNews/status/2134485188709122523",
+      "release_time": 1797735900000
     },
     {
-      "id": "2134388450224369664",
+      "id": "2134487841979363328",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134388450224369664?from=888001",
-      "original_link": "https://twitter.com/alicharts/status/2134387665021923714",
-      "release_time": 1797712649000
+      "source_link": "https://sosovalue.com/research/2134487841979363328?from=888001",
+      "original_link": "https://twitter.com/whalewatchalert/status/2134484344542535917",
+      "release_time": 1797735699000
     },
     {
-      "id": "2134385863108034560",
-      "title": "Binance confirms CITA Lab is the malware company behind the $6.3 billion theft; the FBI identifies it as a TraderTraitor front company\n",
-      "source_link": "https://sosovalue.com/research/2134385863108034560?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/549024",
-      "release_time": 1797712110000
-    },
-    {
-      "id": "2134385410341306368",
+      "id": "2134485071297380352",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134385410341306368?from=888001",
-      "original_link": "https://twitter.com/Alecco/status/2134385027605463519",
-      "release_time": 1797712020000
+      "source_link": "https://sosovalue.com/research/2134485071297380352?from=888001",
+      "original_link": "https://twitter.com/LarkDavis/status/2134484008096440569",
+      "release_time": 1797735618000
     },
     {
-      "id": "2134385856479973376",
+      "id": "2134485525389766656",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134385856479973376?from=888001",
-      "original_link": "https://twitter.com/wallstreetbets/status/2134383191263985732",
-      "release_time": 1797711582000
+      "source_link": "https://sosovalue.com/research/2134485525389766656?from=888001",
+      "original_link": "https://twitter.com/Yellow/status/2134483929503867300",
+      "release_time": 1797735600000
     },
     {
-      "id": "2134383570103009280",
-      "title": "Hedge funds are taking a bigger role in purchasing high-grade corporate bonds as Wall Street increasingly leans on fast-money buyers to absorb an unprecedented wave of AI debt",
-      "source_link": "https://sosovalue.com/research/2134383570103009280?from=888001",
-      "original_link": "https://twitter.com/business/status/2134382776661000625",
-      "release_time": 1797711483000
+      "id": "2134484002107248640",
+      "title": "A white hat spent almost all of his funds to prevent a hacker from stealing 2048 ETH, and the victim is requesting compensation from Lido DAO.",
+      "source_link": "https://sosovalue.com/research/2134484002107248640?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/120513",
+      "release_time": 1797735575000
     },
     {
-      "id": "2134385902751535104",
+      "id": "2134483179360092160",
+      "title": "Trader pension-usdt.eth is shorting 500 BTC and 400 XYZ100",
+      "source_link": "https://sosovalue.com/research/2134483179360092160?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a29161-7122-7477-8849-f3c8b8196a0b",
+      "release_time": 1797735388000
+    },
+    {
+      "id": "2134482711277699072",
+      "title": "After a 23-win streak, suffered a $106 million liquidation; pension-usdt.eth is currently shorting 500 BTC and 400 XYZ100\n",
+      "source_link": "https://sosovalue.com/research/2134482711277699072?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/549065",
+      "release_time": 1797735271000
+    },
+    {
+      "id": "2134482607703556096",
+      "title": "An Ethereum white-hat rescue prevented hackers from stealing 2,048 ETH, and the victims are currently seeking compensation from Lido DAO.",
+      "source_link": "https://sosovalue.com/research/2134482607703556096?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2915f-577e-7533-a606-c99c68da7ece",
+      "release_time": 1797735251000
+    },
+    {
+      "id": "2134484830462377984",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134385902751535104?from=888001",
-      "original_link": "https://twitter.com/CoinWOfficial/status/2134382230566731868",
-      "release_time": 1797711353000
+      "source_link": "https://sosovalue.com/research/2134484830462377984?from=888001",
+      "original_link": "https://twitter.com/dannycheng2022/status/2134482448977138146",
+      "release_time": 1797735247000
     },
     {
-      "id": "2134386014785589248",
+      "id": "2134483979726442496",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134386014785589248?from=888001",
-      "original_link": "https://twitter.com/DigiByteCoin/status/2134381703812812891",
-      "release_time": 1797711227000
+      "source_link": "https://sosovalue.com/research/2134483979726442496?from=888001",
+      "original_link": "https://twitter.com/wenxue600/status/2134481745684873652",
+      "release_time": 1797735079000
     },
     {
-      "id": "2134382117588434944",
+      "id": "2134484000630853632",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134382117588434944?from=888001",
-      "original_link": "https://twitter.com/whalewatchalert/status/2134381083080712428",
-      "release_time": 1797711079000
+      "source_link": "https://sosovalue.com/research/2134484000630853632?from=888001",
+      "original_link": "https://twitter.com/spcxGOD/status/2134481692400246994",
+      "release_time": 1797735066000
     },
     {
-      "id": "2134386116023504896",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2134386116023504896?from=888001",
-      "original_link": "https://twitter.com/0xSweep/status/2134380982602285098",
-      "release_time": 1797711055000
+      "id": "2134481626897444864",
+      "title": "Lookonchain: A trader sold their entire UNI position, incurring a loss of approximately $950,000",
+      "source_link": "https://sosovalue.com/research/2134481626897444864?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_150559.html",
+      "release_time": 1797735043000
     },
     {
-      "id": "2134386030623281152",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2134386030623281152?from=888001",
-      "original_link": "https://twitter.com/_gnoland/status/2134380749403115678",
-      "release_time": 1797711000000
+      "id": "2134481450736676864",
+      "title": "A certain address fully exited its position in 648.5 thousand UNI at a loss of approximately $950 thousand, after previously being up $2.76 million on paper.",
+      "source_link": "https://sosovalue.com/research/2134481450736676864?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/120512",
+      "release_time": 1797734889000
     },
     {
-      "id": "2134381447067959296",
+      "id": "2134481024977072128",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134381447067959296?from=888001",
-      "original_link": "https://twitter.com/BSCNews/status/2134380749755441482",
-      "release_time": 1797711000000
+      "source_link": "https://sosovalue.com/research/2134481024977072128?from=888001",
+      "original_link": "https://twitter.com/beincrypto/status/2134480270128820523",
+      "release_time": 1797734727000
     },
     {
-      "id": "2134382162987581440",
+      "id": "2134481016009650176",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134382162987581440?from=888001",
-      "original_link": "https://twitter.com/arc/status/2134380695976116226",
-      "release_time": 1797710987000
-    },
-    {
-      "id": "2134386148906848256",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2134386148906848256?from=888001",
-      "original_link": "https://twitter.com/Greensmokegroup/status/2134380301686018334",
-      "release_time": 1797710893000
-    },
-    {
-      "id": "2134386170130026496",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2134386170130026496?from=888001",
-      "original_link": "https://twitter.com/HeyTaiZen/status/2134380284108030165",
-      "release_time": 1797710889000
-    },
-    {
-      "id": "2134382191890788352",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2134382191890788352?from=888001",
-      "original_link": "https://twitter.com/whalewatchalert/status/2134380211974062222",
-      "release_time": 1797710872000
-    },
-    {
-      "id": "2134381364430721024",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2134381364430721024?from=888001",
-      "original_link": "https://twitter.com/Techub_News/status/2134380005236847045",
-      "release_time": 1797710822000
-    },
-    {
-      "id": "2134386241936510976",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2134386241936510976?from=888001",
-      "original_link": "https://twitter.com/Techub_News/status/2134379995787116576",
-      "release_time": 1797710820000
-    },
-    {
-      "id": "2134386124986732544",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2134386124986732544?from=888001",
-      "original_link": "https://twitter.com/virtualbacon/status/2134379612918481026",
-      "release_time": 1797710729000
+      "source_link": "https://sosovalue.com/research/2134481016009650176?from=888001",
+      "original_link": "https://twitter.com/0xnobi/status/2134480186083336468",
+      "release_time": 1797734707000
     }
   ],
   "news_sentiment": {
-    "score": 0,
-    "bullish": 0,
-    "bearish": 0,
-    "contested": 3,
-    "total": 3,
+    "score": -0.5,
+    "bullish": 1,
+    "bearish": 3,
+    "contested": 7,
+    "total": 11,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
