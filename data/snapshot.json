@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-20T11:34:15.608Z",
-  "fetch_commit": "8e88d15",
+  "fetched_at": "2026-12-20T16:45:05.737Z",
+  "fetch_commit": "e552e9e",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-20T11:34:01.474Z",
+      "fetched_at": "2026-12-20T16:44:51.956Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-20T11:34:14.320Z",
+      "fetched_at": "2026-12-20T16:45:04.395Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-20T11:34:15.607Z",
+      "fetched_at": "2026-12-20T16:45:05.737Z",
       "error": null
     }
   },
@@ -29,14 +29,14 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 46522.15,
-      "change_pct_24h": -0.0155,
-      "turnover_24h": 14537516930,
-      "turnover_rate": 0.01553521,
-      "high_24h": 47453.42,
-      "low_24h": 46147.98,
-      "marketcap": 935778627431.405,
-      "fdv": 935778627431.405,
+      "price": 46565.14,
+      "change_pct_24h": -0.014,
+      "turnover_24h": 17104670542,
+      "turnover_rate": 0.01826094,
+      "high_24h": 47442.16,
+      "low_24h": 45900,
+      "marketcap": 936680841757.9081,
+      "fdv": 936680841757.9081,
       "marketcap_rank": 1,
       "ath": 126199.63,
       "down_from_ath": 0.63,
@@ -47,32 +47,32 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1551.02,
-      "change_pct_24h": -0.0121,
-      "turnover_24h": 5400167126,
-      "turnover_rate": 0.02847742,
-      "high_24h": 1570.15,
-      "low_24h": 1531.21,
-      "marketcap": 189629810876.67624,
-      "fdv": 189629810876.67624,
+      "price": 1540.97,
+      "change_pct_24h": -0.015,
+      "turnover_24h": 6624086745,
+      "turnover_rate": 0.03515809,
+      "high_24h": 1584.89,
+      "low_24h": 1515.13,
+      "marketcap": 188408623910.21283,
+      "fdv": 188408623910.21283,
       "marketcap_rank": 2,
       "ath": 4956.78,
       "down_from_ath": 0.69,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.25
+      "up_from_cycle_low": 0.24
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 59.83,
-      "change_pct_24h": -0.0047,
-      "turnover_24h": 1563224036,
-      "turnover_rate": 0.04387011,
-      "high_24h": 60.69,
+      "price": 59.98,
+      "change_pct_24h": -0.0045,
+      "turnover_24h": 1836399812,
+      "turnover_rate": 0.05140076,
+      "high_24h": 61.58,
       "low_24h": 58.89,
-      "marketcap": 35633011096.845535,
-      "fdv": 38246188875.83938,
+      "marketcap": 35727096849.15769,
+      "fdv": 38347254064.25787,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.8,
@@ -83,14 +83,14 @@
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 451.5,
-      "change_pct_24h": -0.0101,
-      "turnover_24h": 240324687,
-      "turnover_rate": 0.00404946,
-      "high_24h": 457.6,
-      "low_24h": 446.8,
-      "marketcap": 59347331285.86189,
-      "fdv": 59347331285.86189,
+      "price": 450.2,
+      "change_pct_24h": -0.0119,
+      "turnover_24h": 273777393,
+      "turnover_rate": 0.00462627,
+      "high_24h": 457.4,
+      "low_24h": 445.3,
+      "marketcap": 59178814933.67691,
+      "fdv": 59178814933.67691,
       "marketcap_rank": 5,
       "ath": 1375.11,
       "down_from_ath": 0.67,
@@ -101,14 +101,14 @@
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7843,
-      "change_pct_24h": -0.0186,
-      "turnover_24h": 796100668,
-      "turnover_rate": 0.01593082,
-      "high_24h": 0.8009,
-      "low_24h": 0.7767,
-      "marketcap": 49972371646.77417,
-      "fdv": 78380854726.5026,
+      "price": 0.7829,
+      "change_pct_24h": -0.019,
+      "turnover_24h": 861028971,
+      "turnover_rate": 0.01726022,
+      "high_24h": 0.8017,
+      "low_24h": 0.7741,
+      "marketcap": 49885165691.33279,
+      "fdv": 78244073599.2619,
       "marketcap_rank": 6,
       "ath": 3.6607,
       "down_from_ath": 0.79,
@@ -119,19 +119,19 @@
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.0501,
-      "change_pct_24h": -0.0067,
-      "turnover_24h": 246527897,
-      "turnover_rate": 0.03131645,
-      "high_24h": 0.05051,
-      "low_24h": 0.04893,
-      "marketcap": 7872152892.71951,
-      "fdv": 7873643150.069078,
+      "price": 0.04936,
+      "change_pct_24h": -0.0191,
+      "turnover_24h": 324917149,
+      "turnover_rate": 0.04189135,
+      "high_24h": 0.05118,
+      "low_24h": 0.04855,
+      "marketcap": 7756187965.240289,
+      "fdv": 7757810204.693382,
       "marketcap_rank": 13,
       "ath": 0.73995,
       "down_from_ath": 0.93,
       "cycle_low": 0.04156,
-      "up_from_cycle_low": 0.21
+      "up_from_cycle_low": 0.19
     }
   ],
   "etf": [
@@ -145,7 +145,6 @@
       "cum_inflow": 59556716623.659996,
       "net_assets": 31942669320,
       "mkt_price": 25.82,
-      "prem_dsc": null,
       "value_traded": 1386118399,
       "volume": "54225032"
     },
@@ -187,6 +186,7 @@
       "cum_inflow": -5536952995,
       "net_assets": 1011858434.0500001,
       "mkt_price": 11.96,
+      "prem_dsc": null,
       "value_traded": 38511488,
       "volume": "3251368"
     },
@@ -200,6 +200,7 @@
       "cum_inflow": 386427191.2,
       "net_assets": 157867233.12,
       "mkt_price": 10.72,
+      "prem_dsc": null,
       "value_traded": 7244773,
       "volume": "681392"
     },
@@ -234,152 +235,152 @@
   ],
   "news": [
     {
-      "id": "2134612510577389568",
-      "title": "The U.S. SEC accused a gold dealer once promoted by the Trump family of misleading retirement savers, and the parties reached a $6.1 million settlement.",
-      "source_link": "https://sosovalue.com/research/2134612510577389568?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_150587.html",
-      "release_time": 1797766248000
-    },
-    {
-      "id": "2134612331346132992",
-      "title": "Planet Evening Brief\n",
-      "source_link": "https://sosovalue.com/research/2134612331346132992?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/549114",
-      "release_time": 1797766200000
-    },
-    {
-      "id": "2134612093395750912",
-      "title": "KuCoin's tracked assets experienced a net outflow of $251.38 million over the past 7 days",
-      "source_link": "https://sosovalue.com/research/2134612093395750912?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_150586.html",
-      "release_time": 1797766150000
-    },
-    {
-      "id": "2134612906536464384",
+      "id": "2134691405540229120",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134612906536464384?from=888001",
-      "original_link": "https://twitter.com/0xSweep/status/2134612017751437644",
-      "release_time": 1797766138000
+      "source_link": "https://sosovalue.com/research/2134691405540229120?from=888001",
+      "original_link": "https://twitter.com/AltcoinSherpa/status/2134690482240606495",
+      "release_time": 1797784846000
     },
     {
-      "id": "2134611757741764608",
-      "title": "Coinbase CEO shares three approaches to finding startup ideas",
-      "source_link": "https://sosovalue.com/research/2134611757741764608?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a29335-3ddc-7620-95af-a01b635bc1a8",
-      "release_time": 1797766046000
+      "id": "2134689313564872704",
+      "title": "Boeing is entering next year with fresh doubt about when its delayed flagship 777X plane will finally make a commercial debut",
+      "source_link": "https://sosovalue.com/research/2134689313564872704?from=888001",
+      "original_link": "https://twitter.com/business/status/2134689299660496903",
+      "release_time": 1797784564000
     },
     {
-      "id": "2134612340247318528",
-      "title": "Goldco, a gold dealer, has been accused of misleading retirement savers; the Trump family previously endorsed it.\n",
-      "source_link": "https://sosovalue.com/research/2134612340247318528?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/549121",
-      "release_time": 1797765943000
+      "id": "2134688056849858560",
+      "title": "The US Senate passed new export control legislation on advanced AI chips early Sunday, aimed at limiting China’s access to the technology following the Nvidia controversy. “There is wide bipartisan appetite to get something done on export controls,” says @MikeShepard4 to @davidgura and @EenaRuffini. The House is expected to take up the bill Monday.",
+      "source_link": "https://sosovalue.com/research/2134688056849858560?from=888001",
+      "original_link": "https://twitter.com/business/status/2134687909043228751",
+      "release_time": 1797784232000
     },
     {
-      "id": "2134612303362609152",
+      "id": "2134687883811033088",
+      "title": "Crypto Market Capitalization Declines as U.S. Senate Confirms SEC and CFTC Commissioners",
+      "source_link": "https://sosovalue.com/research/2134687883811033088?from=888001",
+      "original_link": null,
+      "release_time": 1797784226747
+    },
+    {
+      "id": "2134690175346671616",
+      "title": "Robinhood, Reddit, DoorDash named 'Tax Loss Titans' for January rebound",
+      "source_link": "https://sosovalue.com/research/2134690175346671616?from=888001",
+      "original_link": "https://www.benzinga.com/markets/asset-sales/26/12/64327141/robinhood-reddit-and-doordash-are-tax-loss-titans-heres-why-january-could-be-their-revenge",
+      "release_time": 1797784206000
+    },
+    {
+      "id": "2134688468450365440",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134612303362609152?from=888001",
-      "original_link": "https://twitter.com/CryptosBatman/status/2134611085357641908",
-      "release_time": 1797765916000
+      "source_link": "https://sosovalue.com/research/2134688468450365440?from=888001",
+      "original_link": "https://twitter.com/shahh/status/2134687774297231830",
+      "release_time": 1797784200000
     },
     {
-      "id": "2134611947512791040",
+      "id": "2134689415527788544",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134611947512791040?from=888001",
-      "original_link": "https://twitter.com/TheDeFinvestor/status/2134610294269706705",
-      "release_time": 1797765727000
+      "source_link": "https://sosovalue.com/research/2134689415527788544?from=888001",
+      "original_link": "https://twitter.com/BSCNews/status/2134687269600604542",
+      "release_time": 1797784080000
     },
     {
-      "id": "2134612380742451200",
+      "id": "2134687403801178112",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134612380742451200?from=888001",
-      "original_link": "https://twitter.com/BSCNews/status/2134610262137204954",
-      "release_time": 1797765720000
+      "source_link": "https://sosovalue.com/research/2134687403801178112?from=888001",
+      "original_link": "https://twitter.com/piovincenzo_/status/2134686839550136723",
+      "release_time": 1797783977000
     },
     {
-      "id": "2134612313164697600",
+      "id": "2134686391216242688",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134612313164697600?from=888001",
-      "original_link": "https://twitter.com/Only1temmy/status/2134609938554962328",
-      "release_time": 1797765643000
+      "source_link": "https://sosovalue.com/research/2134686391216242688?from=888001",
+      "original_link": "https://twitter.com/CryptoCurb/status/2134685255982301420",
+      "release_time": 1797783600000
     },
     {
-      "id": "2134612315668697088",
+      "id": "2134687906988249088",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134612315668697088?from=888001",
-      "original_link": "https://twitter.com/scottmelker/status/2134609533276508219",
-      "release_time": 1797765546000
+      "source_link": "https://sosovalue.com/research/2134687906988249088?from=888001",
+      "original_link": "https://twitter.com/SeiNetwork/status/2134684977040429555",
+      "release_time": 1797783533000
     },
     {
-      "id": "2134612315660308480",
+      "id": "2134687829422985216",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134612315660308480?from=888001",
-      "original_link": "https://twitter.com/ZF_lab/status/2134609459603546163",
-      "release_time": 1797765528000
+      "source_link": "https://sosovalue.com/research/2134687829422985216?from=888001",
+      "original_link": "https://twitter.com/loshmi/status/2134684959453376721",
+      "release_time": 1797783529000
     },
     {
-      "id": "2134609880498798592",
+      "id": "2134686374537428992",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134609880498798592?from=888001",
-      "original_link": "https://twitter.com/andyyy/status/2134609255453843635",
-      "release_time": 1797765480000
+      "source_link": "https://sosovalue.com/research/2134686374537428992?from=888001",
+      "original_link": "https://twitter.com/zano_project/status/2134684916680171961",
+      "release_time": 1797783519000
     },
     {
-      "id": "2134609893063258112",
+      "id": "2134685292032028672",
+      "title": "Solana core developers aim to achieve post-quantum asset security and consensus security by February 2027\n",
+      "source_link": "https://sosovalue.com/research/2134685292032028672?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/549171",
+      "release_time": 1797783509000
+    },
+    {
+      "id": "2134687920514879488",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134609893063258112?from=888001",
-      "original_link": "https://twitter.com/TedPillows/status/2134608751965675677",
-      "release_time": 1797765360000
+      "source_link": "https://sosovalue.com/research/2134687920514879488?from=888001",
+      "original_link": "https://twitter.com/MeteoraAG/status/2134684439875834196",
+      "release_time": 1797783405000
     },
     {
-      "id": "2134612392550289408",
+      "id": "2134687922968547328",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2134612392550289408?from=888001",
-      "original_link": "https://twitter.com/dOrg_tech/status/2134608524764205492",
-      "release_time": 1797765306000
+      "source_link": "https://sosovalue.com/research/2134687922968547328?from=888001",
+      "original_link": "https://twitter.com/MeteoraAG/status/2134684433026601250",
+      "release_time": 1797783404000
     },
     {
-      "id": "2134608347538345984",
-      "title": "Data: 5.6129 million BTC exposed on-chain, with a net outflow of 1.5596 million BTC in December",
-      "source_link": "https://sosovalue.com/research/2134608347538345984?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a29328-ccab-7008-a56f-bc67cc059700",
-      "release_time": 1797765230000
+      "id": "2134687863879192576",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2134687863879192576?from=888001",
+      "original_link": "https://twitter.com/Ministerr/status/2134684391578251770",
+      "release_time": 1797783394000
     },
     {
-      "id": "2134608527414652928",
-      "title": "Concerns about OpenAI's ability to repay debt are intensifying, prompting lenders to tighten financing conditions\n",
-      "source_link": "https://sosovalue.com/research/2134608527414652928?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/549118",
-      "release_time": 1797765174000
+      "id": "2134685301449916416",
+      "title": "Lummis and Scott introduce a Federal Reserve reform bill, proposing that the presidents of the 12 regional Federal Reserve Banks be subject to Senate confirmation.\n",
+      "source_link": "https://sosovalue.com/research/2134685301449916416?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/549169",
+      "release_time": 1797783365000
     },
     {
-      "id": "2134607846281269248",
-      "title": "Concerns about OpenAI's ability to repay debt are intensifying, prompting lenders to tighten financing conditions",
-      "source_link": "https://sosovalue.com/research/2134607846281269248?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_150585.html",
-      "release_time": 1797765137000
+      "id": "2134687865712103424",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2134687865712103424?from=888001",
+      "original_link": "https://twitter.com/CloutedMind/status/2134684145984884844",
+      "release_time": 1797783335000
     },
     {
-      "id": "2134607635415957504",
-      "title": "Concerns about OpenAI's ability to repay debt are intensifying, prompting lenders to tighten financing conditions",
-      "source_link": "https://sosovalue.com/research/2134607635415957504?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a29326-25ea-73d2-a0e6-8b835d6769e4",
-      "release_time": 1797765057000
+      "id": "2134688025234067456",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2134688025234067456?from=888001",
+      "original_link": "https://twitter.com/blendino/status/2134683998529990899",
+      "release_time": 1797783300000
     },
     {
-      "id": "2134607238572756992",
-      "title": "Concerns about OpenAI's ability to repay debt are intensifying",
-      "source_link": "https://sosovalue.com/research/2134607238572756992?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2314357",
-      "release_time": 1797764985000
+      "id": "2134687903037214720",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2134687903037214720?from=888001",
+      "original_link": "https://twitter.com/ModulusZK/status/2134683710582857909",
+      "release_time": 1797783231000
     }
   ],
   "news_sentiment": {
-    "score": -1,
-    "bullish": 0,
+    "score": -0.33,
+    "bullish": 1,
     "bearish": 2,
-    "contested": 8,
-    "total": 10,
+    "contested": 3,
+    "total": 6,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
