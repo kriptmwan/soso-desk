@@ -1,5 +1,50 @@
 [
   {
+    "fetched_at": "2026-12-21T03:48:23.588Z",
+    "source": "live",
+    "regime": "RISK-OFF — flows, price and news mostly agree downward",
+    "regimeScore": -19.6,
+    "profile": "Balanced",
+    "signals": [
+      {
+        "asset": "BNB",
+        "direction": "WAIT",
+        "strength": -20.1,
+        "capPct": 0
+      },
+      {
+        "asset": "XRP",
+        "direction": "WAIT",
+        "strength": -20.1,
+        "capPct": 0
+      },
+      {
+        "asset": "DOGE",
+        "direction": "WAIT",
+        "strength": -20.1,
+        "capPct": 0
+      },
+      {
+        "asset": "SOL",
+        "direction": "WAIT",
+        "strength": -20,
+        "capPct": 0
+      },
+      {
+        "asset": "ETH",
+        "direction": "WAIT",
+        "strength": -19.2,
+        "capPct": 0
+      },
+      {
+        "asset": "BTC",
+        "direction": "WAIT",
+        "strength": -17.9,
+        "capPct": 0
+      }
+    ]
+  },
+  {
     "fetched_at": "2026-12-20T21:02:13.352Z",
     "source": "live",
     "regime": "NEUTRAL — no confirmed market edge",
@@ -1300,51 +1345,6 @@
         "asset": "SOL",
         "direction": "WAIT",
         "strength": 19.9,
-        "capPct": 0
-      }
-    ]
-  },
-  {
-    "fetched_at": "2026-12-07T05:59:07.655Z",
-    "source": "live",
-    "regime": "NEUTRAL — no confirmed market edge",
-    "regimeScore": 0.4,
-    "profile": "Balanced",
-    "signals": [
-      {
-        "asset": "DOGE",
-        "direction": "WAIT",
-        "strength": 0.6,
-        "capPct": 0
-      },
-      {
-        "asset": "BTC",
-        "direction": "WAIT",
-        "strength": 0.5,
-        "capPct": 0
-      },
-      {
-        "asset": "ETH",
-        "direction": "WAIT",
-        "strength": 0.4,
-        "capPct": 0
-      },
-      {
-        "asset": "SOL",
-        "direction": "WAIT",
-        "strength": 0.3,
-        "capPct": 0
-      },
-      {
-        "asset": "BNB",
-        "direction": "WAIT",
-        "strength": 0.3,
-        "capPct": 0
-      },
-      {
-        "asset": "XRP",
-        "direction": "WAIT",
-        "strength": 0.3,
         "capPct": 0
       }
     ]
