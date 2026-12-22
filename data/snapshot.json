@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-21T14:06:26.982Z",
-  "fetch_commit": "c9b6b09",
+  "fetched_at": "2026-12-22T00:00:02.545Z",
+  "fetch_commit": "21ce2c4",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-21T14:06:13.755Z",
+      "fetched_at": "2026-12-21T23:59:49.111Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-21T14:06:25.682Z",
+      "fetched_at": "2026-12-22T00:00:01.274Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-21T14:06:26.982Z",
+      "fetched_at": "2026-12-22T00:00:02.545Z",
       "error": null
     }
   },
@@ -29,32 +29,32 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 45235.35,
-      "change_pct_24h": -0.0288,
-      "turnover_24h": 20139572423,
-      "turnover_rate": 0.02213541,
-      "high_24h": 46999.8,
-      "low_24h": 44900.01,
-      "marketcap": 909834962250.2979,
-      "fdv": 909834962250.2979,
+      "price": 45028.53,
+      "change_pct_24h": -0.0305,
+      "turnover_24h": 22631394270,
+      "turnover_rate": 0.02499308,
+      "high_24h": 46472.66,
+      "low_24h": 44468,
+      "marketcap": 905506568819.7466,
+      "fdv": 905506568819.7466,
       "marketcap_rank": 1,
       "ath": 126199.63,
       "down_from_ath": 0.64,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.11
+      "up_from_cycle_low": 0.1
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1490.48,
-      "change_pct_24h": -0.0329,
-      "turnover_24h": 7809223740,
-      "turnover_rate": 0.04285589,
-      "high_24h": 1559.13,
-      "low_24h": 1480.01,
-      "marketcap": 182220529525.14246,
-      "fdv": 182220529525.14246,
+      "price": 1487.25,
+      "change_pct_24h": -0.0352,
+      "turnover_24h": 8138887928,
+      "turnover_rate": 0.04477038,
+      "high_24h": 1542.78,
+      "low_24h": 1458.39,
+      "marketcap": 181791803651.2532,
+      "fdv": 181791803651.2532,
       "marketcap_rank": 2,
       "ath": 4956.78,
       "down_from_ath": 0.7,
@@ -65,50 +65,50 @@
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 57.79,
-      "change_pct_24h": -0.0429,
-      "turnover_24h": 1801880199,
-      "turnover_rate": 0.05235141,
-      "high_24h": 60.65,
-      "low_24h": 57.5,
-      "marketcap": 34418945547.12584,
-      "fdv": 36943177528.147644,
+      "price": 58.02,
+      "change_pct_24h": -0.0249,
+      "turnover_24h": 1841849377,
+      "turnover_rate": 0.05330552,
+      "high_24h": 59.52,
+      "low_24h": 56.29,
+      "marketcap": 34552692569.78954,
+      "fdv": 37086819095.800735,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.8,
       "cycle_low": 52,
-      "up_from_cycle_low": 0.11
+      "up_from_cycle_low": 0.12
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 439.3,
-      "change_pct_24h": -0.0262,
-      "turnover_24h": 315362923,
-      "turnover_rate": 0.00546179,
-      "high_24h": 454.6,
-      "low_24h": 437.6,
-      "marketcap": 57739864471.45012,
-      "fdv": 57739864471.45012,
+      "price": 441.5,
+      "change_pct_24h": -0.0217,
+      "turnover_24h": 330227719,
+      "turnover_rate": 0.00569179,
+      "high_24h": 451.6,
+      "low_24h": 435.1,
+      "marketcap": 58018212591.83747,
+      "fdv": 58018212591.83747,
       "marketcap_rank": 5,
       "ath": 1375.11,
       "down_from_ath": 0.68,
       "cycle_low": 398.65,
-      "up_from_cycle_low": 0.1
+      "up_from_cycle_low": 0.11
     },
     {
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7538,
-      "change_pct_24h": -0.0416,
-      "turnover_24h": 946426200,
-      "turnover_rate": 0.01970659,
-      "high_24h": 0.7907,
-      "low_24h": 0.7523,
-      "marketcap": 48025865590.923645,
-      "fdv": 75327791536.58041,
+      "price": 0.7543,
+      "change_pct_24h": -0.0308,
+      "turnover_24h": 969875238,
+      "turnover_rate": 0.02018522,
+      "high_24h": 0.7788,
+      "low_24h": 0.7436,
+      "marketcap": 48048777794.42467,
+      "fdv": 75363728956.29648,
       "marketcap_rank": 6,
       "ath": 3.6607,
       "down_from_ath": 0.79,
@@ -119,14 +119,14 @@
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04785,
-      "change_pct_24h": -0.0422,
-      "turnover_24h": 365234989,
-      "turnover_rate": 0.04858065,
-      "high_24h": 0.05009,
-      "low_24h": 0.04763,
-      "marketcap": 7518116624.386732,
-      "fdv": 7520233783.0476465,
+      "price": 0.04778,
+      "change_pct_24h": -0.0217,
+      "turnover_24h": 305714669,
+      "turnover_rate": 0.04073089,
+      "high_24h": 0.04888,
+      "low_24h": 0.04696,
+      "marketcap": 7505721245.038732,
+      "fdv": 7508143822.760548,
       "marketcap_rank": 14,
       "ath": 0.73995,
       "down_from_ath": 0.94,
@@ -139,29 +139,29 @@
       "asset": "BTC",
       "ticker": "IBIT",
       "name": "iShares Bitcoin Trust",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "sponsor_fee": 0.0025,
       "net_inflow": 18569520,
       "cum_inflow": 59556716623.659996,
       "net_assets": 31942669320,
-      "mkt_price": 25.82,
+      "mkt_price": 25.27,
       "prem_dsc": null,
-      "value_traded": 1386118399,
-      "volume": "54225032"
+      "value_traded": 1553445578.672,
+      "volume": "61099586"
     },
     {
       "asset": "BTC",
       "ticker": "FBTC",
       "name": "Fidelity Wise Origin Bitcoin Fund",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "sponsor_fee": 0,
       "net_inflow": 2972854.425,
       "cum_inflow": 9909372954.825,
       "net_assets": 7698839949.72032,
-      "mkt_price": 39.67,
+      "mkt_price": 38.82,
       "prem_dsc": null,
-      "value_traded": 261338338,
-      "volume": "6636212"
+      "value_traded": 327664721.263,
+      "volume": "8395619"
     },
     {
       "asset": "BTC",
@@ -181,207 +181,207 @@
       "asset": "ETH",
       "ticker": "ETHE",
       "name": "Grayscale Ethereum Trust",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "sponsor_fee": 0.025,
       "net_inflow": 9567440,
       "cum_inflow": -5536952995,
       "net_assets": 1011858434.0500001,
-      "mkt_price": 11.96,
+      "mkt_price": 11.75,
       "prem_dsc": null,
-      "value_traded": 38511488,
-      "volume": "3251368"
+      "value_traded": 31218472.522,
+      "volume": "2641857"
     },
     {
       "asset": "ETH",
       "ticker": "ETHW",
       "name": "Bitwise Ethereum ETF",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "sponsor_fee": 0.002,
       "net_inflow": 0,
       "cum_inflow": 386427191.2,
       "net_assets": 157867233.12,
-      "mkt_price": 10.72,
+      "mkt_price": 10.51,
       "prem_dsc": null,
-      "value_traded": 7244773,
-      "volume": "681392"
+      "value_traded": 6136081.54,
+      "volume": "583118"
     },
     {
       "asset": "SOL",
       "ticker": "BSOL",
       "name": "Bitwise Solana Staking ETF",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "sponsor_fee": 0.002,
       "net_inflow": 0,
       "cum_inflow": 1083734144.23,
       "net_assets": 565060510.75,
-      "mkt_price": 7.97,
+      "mkt_price": 7.92,
       "prem_dsc": null,
-      "value_traded": 17460268,
-      "volume": "2209006"
+      "value_traded": 16436195.815,
+      "volume": "2058720"
     },
     {
       "asset": "SOL",
       "ticker": "GSOL",
       "name": "Grayscale Solana Trust",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "sponsor_fee": 0.0035,
       "net_inflow": 0,
       "cum_inflow": 118592009.754,
       "net_assets": 77970408.034,
-      "mkt_price": 4.34,
+      "mkt_price": 4.31,
       "prem_dsc": null,
-      "value_traded": 4449448,
-      "volume": "1041598"
+      "value_traded": 3025364.963,
+      "volume": "698596"
     }
   ],
   "news": [
     {
-      "id": "2135013465518735360",
-      "title": "Glassnode: Bitcoin supply exposed to quantum risk has decreased by 1.6 million coins since late November",
-      "source_link": "https://sosovalue.com/research/2135013465518735360?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_150716.html",
-      "release_time": 1797861845000
+      "id": "2135163039946764288",
+      "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+      "source_link": "https://sosovalue.com/research/2135163039946764288?from=888001",
+      "original_link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears",
+      "release_time": 1797897396000
     },
     {
-      "id": "2135013462471737344",
-      "title": "MoonPay Launches Stablecoin Visa Card Program",
-      "source_link": "https://sosovalue.com/research/2135013462471737344?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_150715.html",
-      "release_time": 1797861844000
-    },
-    {
-      "id": "2135013564503248896",
-      "title": "OpenAI: GPT-Ada solved 25 difficult problems in a mathematical research test, compared to the previous record of 7 problems.",
-      "source_link": "https://sosovalue.com/research/2135013564503248896?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a298ea-e4aa-74d0-b79d-89e25f1baa6b",
-      "release_time": 1797861836000
-    },
-    {
-      "id": "2135013726708953088",
-      "title": "MoonPay launches MoonPay Cards, adding a stablecoin Visa card program for enterprises\n",
-      "source_link": "https://sosovalue.com/research/2135013726708953088?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/549495",
-      "release_time": 1797861788000
-    },
-    {
-      "id": "2135013160859336704",
-      "title": "A whale shorted 10,000 ETH and then opened a $65 million short position on the Nasdaq-100, becoming the largest short position on-chain",
-      "source_link": "https://sosovalue.com/research/2135013160859336704?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a298e9-8730-768a-b5d2-cc6b79ae8b9c",
-      "release_time": 1797861747000
-    },
-    {
-      "id": "2135013032532344832",
-      "title": "Instinct is partnering with Amazon and will include Amazon products in AI recommendations.",
-      "source_link": "https://sosovalue.com/research/2135013032532344832?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_150714.html",
-      "release_time": 1797861741000
-    },
-    {
-      "id": "2135013735623524352",
-      "title": "Became the largest short position on-chain for Nasdaq 100, a smart money whale shorted Nasdaq 100 worth $65 million\n",
-      "source_link": "https://sosovalue.com/research/2135013735623524352?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/549492",
-      "release_time": 1797861687000
-    },
-    {
-      "id": "2135013759588102144",
-      "title": "Nvidia put-call ratio nears decade low amid sharp rebound",
-      "source_link": "https://sosovalue.com/research/2135013759588102144?from=888001",
-      "original_link": "https://www.moomoo.com/community/feed/nvidia-put-call-open-interest-nears-lowest-in-a-decade-117824659390469?futusource=news_headline_list&report_id=1008191863&report_type=market&src=3",
-      "release_time": 1797861675000
-    },
-    {
-      "id": "2135012814637191168",
-      "title": "MoonPay will launch its stablecoin Visa debit card service in January next year, initially supporting USDC, USDT, and PYUSD",
-      "source_link": "https://sosovalue.com/research/2135012814637191168?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a298e8-20aa-7240-85c3-ca62c160e395",
-      "release_time": 1797861655000
-    },
-    {
-      "id": "2135013517275385856",
+      "id": "2135162490456866816",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135013517275385856?from=888001",
-      "original_link": "https://twitter.com/LarkDavis/status/2135012617177514431",
-      "release_time": 1797861649000
+      "source_link": "https://sosovalue.com/research/2135162490456866816?from=888001",
+      "original_link": "https://twitter.com/JanaCryptoQueen/status/2135161443066793998",
+      "release_time": 1797897132000
     },
     {
-      "id": "2135012411967229952",
-      "title": "SoSo Web3 Newsletter | Dec 21",
-      "source_link": "https://sosovalue.com/research/2135012411967229952?from=888001",
-      "original_link": null,
-      "release_time": 1797861605902
+      "id": "2135161099730518016",
+      "title": "Jensen Huang issues internal year-end letter: apologizes for personal mistakes and will do everything possible to win back trust",
+      "source_link": "https://sosovalue.com/research/2135161099730518016?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2314634",
+      "release_time": 1797897044000
     },
     {
-      "id": "2135013744479961088",
-      "title": "Analysts: BTC, ETH, and XRP whales have collectively increased their holdings recently, with a total accumulation value approaching $1.25 billion\n",
-      "source_link": "https://sosovalue.com/research/2135013744479961088?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/549491",
-      "release_time": 1797861605000
-    },
-    {
-      "id": "2135013791416156160",
+      "id": "2135161469214085120",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135013791416156160?from=888001",
-      "original_link": "https://twitter.com/todayindefi/status/2135012422796620017",
-      "release_time": 1797861602000
+      "source_link": "https://sosovalue.com/research/2135161469214085120?from=888001",
+      "original_link": "https://twitter.com/lowkeyfr/status/2135160745876987933",
+      "release_time": 1797896965000
     },
     {
-      "id": "2135012499975696384",
-      "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
-      "source_link": "https://sosovalue.com/research/2135012499975696384?from=888001",
-      "original_link": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
-      "release_time": 1797861600000
+      "id": "2135162768852733952",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2135162768852733952?from=888001",
+      "original_link": "https://twitter.com/SECGov/status/2135160372709474612",
+      "release_time": 1797896876000
     },
     {
-      "id": "2135012469684174848",
-      "title": "OpenAI launches new GPT‑Ada model to help physicists make progress in cosmology and particle physics\n",
-      "source_link": "https://sosovalue.com/research/2135012469684174848?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/549490",
-      "release_time": 1797861570000
+      "id": "2135159497823481856",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2135159497823481856?from=888001",
+      "original_link": "https://twitter.com/Jackkk/status/2135158544148406659",
+      "release_time": 1797896440000
     },
     {
-      "id": "2135012201941651456",
-      "title": "Analysts: Crypto whales have reappeared with a buying trend, with large-scale增持 in BTC, ETH, and XRP",
-      "source_link": "https://sosovalue.com/research/2135012201941651456?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a298e6-0121-7329-ae3c-f36c074b1b31",
-      "release_time": 1797861516000
+      "id": "2135159776853491712",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2135159776853491712?from=888001",
+      "original_link": "https://twitter.com/mooncat2878/status/2135158359170982058",
+      "release_time": 1797896396000
     },
     {
-      "id": "2135012478593134592",
-      "title": "Glassnode: The BTC supply facing quantum computing threats since late November has decreased by 1.6 million coins\n",
-      "source_link": "https://sosovalue.com/research/2135012478593134592?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/549487",
-      "release_time": 1797861475000
+      "id": "2135158669366231040",
+      "title": "Commerzbank CEO Bettina Orlopp and three other management board members have offered to step down, clearing the way for UniCredit to reshape the German lender’s leadership after taking control",
+      "source_link": "https://sosovalue.com/research/2135158669366231040?from=888001",
+      "original_link": "https://twitter.com/business/status/2135158139905270044",
+      "release_time": 1797896344000
     },
     {
-      "id": "2135012690187997184",
-      "title": "Regulators cleared Raiffeisen Bank International to take control of assets owned by Russia’s Rasperia Trading, paving the way for sales that could bring the Austrian lender about €3.2 billion ($3.4 billion)",
-      "source_link": "https://sosovalue.com/research/2135012690187997184?from=888001",
-      "original_link": "https://twitter.com/business/status/2135011670623756592",
-      "release_time": 1797861423000
+      "id": "2135158207571685376",
+      "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+      "source_link": "https://sosovalue.com/research/2135158207571685376?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2314631",
+      "release_time": 1797896343000
     },
     {
-      "id": "2135011623604977664",
-      "title": "Glassnode: Bitcoin quantum migration has expanded beyond exchanges, with quantum-exposed supply decreasing by 1.6 million BTC.",
-      "source_link": "https://sosovalue.com/research/2135011623604977664?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a298e3-dcc8-7555-a981-3f626baf6f4e",
-      "release_time": 1797861375000
+      "id": "2135157604000432128",
+      "title": "Michael Burry reportedly increased short positions in six companies, including CrowdStrike",
+      "source_link": "https://sosovalue.com/research/2135157604000432128?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_150754.html",
+      "release_time": 1797896209000
     },
     {
-      "id": "2135012503063318528",
-      "title": "Glassnode: Bitcoin exposed to quantum risk has decreased by 1.6 million since the end of November",
-      "source_link": "https://sosovalue.com/research/2135012503063318528?from=888001",
-      "original_link": "https://foresightnews.pro/news/detail/120606",
-      "release_time": 1797861335000
+      "id": "2135157433835585536",
+      "title": "The FTC is suing Roblox for allegedly misleading parents about the safety of its video-gaming platform, which is popular with kids",
+      "source_link": "https://sosovalue.com/research/2135157433835585536?from=888001",
+      "original_link": "https://twitter.com/business/status/2135157382879621467",
+      "release_time": 1797896164000
+    },
+    {
+      "id": "2135157028536053760",
+      "title": "Commerzbank CEO and three board members agree to resign",
+      "source_link": "https://sosovalue.com/research/2135157028536053760?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_150753.html",
+      "release_time": 1797896074000
+    },
+    {
+      "id": "2135157457911148544",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2135157457911148544?from=888001",
+      "original_link": "https://twitter.com/iTrustCapital/status/2135156547390955636",
+      "release_time": 1797895964000
+    },
+    {
+      "id": "2135156180153925632",
+      "title": "Wintermute: Cautious toward Bitcoin before Christmas, expecting consolidation between $42.5 thousand and $48 thousand",
+      "source_link": "https://sosovalue.com/research/2135156180153925632?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2314630",
+      "release_time": 1797895870000
+    },
+    {
+      "id": "2135156158935199744",
+      "title": "Even as the war in the Middle East squeezes the global liquefied natural gas market, the industry is bracing for a $300 billion avalanche of new supply that threatens to turn a shortage into a glut",
+      "source_link": "https://sosovalue.com/research/2135156158935199744?from=888001",
+      "original_link": "https://twitter.com/business/status/2135155922204754310",
+      "release_time": 1797895815000
+    },
+    {
+      "id": "2135155379598331904",
+      "title": "Price Drop: BTC is now at $44,919.79",
+      "source_link": "https://sosovalue.com/research/2135155379598331904?from=888001",
+      "original_link": "https://sosovalue.com/coins/bitcoin",
+      "release_time": 1797895686438
+    },
+    {
+      "id": "2135156159008178176",
+      "title": "European Union seeks relief after US Congress approves new restrictions on AI chip exports",
+      "source_link": "https://sosovalue.com/research/2135156159008178176?from=888001",
+      "original_link": "https://twitter.com/business/status/2135155117821145496",
+      "release_time": 1797895624000
+    },
+    {
+      "id": "2135155950553788416",
+      "title": "Coinbase Derivatives will include ADRs in its securities and futures offerings, with new stock futures potentially launching as early as the second trading day after an IPO\n",
+      "source_link": "https://sosovalue.com/research/2135155950553788416?from=888001",
+      "original_link": "https://www.wublock123.com/news/coinbase-derivatives-adds-adr-to-securities-futures-usdipo-second-business-day-74253",
+      "release_time": 1797895546000
+    },
+    {
+      "id": "2135155977837735936",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2135155977837735936?from=888001",
+      "original_link": "https://twitter.com/BSCNews/status/2135154095321169964",
+      "release_time": 1797895380000
+    },
+    {
+      "id": "2135153489247862784",
+      "title": "ECB: The number of cyber incidents at European banks doubles, while AI and crypto risks draw attention",
+      "source_link": "https://sosovalue.com/research/2135153489247862784?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2314629",
+      "release_time": 1797895229000
     }
   ],
   "news_sentiment": {
-    "score": 0.45,
-    "bullish": 8,
-    "bearish": 3,
-    "contested": 7,
-    "total": 18,
+    "score": -0.71,
+    "bullish": 1,
+    "bearish": 6,
+    "contested": 6,
+    "total": 13,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
