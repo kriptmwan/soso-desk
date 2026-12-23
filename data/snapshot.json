@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-23T04:38:49.729Z",
-  "fetch_commit": "137c8be",
+  "fetched_at": "2026-12-23T13:01:56.145Z",
+  "fetch_commit": "29e4e7f",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-23T04:38:36.742Z",
+      "fetched_at": "2026-12-23T13:01:42.812Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-23T04:38:48.450Z",
+      "fetched_at": "2026-12-23T13:01:54.882Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-23T04:38:49.729Z",
+      "fetched_at": "2026-12-23T13:01:56.145Z",
       "error": null
     }
   },
@@ -29,17 +29,17 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 47340.92,
-      "change_pct_24h": 0.0373,
-      "turnover_24h": 35122825375,
-      "turnover_rate": 0.03689992,
+      "price": 47246.31,
+      "change_pct_24h": 0.0447,
+      "turnover_24h": 33140990143,
+      "turnover_rate": 0.03488463,
       "high_24h": 49588,
-      "low_24h": 44640.09,
-      "marketcap": 951840173544.0947,
-      "fdv": 951840173544.0947,
+      "low_24h": 44952.53,
+      "marketcap": 950016854280.5498,
+      "fdv": 950016854280.5498,
       "marketcap_rank": 1,
       "ath": 126199.63,
-      "down_from_ath": 0.62,
+      "down_from_ath": 0.63,
       "cycle_low": 40832.87,
       "up_from_cycle_low": 0.16
     },
@@ -47,50 +47,50 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1527.85,
-      "change_pct_24h": 0.0223,
-      "turnover_24h": 12572070699,
-      "turnover_rate": 0.06732731,
+      "price": 1522.77,
+      "change_pct_24h": 0.0391,
+      "turnover_24h": 11564139221,
+      "turnover_rate": 0.06213096,
       "high_24h": 1584.57,
-      "low_24h": 1446.31,
-      "marketcap": 186730632879.24985,
-      "fdv": 186730632879.24985,
+      "low_24h": 1457.07,
+      "marketcap": 186125227079.73334,
+      "fdv": 186125227079.73334,
       "marketcap_rank": 2,
       "ath": 4956.78,
       "down_from_ath": 0.69,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.23
+      "up_from_cycle_low": 0.22
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 58.78,
-      "change_pct_24h": 0.0154,
-      "turnover_24h": 3418136777,
-      "turnover_rate": 0.09758085,
+      "price": 59.12,
+      "change_pct_24h": 0.0316,
+      "turnover_24h": 3954633833,
+      "turnover_rate": 0.11223818,
       "high_24h": 62.49,
-      "low_24h": 56.49,
-      "marketcap": 35028764622.512825,
-      "fdv": 37569535843.8124,
+      "low_24h": 56.82,
+      "marketcap": 35234300833.82495,
+      "fdv": 37789980412.66316,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.8,
       "cycle_low": 52,
-      "up_from_cycle_low": 0.13
+      "up_from_cycle_low": 0.14
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 451.3,
-      "change_pct_24h": 0.0153,
-      "turnover_24h": 562916963,
-      "turnover_rate": 0.00949341,
+      "price": 452.1,
+      "change_pct_24h": 0.0215,
+      "turnover_24h": 552802552,
+      "turnover_rate": 0.00930556,
       "high_24h": 472.3,
-      "low_24h": 436.2,
-      "marketcap": 59295570786.49799,
-      "fdv": 59295570786.49799,
+      "low_24h": 439.1,
+      "marketcap": 59405605838.92644,
+      "fdv": 59405605838.92644,
       "marketcap_rank": 5,
       "ath": 1375.11,
       "down_from_ath": 0.67,
@@ -101,14 +101,14 @@
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7665,
-      "change_pct_24h": 0.0142,
-      "turnover_24h": 1627037452,
-      "turnover_rate": 0.03332911,
+      "price": 0.7664,
+      "change_pct_24h": 0.0344,
+      "turnover_24h": 1651637811,
+      "turnover_rate": 0.03383464,
       "high_24h": 0.8013,
       "low_24h": 0.7355,
-      "marketcap": 48817315982.82444,
-      "fdv": 76569168644.50108,
+      "marketcap": 48815002120.95171,
+      "fdv": 76565539389.66833,
       "marketcap_rank": 6,
       "ath": 3.6607,
       "down_from_ath": 0.79,
@@ -119,19 +119,19 @@
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04968,
-      "change_pct_24h": 0.0359,
-      "turnover_24h": 495604035,
-      "turnover_rate": 0.06351605,
+      "price": 0.04938,
+      "change_pct_24h": 0.0418,
+      "turnover_24h": 487094428,
+      "turnover_rate": 0.0627995,
       "high_24h": 0.0526,
-      "low_24h": 0.04669,
-      "marketcap": 7802816149.492017,
-      "fdv": 7806148629.32355,
+      "low_24h": 0.0471,
+      "marketcap": 7756342003.713049,
+      "fdv": 7759899850.688891,
       "marketcap_rank": 13,
       "ath": 0.73995,
       "down_from_ath": 0.93,
       "cycle_low": 0.04156,
-      "up_from_cycle_low": 0.2
+      "up_from_cycle_low": 0.19
     }
   ],
   "etf": [
@@ -139,12 +139,13 @@
       "asset": "BTC",
       "ticker": "IBIT",
       "name": "iShares Bitcoin Trust",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "sponsor_fee": 0.0025,
-      "net_inflow": -102034240,
-      "cum_inflow": 59454682383.659996,
-      "net_assets": 31178026880,
+      "net_inflow": 8346880,
+      "cum_inflow": 59463029263.659996,
+      "net_assets": 32208523200,
       "mkt_price": 26.59,
+      "prem_dsc": null,
       "value_traded": 2162157589,
       "volume": "82774184"
     },
@@ -152,12 +153,13 @@
       "asset": "BTC",
       "ticker": "FBTC",
       "name": "Fidelity Wise Origin Bitcoin Fund",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "sponsor_fee": 0,
       "net_inflow": -4034062.1,
       "cum_inflow": 9804537126.725,
       "net_assets": 7726377822.38608,
       "mkt_price": 40.85,
+      "prem_dsc": null,
       "value_traded": 390736135,
       "volume": "9799219"
     },
@@ -234,152 +236,152 @@
   ],
   "news": [
     {
-      "id": "2135595059910672384",
-      "title": "Arthur Hayes bought another 8,237 VVV, worth $240,000\n",
-      "source_link": "https://sosovalue.com/research/2135595059910672384?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/550221",
-      "release_time": 1798000429000
+      "id": "2135722136692998144",
+      "title": "Ukrainian President Zelensky signed Bill No. 10225-d regulating the circulation of virtual assets\n",
+      "source_link": "https://sosovalue.com/research/2135722136692998144?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/550390",
+      "release_time": 1798030798000
     },
     {
-      "id": "2135595373141295104",
+      "id": "2135722187762843648",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135595373141295104?from=888001",
-      "original_link": "https://twitter.com/alexacrypto_/status/2135594497329578495",
-      "release_time": 1798000380000
+      "source_link": "https://sosovalue.com/research/2135722187762843648?from=888001",
+      "original_link": "https://twitter.com/CryptoTimes_io/status/2135721879264780626",
+      "release_time": 1798030750000
     },
     {
-      "id": "2135595371534876672",
+      "id": "2135721622190309376",
+      "title": "HappyWan video model series lands on B.AI API, enjoy up to 20% discount on calls",
+      "source_link": "https://sosovalue.com/research/2135721622190309376?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_150985.html",
+      "release_time": 1798030684000
+    },
+    {
+      "id": "2135722145750941696",
+      "title": "The UAE royal family-backed investment entity exits WLFI, donating its 49% stake to a U.S. charitable trust\n",
+      "source_link": "https://sosovalue.com/research/2135722145750941696?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/550386",
+      "release_time": 1798030532000
+    },
+    {
+      "id": "2135721154523660288",
+      "title": "Ethereum Foundation launches EthBench to test 17 AI models",
+      "source_link": "https://sosovalue.com/research/2135721154523660288?from=888001",
+      "original_link": "https://crypto.news/ethereum-foundation-launches-ethbench-ai-model-testing/",
+      "release_time": 1798030531000
+    },
+    {
+      "id": "2135721453392986112",
+      "title": "Sol Strategies disclosed a $102.1 million loss and disclosed that it has been granted exemption from the default.",
+      "source_link": "https://sosovalue.com/research/2135721453392986112?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2315049",
+      "release_time": 1798030528000
+    },
+    {
+      "id": "2135721791573082112",
+      "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+      "source_link": "https://sosovalue.com/research/2135721791573082112?from=888001",
+      "original_link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes",
+      "release_time": 1798030494000
+    },
+    {
+      "id": "2135721113026531328",
+      "title": "BNP Paribas plans to raise key profitability targets under a new strategy that will focus on growth in its asset gathering and investment banking divisions along with new measures to control costs",
+      "source_link": "https://sosovalue.com/research/2135721113026531328?from=888001",
+      "original_link": "https://twitter.com/business/status/2135720591399239685",
+      "release_time": 1798030443000
+    },
+    {
+      "id": "2135722128547659776",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135595371534876672?from=888001",
-      "original_link": "https://twitter.com/MrMigglesOnBase/status/2135594432829571527",
-      "release_time": 1798000364000
+      "source_link": "https://sosovalue.com/research/2135722128547659776?from=888001",
+      "original_link": "https://twitter.com/Foresight_News/status/2135720119254811030",
+      "release_time": 1798030330000
     },
     {
-      "id": "2135593869551800320",
-      "title": "Crypto Market Recovers as CFTC Proposes Perpetual Contract Regulations and Post-Quantum Security Concerns Drive Industry Action",
-      "source_link": "https://sosovalue.com/research/2135593869551800320?from=888001",
-      "original_link": null,
-      "release_time": 1798000230581
+      "id": "2135719861144666112",
+      "title": "The tech selloff has a silver lining for small investors facing big tax bills. Losses on recent stock purchases can offset earlier gains if investors sell by year-end",
+      "source_link": "https://sosovalue.com/research/2135719861144666112?from=888001",
+      "original_link": "https://twitter.com/business/status/2135719838223909094",
+      "release_time": 1798030263000
     },
     {
-      "id": "2135594382216261632",
+      "id": "2135722126018494464",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135594382216261632?from=888001",
-      "original_link": "https://twitter.com/akafish00/status/2135593754497343768",
-      "release_time": 1798000203000
+      "source_link": "https://sosovalue.com/research/2135722126018494464?from=888001",
+      "original_link": "https://twitter.com/base/status/2135719626399191240",
+      "release_time": 1798030213000
     },
     {
-      "id": "2135593777315414016",
-      "title": "KiloEx, a perpetual DEX, announces the shutdown of its Base network services, with other supported networks unaffected.\n",
-      "source_link": "https://sosovalue.com/research/2135593777315414016?from=888001",
-      "original_link": "https://www.wublock123.com/news/kiloex-perpetual-dex-shuts-down-base-supporting-nets-unaffected-74363",
-      "release_time": 1798000086000
+      "id": "2135719755674259456",
+      "title": "Analyst: HYPE is set to be the top-performing mainstream cryptocurrency in 2026, but a death cross has already formed on the daily chart",
+      "source_link": "https://sosovalue.com/research/2135719755674259456?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2a2f4-0b5e-7411-bbc8-acdcad8d47fc",
+      "release_time": 1798030207000
     },
     {
-      "id": "2135593159383449600",
-      "title": "KiloEx completes the shutdown of Base network services, with other networks unaffected",
-      "source_link": "https://sosovalue.com/research/2135593159383449600?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_150925.html",
-      "release_time": 1798000055000
-    },
-    {
-      "id": "2135593822859427840",
-      "title": "Ethereum core developers have selected PQ-Orbit as the primary feature for the Izar upgrade, advancing the migration to quantum-resistant consensus",
-      "source_link": "https://sosovalue.com/research/2135593822859427840?from=888001",
-      "original_link": "https://foresightnews.pro/news/detail/120753",
-      "release_time": 1798000004000
-    },
-    {
-      "id": "2135593914010042368",
+      "id": "2135722146755133440",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135593914010042368?from=888001",
-      "original_link": "https://twitter.com/VenusProtocol/status/2135592622941147216",
-      "release_time": 1797999933000
+      "source_link": "https://sosovalue.com/research/2135722146755133440?from=888001",
+      "original_link": "https://twitter.com/scottmelker/status/2135719376611623344",
+      "release_time": 1798030153000
     },
     {
-      "id": "2135593797572841472",
+      "id": "2135722155403788288",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135593797572841472?from=888001",
-      "original_link": "https://twitter.com/OttoSuwen/status/2135591489744810271",
-      "release_time": 1797999663000
+      "source_link": "https://sosovalue.com/research/2135722155403788288?from=888001",
+      "original_link": "https://twitter.com/Langerius/status/2135719357498204224",
+      "release_time": 1798030149000
     },
     {
-      "id": "2135593826970718208",
+      "id": "2135719635947851776",
+      "title": "Zelensky signs virtual assets law, officially legalizing Ukraine's crypto market",
+      "source_link": "https://sosovalue.com/research/2135719635947851776?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/120810",
+      "release_time": 1798030145000
+    },
+    {
+      "id": "2135722144792199168",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135593826970718208?from=888001",
-      "original_link": "https://twitter.com/aixbt_agent/status/2135591282890412049",
-      "release_time": 1797999613000
+      "source_link": "https://sosovalue.com/research/2135722144792199168?from=888001",
+      "original_link": "https://twitter.com/SalsaTekila/status/2135719219517878554",
+      "release_time": 1798030116000
     },
     {
-      "id": "2135592432355635200",
+      "id": "2135722140908273664",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135592432355635200?from=888001",
-      "original_link": "https://twitter.com/BSCNews/status/2135591226011521325",
-      "release_time": 1797999600000
+      "source_link": "https://sosovalue.com/research/2135722140908273664?from=888001",
+      "original_link": "https://twitter.com/BSCNews/status/2135719068368056332",
+      "release_time": 1798030080000
     },
     {
-      "id": "2135591270529847296",
-      "title": "KiloEx has ceased Base chain services and completed position liquidation and vault asset return",
-      "source_link": "https://sosovalue.com/research/2135591270529847296?from=888001",
-      "original_link": "https://foresightnews.pro/news/detail/120752",
-      "release_time": 1797999497000
-    },
-    {
-      "id": "2135591512116948992",
-      "title": "Mizuho Financial Group is preparing to launch an acquisition finance fund that will house the bank’s ¥1 trillion ($6.2 billion) portfolio of leveraged buyout loans, with the aim of expanding the investment pool to several times that size by attracting large Japanese institutions, people familiar with the matter said.",
-      "source_link": "https://sosovalue.com/research/2135591512116948992?from=888001",
-      "original_link": "https://twitter.com/business/status/2135590739534827649",
-      "release_time": 1797999484000
-    },
-    {
-      "id": "2135594044365688832",
+      "id": "2135722129155833856",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135594044365688832?from=888001",
-      "original_link": "https://twitter.com/lanhubiji/status/2135589051629809871",
-      "release_time": 1797999081000
+      "source_link": "https://sosovalue.com/research/2135722129155833856?from=888001",
+      "original_link": "https://twitter.com/RTB_io/status/2135719015389770085",
+      "release_time": 1798030067000
     },
     {
-      "id": "2135589042326818816",
-      "title": "Nasdaq-listed Antalpha's AI trading assistant Nina upgraded to Reticle and launched a trading robot",
-      "source_link": "https://sosovalue.com/research/2135589042326818816?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_150924.html",
-      "release_time": 1797999070000
-    },
-    {
-      "id": "2135594032755855360",
+      "id": "2135722161091264512",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135594032755855360?from=888001",
-      "original_link": "https://twitter.com/Foresight_News/status/2135588986978435552",
-      "release_time": 1797999066000
+      "source_link": "https://sosovalue.com/research/2135722161091264512?from=888001",
+      "original_link": "https://twitter.com/luigidemeo/status/2135718858401173518",
+      "release_time": 1798030030000
     },
     {
-      "id": "2135590843046383616",
+      "id": "2135722129331994624",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135590843046383616?from=888001",
-      "original_link": "https://twitter.com/BlockcastNews/status/2135588850051190975",
-      "release_time": 1797999033000
-    },
-    {
-      "id": "2135590055281655808",
-      "title": "Imran: Tech giants like OpenAI are bidding for security firms in an attempt to gain control over the encryption layer\n",
-      "source_link": "https://sosovalue.com/research/2135590055281655808?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/550198",
-      "release_time": 1797999020000
-    },
-    {
-      "id": "2135590193901469696",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2135590193901469696?from=888001",
-      "original_link": "https://twitter.com/DeFi8362/status/2135588513353789796",
-      "release_time": 1797998953000
+      "source_link": "https://sosovalue.com/research/2135722129331994624?from=888001",
+      "original_link": "https://twitter.com/Foresight_News/status/2135718815535374767",
+      "release_time": 1798030020000
     }
   ],
   "news_sentiment": {
-    "score": 0.33,
-    "bullish": 2,
+    "score": 0,
+    "bullish": 1,
     "bearish": 1,
-    "contested": 6,
-    "total": 9,
+    "contested": 8,
+    "total": 10,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
