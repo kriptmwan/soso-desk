@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-24T04:43:56.530Z",
-  "fetch_commit": "64ff7c8",
+  "fetched_at": "2026-12-24T13:10:23.359Z",
+  "fetch_commit": "d3c202f",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-24T04:43:42.700Z",
+      "fetched_at": "2026-12-24T13:10:09.780Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-24T04:43:55.224Z",
+      "fetched_at": "2026-12-24T13:10:22.044Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-24T04:43:56.530Z",
+      "fetched_at": "2026-12-24T13:10:23.358Z",
       "error": null
     }
   },
@@ -29,109 +29,109 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 47206.31,
-      "change_pct_24h": -0.0022,
-      "turnover_24h": 21593756595,
-      "turnover_rate": 0.0227522,
-      "high_24h": 47496.52,
+      "price": 48569.1,
+      "change_pct_24h": 0.0264,
+      "turnover_24h": 27361177222,
+      "turnover_rate": 0.02801375,
+      "high_24h": 48762.73,
       "low_24h": 46132.61,
-      "marketcap": 949084294639.3293,
-      "fdv": 949084294639.3293,
+      "marketcap": 976705104068.8934,
+      "fdv": 976705104068.8934,
       "marketcap_rank": 1,
       "ath": 126199.63,
-      "down_from_ath": 0.63,
+      "down_from_ath": 0.62,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.16
+      "up_from_cycle_low": 0.19
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1532.7,
-      "change_pct_24h": 0.0038,
-      "turnover_24h": 7912144455,
-      "turnover_rate": 0.04223908,
-      "high_24h": 1539.03,
+      "price": 1568.43,
+      "change_pct_24h": 0.0291,
+      "turnover_24h": 9435868924,
+      "turnover_rate": 0.04921477,
+      "high_24h": 1578.42,
       "low_24h": 1483.44,
-      "marketcap": 187318115823.62567,
-      "fdv": 187318115823.62567,
+      "marketcap": 191728393139.7464,
+      "fdv": 191728393139.7464,
       "marketcap_rank": 2,
       "ath": 4956.78,
-      "down_from_ath": 0.69,
+      "down_from_ath": 0.68,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.23
+      "up_from_cycle_low": 0.26
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 59.18,
-      "change_pct_24h": 0.0077,
-      "turnover_24h": 2757379322,
-      "turnover_rate": 0.07818239,
-      "high_24h": 59.89,
+      "price": 60.54,
+      "change_pct_24h": 0.0237,
+      "turnover_24h": 2495196459,
+      "turnover_rate": 0.06914347,
+      "high_24h": 60.91,
       "low_24h": 57.95,
-      "marketcap": 35268545729.77491,
-      "fdv": 37826794769.68255,
+      "marketcap": 36087233584.80987,
+      "fdv": 38704868256.87408,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.8,
       "cycle_low": 52,
-      "up_from_cycle_low": 0.14
+      "up_from_cycle_low": 0.16
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 454,
-      "change_pct_24h": 0.0042,
-      "turnover_24h": 359645822,
-      "turnover_rate": 0.00602955,
-      "high_24h": 456.5,
+      "price": 463.6,
+      "change_pct_24h": 0.0243,
+      "turnover_24h": 396186451,
+      "turnover_rate": 0.00650315,
+      "high_24h": 465.2,
       "low_24h": 445,
-      "marketcap": 59647187526.31421,
-      "fdv": 59647187526.31421,
+      "marketcap": 60922278054.88408,
+      "fdv": 60922278054.88408,
       "marketcap_rank": 5,
       "ath": 1375.11,
-      "down_from_ath": 0.67,
+      "down_from_ath": 0.66,
       "cycle_low": 398.65,
-      "up_from_cycle_low": 0.14
+      "up_from_cycle_low": 0.16
     },
     {
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7808,
-      "change_pct_24h": 0.018,
-      "turnover_24h": 1222658342,
-      "turnover_rate": 0.02458817,
-      "high_24h": 0.7842,
+      "price": 0.7902,
+      "change_pct_24h": 0.0294,
+      "turnover_24h": 1786261747,
+      "turnover_rate": 0.03548708,
+      "high_24h": 0.7942,
       "low_24h": 0.7535,
-      "marketcap": 49725474824.441284,
-      "fdv": 77993601063.60869,
+      "marketcap": 50335551129.68457,
+      "fdv": 78950495857.22295,
       "marketcap_rank": 6,
       "ath": 3.6607,
-      "down_from_ath": 0.79,
+      "down_from_ath": 0.78,
       "cycle_low": 0.6461,
-      "up_from_cycle_low": 0.21
+      "up_from_cycle_low": 0.22
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04999,
-      "change_pct_24h": 0.0056,
-      "turnover_24h": 354251811,
-      "turnover_rate": 0.04512132,
-      "high_24h": 0.05016,
+      "price": 0.05019,
+      "change_pct_24h": 0.0137,
+      "turnover_24h": 435349941,
+      "turnover_rate": 0.05521734,
+      "high_24h": 0.05065,
       "low_24h": 0.04816,
-      "marketcap": 7851096569.524941,
-      "fdv": 7855153850.212528,
+      "marketcap": 7884298290.071889,
+      "fdv": 7888601928.420869,
       "marketcap_rank": 13,
       "ath": 0.73995,
       "down_from_ath": 0.93,
       "cycle_low": 0.04156,
-      "up_from_cycle_low": 0.2
+      "up_from_cycle_low": 0.21
     }
   ],
   "etf": [
@@ -141,11 +141,10 @@
       "name": "iShares Bitcoin Trust",
       "date": "2026-12-23",
       "sponsor_fee": 0.0025,
-      "net_inflow": 8346880,
-      "cum_inflow": 59463029263.659996,
-      "net_assets": 32208523200,
+      "net_inflow": 58652000,
+      "cum_inflow": 59521681263.659996,
+      "net_assets": 32978420000,
       "mkt_price": 26.67,
-      "prem_dsc": null,
       "value_traded": 1531014660,
       "volume": "57772760"
     },
@@ -159,7 +158,6 @@
       "cum_inflow": 9809657666.475,
       "net_assets": 7850954100.52664,
       "mkt_price": 41.01,
-      "prem_dsc": null,
       "value_traded": 287030392,
       "volume": "7056169"
     },
@@ -173,7 +171,6 @@
       "cum_inflow": 764209943.005,
       "net_assets": 1212185385.67,
       "mkt_price": 15.4,
-      "prem_dsc": null,
       "value_traded": 31919507,
       "volume": "2061041"
     },
@@ -236,152 +233,152 @@
   ],
   "news": [
     {
-      "id": "2135959223169130496",
+      "id": "2136086564200316928",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135959223169130496?from=888001",
-      "original_link": "https://twitter.com/Techub_News/status/2135957765721850315",
-      "release_time": 1798086990000
+      "source_link": "https://sosovalue.com/research/2136086564200316928?from=888001",
+      "original_link": "https://twitter.com/0xhiger/status/2136085397348446589",
+      "release_time": 1798117419000
     },
     {
-      "id": "2135957580653330432",
-      "title": "Survey: Over 70% of surveyed Korean banks and securities firms are paying attention to stablecoin collaborations",
-      "source_link": "https://sosovalue.com/research/2135957580653330432?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151081.html",
-      "release_time": 1798086938000
+      "id": "2136086035606380544",
+      "title": "Trump holiday truce begins as Russia launches attack",
+      "source_link": "https://sosovalue.com/research/2136086035606380544?from=888001",
+      "original_link": "https://twitter.com/business/status/2136085245107531979",
+      "release_time": 1798117383000
     },
     {
-      "id": "2135958682544316416",
-      "title": "China and the United States have reached a consensus on extending the joint arrangement for economic and trade consultations in Kuala Lumpur\n",
-      "source_link": "https://sosovalue.com/research/2135958682544316416?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/550683",
-      "release_time": 1798086930000
+      "id": "2136084766240477184",
+      "title": "Price Surge: BTC is now at $48,633.54",
+      "source_link": "https://sosovalue.com/research/2136084766240477184?from=888001",
+      "original_link": "https://sosovalue.com/coins/bitcoin",
+      "release_time": 1798117269488
     },
     {
-      "id": "2135957792663875584",
+      "id": "2136085590946816000",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135957792663875584?from=888001",
-      "original_link": "https://twitter.com/CredibleCrypto/status/2135956843021373784",
-      "release_time": 1798086770000
+      "source_link": "https://sosovalue.com/research/2136085590946816000?from=888001",
+      "original_link": "https://twitter.com/Celo/status/2136084554041749954",
+      "release_time": 1798117218000
     },
     {
-      "id": "2135956672911089664",
-      "title": "Tokenized stock trading is concentrated on 15 assets",
-      "source_link": "https://sosovalue.com/research/2135956672911089664?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151080.html",
-      "release_time": 1798086720000
+      "id": "2136084575623684096",
+      "title": "Deutsche Bank: The U.S. Treasury yield curve may steepen in the second half of 2027\n",
+      "source_link": "https://sosovalue.com/research/2136084575623684096?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/550828",
+      "release_time": 1798117172000
     },
     {
-      "id": "2135956320303915008",
-      "title": "Binance will expand the monitoring tag scope, adding 8 new tokens including BB and JOE",
-      "source_link": "https://sosovalue.com/research/2135956320303915008?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2315216",
-      "release_time": 1798086633000
+      "id": "2136084196734873600",
+      "title": "The Dutch court ruled that Meta must cease selling smart glasses",
+      "source_link": "https://sosovalue.com/research/2136084196734873600?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151120.html",
+      "release_time": 1798117120000
     },
     {
-      "id": "2135956231336329216",
-      "title": "Market Shows Slight Recovery; US Treasury Finalizes Stablecoin Rules",
-      "source_link": "https://sosovalue.com/research/2135956231336329216?from=888001",
-      "original_link": null,
-      "release_time": 1798086624523
+      "id": "2136084776547622912",
+      "title": "Meta was ordered to halt sales of its smart glasses in the Netherlands after a Dutch court ruled that their discreet design made it too easy to film people unnoticed, violating their right to privacy.",
+      "source_link": "https://sosovalue.com/research/2136084776547622912?from=888001",
+      "original_link": "https://twitter.com/business/status/2136083739197288838",
+      "release_time": 1798117024000
     },
     {
-      "id": "2135957749403824128",
+      "id": "2136084600029913088",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135957749403824128?from=888001",
-      "original_link": "https://twitter.com/WazirXIndia/status/2135956152626090029",
-      "release_time": 1798086605000
+      "source_link": "https://sosovalue.com/research/2136084600029913088?from=888001",
+      "original_link": "https://twitter.com/immunefi/status/2136083728414003316",
+      "release_time": 1798117022000
     },
     {
-      "id": "2135956195653394432",
-      "title": "Binance has placed 8 tokens including BB, JOE, and MANTRA on its monitoring list, signaling a delisting risk\n",
-      "source_link": "https://sosovalue.com/research/2135956195653394432?from=888001",
-      "original_link": "https://www.wublock123.com/news/binance-adds-8-tokens-to-watchlist-including-bb-joe-mantra-delisting-risk-74435",
-      "release_time": 1798086551000
+      "id": "2136084584502472704",
+      "title": "GENIUS Act Countdown: US Treasury Clarifies State Regulatory Rules, OCC Considers Relaxing Operational Safeguard Requirements\n",
+      "source_link": "https://sosovalue.com/research/2136084584502472704?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/550827",
+      "release_time": 1798117006000
     },
     {
-      "id": "2135958464205500416",
-      "title": "SK Hynix to invest $10 billion in AI fund despite 60% stock drop",
-      "source_link": "https://sosovalue.com/research/2135958464205500416?from=888001",
-      "original_link": "https://www.benzinga.com/markets/tech/26/12/64425160/sk-hynix-invest-billion-ai-semiconductor-fund-long-term-growth-ai-industry",
-      "release_time": 1798086538000
+      "id": "2136083251145940992",
+      "title": "New funding channel for AI data centers: annual issuance of energy prepayment bonds reaches $44 billion\n",
+      "source_link": "https://sosovalue.com/research/2136083251145940992?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/550826",
+      "release_time": 1798116848000
     },
     {
-      "id": "2135955898770980864",
-      "title": "Bank of Korea: 71% of surveyed banks and securities firms plan to conduct stablecoin business through cooperation or equity investment",
-      "source_link": "https://sosovalue.com/research/2135955898770980864?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2315215",
-      "release_time": 1798086531000
+      "id": "2136082997604331520",
+      "title": "21Shares announced the closure and liquidation of six US ETFs, with the last trading day being January 4, 2027",
+      "source_link": "https://sosovalue.com/research/2136082997604331520?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151119.html",
+      "release_time": 1798116841000
     },
     {
-      "id": "2135956188879466496",
-      "title": "A survey by the Bank of Korea found that 71% of participating banks and securities firms plan to enter the stablecoin business through cooperation or equity investment.\n",
-      "source_link": "https://sosovalue.com/research/2135956188879466496?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/550681",
-      "release_time": 1798086512000
+      "id": "2136083260201443328",
+      "title": "Analyst: UTXO consolidation transaction value hits an all-time high, with on-chain transfers totaling approximately $245 billion over the past 30 days\n",
+      "source_link": "https://sosovalue.com/research/2136083260201443328?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/550823",
+      "release_time": 1798116733000
     },
     {
-      "id": "2135955543636680704",
-      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-      "source_link": "https://sosovalue.com/research/2135955543636680704?from=888001",
-      "original_link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals",
-      "release_time": 1798086425000
-    },
-    {
-      "id": "2135956849747140608",
+      "id": "2136084516479803392",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135956849747140608?from=888001",
-      "original_link": "https://twitter.com/archerswapcore/status/2135954117323624843",
-      "release_time": 1798086120000
+      "source_link": "https://sosovalue.com/research/2136084516479803392?from=888001",
+      "original_link": "https://twitter.com/ZooFinanceIO/status/2136082211116044402",
+      "release_time": 1798116660000
     },
     {
-      "id": "2135953648817905664",
-      "title": "SoftBank and SpaceX signed an agreement for Starlink Mobile V2\n",
-      "source_link": "https://sosovalue.com/research/2135953648817905664?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/550680",
-      "release_time": 1798085981000
-    },
-    {
-      "id": "2135956270207574016",
+      "id": "2136084545017847808",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135956270207574016?from=888001",
-      "original_link": "https://twitter.com/TokenPocket_TP/status/2135953454799659068",
-      "release_time": 1798085962000
+      "source_link": "https://sosovalue.com/research/2136084545017847808?from=888001",
+      "original_link": "https://twitter.com/trading_axe/status/2136082175707537460",
+      "release_time": 1798116651000
     },
     {
-      "id": "2135956262234202112",
+      "id": "2136081899434881024",
+      "title": "Intel CEO Patrick P. Gelsinger and his son establish a venture capital firm, with fundraising reportedly exceeding $80 million",
+      "source_link": "https://sosovalue.com/research/2136081899434881024?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2a819-7b6a-75c1-a3bb-15eb86e4e346",
+      "release_time": 1798116547000
+    },
+    {
+      "id": "2136084523362656256",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135956262234202112?from=888001",
-      "original_link": "https://twitter.com/okx/status/2135953178097312038",
-      "release_time": 1798085896000
+      "source_link": "https://sosovalue.com/research/2136084523362656256?from=888001",
+      "original_link": "https://twitter.com/aave/status/2136081730889290209",
+      "release_time": 1798116545000
     },
     {
-      "id": "2135953657922125824",
-      "title": "Binance will expand the monitoring tag scope, adding 8 new tokens including BB and JOE\n",
-      "source_link": "https://sosovalue.com/research/2135953657922125824?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/550679",
-      "release_time": 1798085826000
+      "id": "2136082011234181120",
+      "title": "Intel CEO Patrick Pichette establishes venture capital firm Salience Capital, securing over $80 million in funding commitments\n",
+      "source_link": "https://sosovalue.com/research/2136082011234181120?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/550822",
+      "release_time": 1798116505000
     },
     {
-      "id": "2135956295016882176",
+      "id": "2136084547588956160",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135956295016882176?from=888001",
-      "original_link": "https://twitter.com/y_cryptoanalyst/status/2135952721916370947",
-      "release_time": 1798085787000
+      "source_link": "https://sosovalue.com/research/2136084547588956160?from=888001",
+      "original_link": "https://twitter.com/AltcoinSherpa/status/2136081502379155731",
+      "release_time": 1798116491000
     },
     {
-      "id": "2135956399333416960",
+      "id": "2136084537702981632",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2135956399333416960?from=888001",
-      "original_link": "https://twitter.com/Foresight_News/status/2135952691172196533",
-      "release_time": 1798085780000
+      "source_link": "https://sosovalue.com/research/2136084537702981632?from=888001",
+      "original_link": "https://twitter.com/BSCNews/status/2136081456287846633",
+      "release_time": 1798116480000
+    },
+    {
+      "id": "2136084527896698880",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136084527896698880?from=888001",
+      "original_link": "https://twitter.com/MarinadeFinance/status/2136081457001209871",
+      "release_time": 1798116480000
     }
   ],
   "news_sentiment": {
-    "score": -0.75,
-    "bullish": 1,
-    "bearish": 7,
-    "contested": 4,
-    "total": 12,
+    "score": 0.2,
+    "bullish": 3,
+    "bearish": 2,
+    "contested": 6,
+    "total": 11,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
