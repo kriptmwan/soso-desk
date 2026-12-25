@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-25T04:27:33.110Z",
-  "fetch_commit": "3b495c2",
+  "fetched_at": "2026-12-25T12:59:22.239Z",
+  "fetch_commit": "b6eee5e",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-25T04:27:20.200Z",
+      "fetched_at": "2026-12-25T12:59:08.420Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-25T04:27:31.855Z",
+      "fetched_at": "2026-12-25T12:59:20.935Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-25T04:27:33.110Z",
+      "fetched_at": "2026-12-25T12:59:22.238Z",
       "error": null
     }
   },
@@ -29,109 +29,109 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 49274.01,
-      "change_pct_24h": 0.0433,
-      "turnover_24h": 36979246308,
-      "turnover_rate": 0.03730838,
-      "high_24h": 49964.84,
-      "low_24h": 47161.07,
-      "marketcap": 991178044017.4648,
-      "fdv": 991178044017.4648,
+      "price": 50272.35,
+      "change_pct_24h": 0.0364,
+      "turnover_24h": 38903420544,
+      "turnover_rate": 0.03847166,
+      "high_24h": 50704.68,
+      "low_24h": 48155.23,
+      "marketcap": 1011222855038.265,
+      "fdv": 1011222855038.265,
       "marketcap_rank": 1,
       "ath": 126199.63,
-      "down_from_ath": 0.61,
+      "down_from_ath": 0.6,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.21
+      "up_from_cycle_low": 0.23
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1564.44,
-      "change_pct_24h": 0.021,
-      "turnover_24h": 11792188529,
-      "turnover_rate": 0.06164153,
-      "high_24h": 1603.64,
+      "price": 1608.64,
+      "change_pct_24h": 0.025,
+      "turnover_24h": 12559063100,
+      "turnover_rate": 0.06384875,
+      "high_24h": 1625.73,
       "low_24h": 1526.4,
-      "marketcap": 191302644383.2169,
-      "fdv": 191302644383.2169,
+      "marketcap": 196700221570.1831,
+      "fdv": 196700221570.1831,
       "marketcap_rank": 2,
       "ath": 4956.78,
       "down_from_ath": 0.68,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.26
+      "up_from_cycle_low": 0.29
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 61.46,
-      "change_pct_24h": 0.0387,
-      "turnover_24h": 2999657750,
-      "turnover_rate": 0.08184604,
-      "high_24h": 62.25,
-      "low_24h": 59.06,
-      "marketcap": 36650006702.608765,
-      "fdv": 39308551821.30001,
+      "price": 62.27,
+      "change_pct_24h": 0.0265,
+      "turnover_24h": 3046470053,
+      "turnover_rate": 0.08204511,
+      "high_24h": 62.69,
+      "low_24h": 59.59,
+      "marketcap": 37131644847.95901,
+      "fdv": 39825127660.55323,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.79,
       "cycle_low": 52,
-      "up_from_cycle_low": 0.18
+      "up_from_cycle_low": 0.2
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 464.9,
-      "change_pct_24h": 0.0249,
-      "turnover_24h": 528827491,
-      "turnover_rate": 0.00865349,
-      "high_24h": 471.9,
-      "low_24h": 453.2,
-      "marketcap": 61111441146.35644,
-      "fdv": 61111441146.35644,
+      "price": 472,
+      "change_pct_24h": 0.0175,
+      "turnover_24h": 572152245,
+      "turnover_rate": 0.00922195,
+      "high_24h": 476,
+      "low_24h": 456.3,
+      "marketcap": 62042435190.00134,
+      "fdv": 62042435190.00134,
       "marketcap_rank": 5,
       "ath": 1375.11,
       "down_from_ath": 0.66,
       "cycle_low": 398.65,
-      "up_from_cycle_low": 0.17
+      "up_from_cycle_low": 0.18
     },
     {
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.8119,
-      "change_pct_24h": 0.0392,
-      "turnover_24h": 2697914311,
-      "turnover_rate": 0.05215038,
-      "high_24h": 0.8255,
-      "low_24h": 0.7795,
-      "marketcap": 51733362705.99456,
-      "fdv": 81142940651.96283,
+      "price": 0.8282,
+      "change_pct_24h": 0.0507,
+      "turnover_24h": 2315318206,
+      "turnover_rate": 0.04387563,
+      "high_24h": 0.8329,
+      "low_24h": 0.7879,
+      "marketcap": 52770027117.96819,
+      "fdv": 82768931974.71579,
       "marketcap_rank": 6,
       "ath": 3.6607,
-      "down_from_ath": 0.78,
+      "down_from_ath": 0.77,
       "cycle_low": 0.6461,
-      "up_from_cycle_low": 0.26
+      "up_from_cycle_low": 0.28
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.0501,
-      "change_pct_24h": 0.0008,
-      "turnover_24h": 531920505,
-      "turnover_rate": 0.06756671,
+      "price": 0.05096,
+      "change_pct_24h": 0.0155,
+      "turnover_24h": 529562533,
+      "turnover_rate": 0.06613444,
       "high_24h": 0.05156,
       "low_24h": 0.04908,
-      "marketcap": 7872523062.327219,
-      "fdv": 7877222901.957166,
+      "marketcap": 8007363772.388178,
+      "fdv": 8012429352.254457,
       "marketcap_rank": 13,
       "ath": 0.73995,
       "down_from_ath": 0.93,
       "cycle_low": 0.04156,
-      "up_from_cycle_low": 0.21
+      "up_from_cycle_low": 0.23
     }
   ],
   "etf": [
@@ -141,11 +141,10 @@
       "name": "iShares Bitcoin Trust",
       "date": "2026-12-24",
       "sponsor_fee": 0.0025,
-      "net_inflow": 58652000,
-      "cum_inflow": 59521681263.659996,
-      "net_assets": 32978420000,
+      "net_inflow": 135670880,
+      "cum_inflow": 59657352143.659996,
+      "net_assets": 33971331880,
       "mkt_price": 28.1,
-      "prem_dsc": null,
       "value_traded": 1858318627,
       "volume": "66728140"
     },
@@ -236,151 +235,151 @@
   ],
   "news": [
     {
-      "id": "2136317683811299328",
-      "title": "People's Daily: China's breakthrough ladder amid U.S. export controls",
-      "source_link": "https://sosovalue.com/research/2136317683811299328?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151174.html",
-      "release_time": 1798172784000
+      "id": "2136445326060875776",
+      "title": "Hyperunit spent approximately $194.8 thousand to purchase 5 Hyperliquid HIP-3 perpetual contracts",
+      "source_link": "https://sosovalue.com/research/2136445326060875776?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151224.html",
+      "release_time": 1798203220000
     },
     {
-      "id": "2136316672845750272",
-      "title": "Japan's Ministry of Economy, Trade and Industry has set a record-high budget for fiscal year 2027, allocating 7.06 trillion yen to focus on investments in AI and semiconductor industries",
-      "source_link": "https://sosovalue.com/research/2136316672845750272?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151173.html",
-      "release_time": 1798172545000
-    },
-    {
-      "id": "2136316315361452032",
-      "title": "Thailand’s trade deficit widened to an all-time high for a second straight month and imports grew at a record pace, underscoring the scale of the global artificial intelligence investment boom reshaping the country’s trade flows.",
-      "source_link": "https://sosovalue.com/research/2136316315361452032?from=888001",
-      "original_link": "https://twitter.com/business/status/2136316266952393192",
-      "release_time": 1798172463000
-    },
-    {
-      "id": "2136317084327817216",
+      "id": "2136445990849843200",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136317084327817216?from=888001",
-      "original_link": "https://twitter.com/OttoSuwen/status/2136315919693762842",
-      "release_time": 1798172380000
+      "source_link": "https://sosovalue.com/research/2136445990849843200?from=888001",
+      "original_link": "https://twitter.com/0xSweep/status/2136444819551707581",
+      "release_time": 1798203112000
     },
     {
-      "id": "2136315077777104896",
-      "title": "Indian banks suspend transfer and adding new payee functions in response to data breach",
-      "source_link": "https://sosovalue.com/research/2136315077777104896?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2315413",
-      "release_time": 1798172152000
+      "id": "2136443471048990720",
+      "title": "Analysts: After hackers exchanged stolen stablecoins from Coinbase for ETH, they may further transfer them into Tornado Cash",
+      "source_link": "https://sosovalue.com/research/2136443471048990720?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2315486",
+      "release_time": 1798202665000
     },
     {
-      "id": "2136315077884968960",
-      "title": "Arthur Hayes: Ethereum is the security layer for DeFi, and rising valuations of applications built on top will drive ETH higher",
-      "source_link": "https://sosovalue.com/research/2136315077884968960?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2315412",
-      "release_time": 1798172088000
-    },
-    {
-      "id": "2136315585148289024",
+      "id": "2136443905536942080",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136315585148289024?from=888001",
-      "original_link": "https://twitter.com/GSR_io/status/2136314521060807064",
-      "release_time": 1798172047000
+      "source_link": "https://sosovalue.com/research/2136443905536942080?from=888001",
+      "original_link": "https://twitter.com/BSCNews/status/2136442585598095460",
+      "release_time": 1798202580000
     },
     {
-      "id": "2136314802291449856",
-      "title": "Polygon: 187 million POL have been burned this year, exceeding the total from the previous four years, with net issuance less than 0.2%\n",
-      "source_link": "https://sosovalue.com/research/2136314802291449856?from=888001",
-      "original_link": "https://www.wublock123.com/news/polygon-burns-187m-pol-surpasses-previous-four-years-less-than-0-2pct-74482",
-      "release_time": 1798171846000
+      "id": "2136442633099776000",
+      "title": "Hyperunit acquires 5 HIP-3 Perps on Hyperliquid",
+      "source_link": "https://sosovalue.com/research/2136442633099776000?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2ad39-d6b8-726a-8760-7e0b012b1863",
+      "release_time": 1798202552000
     },
     {
-      "id": "2136313553285885952",
-      "title": "The Penpie community has published a proposal to “extend the implementation deadline for settlement with Pendle”.",
-      "source_link": "https://sosovalue.com/research/2136313553285885952?from=888001",
-      "original_link": "https://foresightnews.pro/news/detail/120938",
-      "release_time": 1798171751000
+      "id": "2136442402973286400",
+      "title": "Coinbase hackers are converting large amounts of stablecoins into ETH, which may subsequently be陆续 transferred to Tornado Cash for mixing",
+      "source_link": "https://sosovalue.com/research/2136442402973286400?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151223.html",
+      "release_time": 1798202518000
     },
     {
-      "id": "2136314102676795392",
+      "id": "2136443137515163648",
+      "title": "Hyperunit spent 194.8 thousand dollars to purchase 5 Hyperliquid HIP-3 perpetual trading codes\n",
+      "source_link": "https://sosovalue.com/research/2136443137515163648?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/551119",
+      "release_time": 1798202433000
+    },
+    {
+      "id": "2136441957686808576",
+      "title": "Weekend Read | The Santa Claus Rally You Might Have Sold Too Soon",
+      "source_link": "https://sosovalue.com/research/2136441957686808576?from=888001",
+      "original_link": "https://www.moomoo.com/community/feed/weekend-read-the-santa-claus-rally-you-might-have-sold-117846617096198?futusource=news_headline_list&report_id=1008576647&report_type=market&src=3",
+      "release_time": 1798202420000
+    },
+    {
+      "id": "2136441858541678592",
+      "title": "Hyperunit spent $194.8 thousand to purchase five HIP-3 perpetual contract positions on Hyperliquid\n",
+      "source_link": "https://sosovalue.com/research/2136441858541678592?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/551118",
+      "release_time": 1798202403000
+    },
+    {
+      "id": "2136441662930673664",
+      "title": "SBI Holdings and FPT explore 49% stake in Vietnam crypto exchange VIXEX",
+      "source_link": "https://sosovalue.com/research/2136441662930673664?from=888001",
+      "original_link": "https://crypto.news/sbi-fpt-49-percent-stake-vietnam-crypto-exchange/",
+      "release_time": 1798202313000
+    },
+    {
+      "id": "2136441931332575232",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136314102676795392?from=888001",
-      "original_link": "https://twitter.com/BSCNews/status/2136312981486961035",
-      "release_time": 1798171680000
+      "source_link": "https://sosovalue.com/research/2136441931332575232?from=888001",
+      "original_link": "https://twitter.com/TedPillows/status/2136441245622792461",
+      "release_time": 1798202260000
     },
     {
-      "id": "2136314829184901120",
+      "id": "2136441077938126848",
+      "title": "A vulnerability in the Coinbase platform led to the transfer of company funds, but user funds were unaffected",
+      "source_link": "https://sosovalue.com/research/2136441077938126848?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151222.html",
+      "release_time": 1798202205000
+    },
+    {
+      "id": "2136440628339904512",
+      "title": "Coinbase confirmed that approximately $86 million in funds was stolen due to a platform vulnerability\n",
+      "source_link": "https://sosovalue.com/research/2136440628339904512?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/551117",
+      "release_time": 1798202066000
+    },
+    {
+      "id": "2136440885018726400",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136314829184901120?from=888001",
-      "original_link": "https://twitter.com/whalewatchalert/status/2136312861840306247",
-      "release_time": 1798171651000
+      "source_link": "https://sosovalue.com/research/2136440885018726400?from=888001",
+      "original_link": "https://twitter.com/zebpay/status/2136439701804319039",
+      "release_time": 1798201892000
     },
     {
-      "id": "2136313521585463296",
-      "title": "Coinbase adds prediction market functionality for AI agents, supporting event contract queries and executions\n",
-      "source_link": "https://sosovalue.com/research/2136313521585463296?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/551021",
-      "release_time": 1798171590000
+      "id": "2136439834927161344",
+      "title": "Analysis: After the hacker exchanged the stolen stablecoins from Coinbase for ETH, they may have further transferred them into Tornado Cash",
+      "source_link": "https://sosovalue.com/research/2136439834927161344?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2ad2f-b392-7014-9a4d-eb607709370f",
+      "release_time": 1798201888000
     },
     {
-      "id": "2136312671156772864",
-      "title": "Tencent撤销成立14年的优图实验室，团队划入腾讯云",
-      "source_link": "https://sosovalue.com/research/2136312671156772864?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2315410",
-      "release_time": 1798171588000
+      "id": "2136440637286182912",
+      "title": "Analysts: After hackers exchanged stolen stablecoins from Coinbase for ETH, they may further transfer them into Tornado Cash\n",
+      "source_link": "https://sosovalue.com/research/2136440637286182912?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/551115",
+      "release_time": 1798201829000
     },
     {
-      "id": "2136312525006123008",
-      "title": "Japan aims to reduce issuance of two-year bonds, ramp up retail bond sales and boost sales of discount bills under a finance ministry plan for the next fiscal year starting April.",
-      "source_link": "https://sosovalue.com/research/2136312525006123008?from=888001",
-      "original_link": "https://twitter.com/business/status/2136312491676160498",
-      "release_time": 1798171563000
+      "id": "2136440100317167616",
+      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients\n",
+      "source_link": "https://sosovalue.com/research/2136440100317167616?from=888001",
+      "original_link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+      "release_time": 1798201800000
     },
     {
-      "id": "2136312359585906688",
-      "title": "Coinbase connects AI agents to prediction markets, supporting queries and execution of event contract trades.",
-      "source_link": "https://sosovalue.com/research/2136312359585906688?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a2ab5f-d46c-73da-a52b-898137534b02",
-      "release_time": 1798171488000
+      "id": "2136439387811581952",
+      "title": "Hackers exchanged a large amount of stablecoins for ETH, which is expected to be subsequently laundered through Tornado Cash.\n",
+      "source_link": "https://sosovalue.com/research/2136439387811581952?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/551114",
+      "release_time": 1798201789000
     },
     {
-      "id": "2136312525069590528",
-      "title": "Japan’s Industry Ministry secured an unprecedented ¥7.06 trillion ($44 billion) in its annual budget to fund intiatives that include fresh investment in artificial intelligence and semiconductors, a pillar of Prime Minister Sanae Takaichi’s growth agenda.",
-      "source_link": "https://sosovalue.com/research/2136312525069590528?from=888001",
-      "original_link": "https://twitter.com/business/status/2136311738920222998",
-      "release_time": 1798171383000
-    },
-    {
-      "id": "2136312058826137600",
+      "id": "2136439343280484352",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136312058826137600?from=888001",
-      "original_link": "https://twitter.com/Jakegallen/status/2136311333079675347",
-      "release_time": 1798171287000
+      "source_link": "https://sosovalue.com/research/2136439343280484352?from=888001",
+      "original_link": "https://twitter.com/scottmelker/status/2136438344334688390",
+      "release_time": 1798201569000
     },
     {
-      "id": "2136312275567222784",
-      "title": "OKX US stock products trading volume exceeded $107.7 billion in the past 30 days\n",
-      "source_link": "https://sosovalue.com/research/2136312275567222784?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/551020",
-      "release_time": 1798171259000
-    },
-    {
-      "id": "2136311092131213312",
-      "title": "Bitget lists 5 new stock perpetual contracts, including Roblox and ON Semiconductor",
-      "source_link": "https://sosovalue.com/research/2136311092131213312?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151172.html",
-      "release_time": 1798171223000
-    },
-    {
-      "id": "2136311020094042112",
-      "title": "Bitget launches the \"New Year Contract Carnival\" event",
-      "source_link": "https://sosovalue.com/research/2136311020094042112?from=888001",
-      "original_link": "https://foresightnews.pro/news/detail/120937",
-      "release_time": 1798171160000
+      "id": "2136437930534211584",
+      "title": "Coinbase responds to approximately $80 million in its own assets being stolen: the vulnerability has been fixed, and customer funds are unaffected",
+      "source_link": "https://sosovalue.com/research/2136437930534211584?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2315483",
+      "release_time": 1798201464000
     }
   ],
   "news_sentiment": {
-    "score": 0.6,
-    "bullish": 4,
-    "bearish": 1,
-    "contested": 10,
+    "score": -0.71,
+    "bullish": 1,
+    "bearish": 6,
+    "contested": 8,
     "total": 15,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
