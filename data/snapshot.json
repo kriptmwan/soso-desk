@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-25T12:59:22.239Z",
-  "fetch_commit": "b6eee5e",
+  "fetched_at": "2026-12-25T22:26:35.703Z",
+  "fetch_commit": "5a243ff",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-25T12:59:08.420Z",
+      "fetched_at": "2026-12-25T22:26:22.884Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-25T12:59:20.935Z",
+      "fetched_at": "2026-12-25T22:26:34.461Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-25T12:59:22.238Z",
+      "fetched_at": "2026-12-25T22:26:35.702Z",
       "error": null
     }
   },
@@ -29,14 +29,14 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 50272.35,
-      "change_pct_24h": 0.0364,
-      "turnover_24h": 38903420544,
-      "turnover_rate": 0.03847166,
+      "price": 50145.75,
+      "change_pct_24h": 0.0167,
+      "turnover_24h": 28879082220,
+      "turnover_rate": 0.02863319,
       "high_24h": 50704.68,
-      "low_24h": 48155.23,
-      "marketcap": 1011222855038.265,
-      "fdv": 1011222855038.265,
+      "low_24h": 48844.04,
+      "marketcap": 1008587504369.7882,
+      "fdv": 1008587504369.7882,
       "marketcap_rank": 1,
       "ath": 126199.63,
       "down_from_ath": 0.6,
@@ -47,14 +47,14 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1608.64,
-      "change_pct_24h": 0.025,
-      "turnover_24h": 12559063100,
-      "turnover_rate": 0.06384875,
+      "price": 1598.18,
+      "change_pct_24h": 0.0216,
+      "turnover_24h": 9136081863,
+      "turnover_rate": 0.04675484,
       "high_24h": 1625.73,
-      "low_24h": 1526.4,
-      "marketcap": 196700221570.1831,
-      "fdv": 196700221570.1831,
+      "low_24h": 1551.39,
+      "marketcap": 195403995398.4886,
+      "fdv": 195403995398.4886,
       "marketcap_rank": 2,
       "ath": 4956.78,
       "down_from_ath": 0.68,
@@ -65,32 +65,32 @@
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 62.27,
-      "change_pct_24h": 0.0265,
-      "turnover_24h": 3046470053,
-      "turnover_rate": 0.08204511,
+      "price": 61.69,
+      "change_pct_24h": 0.0077,
+      "turnover_24h": 2135578134,
+      "turnover_rate": 0.05805956,
       "high_24h": 62.69,
-      "low_24h": 59.59,
-      "marketcap": 37131644847.95901,
-      "fdv": 39825127660.55323,
+      "low_24h": 60.6,
+      "marketcap": 36782541773.14871,
+      "fdv": 39450702490.54294,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.79,
       "cycle_low": 52,
-      "up_from_cycle_low": 0.2
+      "up_from_cycle_low": 0.19
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 472,
-      "change_pct_24h": 0.0175,
-      "turnover_24h": 572152245,
-      "turnover_rate": 0.00922195,
+      "price": 469,
+      "change_pct_24h": 0.0103,
+      "turnover_24h": 433511609,
+      "turnover_rate": 0.00703266,
       "high_24h": 476,
-      "low_24h": 456.3,
-      "marketcap": 62042435190.00134,
-      "fdv": 62042435190.00134,
+      "low_24h": 461.3,
+      "marketcap": 61642662583.98248,
+      "fdv": 61642662583.98248,
       "marketcap_rank": 5,
       "ath": 1375.11,
       "down_from_ath": 0.66,
@@ -101,37 +101,37 @@
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.8282,
-      "change_pct_24h": 0.0507,
-      "turnover_24h": 2315318206,
-      "turnover_rate": 0.04387563,
+      "price": 0.8211,
+      "change_pct_24h": 0.0155,
+      "turnover_24h": 1250422804,
+      "turnover_rate": 0.0239027,
       "high_24h": 0.8329,
-      "low_24h": 0.7879,
-      "marketcap": 52770027117.96819,
-      "fdv": 82768931974.71579,
+      "low_24h": 0.8056,
+      "marketcap": 52313033654.53455,
+      "fdv": 82052145136.54967,
       "marketcap_rank": 6,
       "ath": 3.6607,
-      "down_from_ath": 0.77,
+      "down_from_ath": 0.78,
       "cycle_low": 0.6461,
-      "up_from_cycle_low": 0.28
+      "up_from_cycle_low": 0.27
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.05096,
-      "change_pct_24h": 0.0155,
-      "turnover_24h": 529562533,
-      "turnover_rate": 0.06613444,
-      "high_24h": 0.05156,
-      "low_24h": 0.04908,
-      "marketcap": 8007363772.388178,
-      "fdv": 8012429352.254457,
+      "price": 0.05053,
+      "change_pct_24h": 0.0048,
+      "turnover_24h": 417934453,
+      "turnover_rate": 0.05264256,
+      "high_24h": 0.05138,
+      "low_24h": 0.0496,
+      "marketcap": 7939098680.157492,
+      "fdv": 7944381663.278742,
       "marketcap_rank": 13,
       "ath": 0.73995,
       "down_from_ath": 0.93,
       "cycle_low": 0.04156,
-      "up_from_cycle_low": 0.23
+      "up_from_cycle_low": 0.22
     }
   ],
   "etf": [
@@ -158,7 +158,6 @@
       "cum_inflow": 9950452973.975,
       "net_assets": 8195694009.006,
       "mkt_price": 43.12,
-      "prem_dsc": null,
       "value_traded": 307180866,
       "volume": "7172921"
     },
@@ -172,7 +171,6 @@
       "cum_inflow": 764209943.005,
       "net_assets": 1243743067.49,
       "mkt_price": 15.4,
-      "prem_dsc": null,
       "value_traded": 31919507,
       "volume": "2061041"
     },
@@ -235,152 +233,152 @@
   ],
   "news": [
     {
-      "id": "2136445326060875776",
-      "title": "Hyperunit spent approximately $194.8 thousand to purchase 5 Hyperliquid HIP-3 perpetual contracts",
-      "source_link": "https://sosovalue.com/research/2136445326060875776?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151224.html",
-      "release_time": 1798203220000
-    },
-    {
-      "id": "2136445990849843200",
+      "id": "2136588847640145920",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136445990849843200?from=888001",
-      "original_link": "https://twitter.com/0xSweep/status/2136444819551707581",
-      "release_time": 1798203112000
+      "source_link": "https://sosovalue.com/research/2136588847640145920?from=888001",
+      "original_link": "https://twitter.com/UmbraPrivacy/status/2136585724866830518",
+      "release_time": 1798236707000
     },
     {
-      "id": "2136443471048990720",
-      "title": "Analysts: After hackers exchanged stolen stablecoins from Coinbase for ETH, they may further transfer them into Tornado Cash",
-      "source_link": "https://sosovalue.com/research/2136443471048990720?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2315486",
-      "release_time": 1798202665000
-    },
-    {
-      "id": "2136443905536942080",
+      "id": "2136586652744085504",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136443905536942080?from=888001",
-      "original_link": "https://twitter.com/BSCNews/status/2136442585598095460",
-      "release_time": 1798202580000
+      "source_link": "https://sosovalue.com/research/2136586652744085504?from=888001",
+      "original_link": "https://twitter.com/martypartymusic/status/2136585232287694848",
+      "release_time": 1798236589000
     },
     {
-      "id": "2136442633099776000",
-      "title": "Hyperunit acquires 5 HIP-3 Perps on Hyperliquid",
-      "source_link": "https://sosovalue.com/research/2136442633099776000?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a2ad39-d6b8-726a-8760-7e0b012b1863",
-      "release_time": 1798202552000
-    },
-    {
-      "id": "2136442402973286400",
-      "title": "Coinbase hackers are converting large amounts of stablecoins into ETH, which may subsequently be陆续 transferred to Tornado Cash for mixing",
-      "source_link": "https://sosovalue.com/research/2136442402973286400?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151223.html",
-      "release_time": 1798202518000
-    },
-    {
-      "id": "2136443137515163648",
-      "title": "Hyperunit spent 194.8 thousand dollars to purchase 5 Hyperliquid HIP-3 perpetual trading codes\n",
-      "source_link": "https://sosovalue.com/research/2136443137515163648?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/551119",
-      "release_time": 1798202433000
-    },
-    {
-      "id": "2136441957686808576",
-      "title": "Weekend Read | The Santa Claus Rally You Might Have Sold Too Soon",
-      "source_link": "https://sosovalue.com/research/2136441957686808576?from=888001",
-      "original_link": "https://www.moomoo.com/community/feed/weekend-read-the-santa-claus-rally-you-might-have-sold-117846617096198?futusource=news_headline_list&report_id=1008576647&report_type=market&src=3",
-      "release_time": 1798202420000
-    },
-    {
-      "id": "2136441858541678592",
-      "title": "Hyperunit spent $194.8 thousand to purchase five HIP-3 perpetual contract positions on Hyperliquid\n",
-      "source_link": "https://sosovalue.com/research/2136441858541678592?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/551118",
-      "release_time": 1798202403000
-    },
-    {
-      "id": "2136441662930673664",
-      "title": "SBI Holdings and FPT explore 49% stake in Vietnam crypto exchange VIXEX",
-      "source_link": "https://sosovalue.com/research/2136441662930673664?from=888001",
-      "original_link": "https://crypto.news/sbi-fpt-49-percent-stake-vietnam-crypto-exchange/",
-      "release_time": 1798202313000
-    },
-    {
-      "id": "2136441931332575232",
+      "id": "2136586684770541568",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136441931332575232?from=888001",
-      "original_link": "https://twitter.com/TedPillows/status/2136441245622792461",
-      "release_time": 1798202260000
+      "source_link": "https://sosovalue.com/research/2136586684770541568?from=888001",
+      "original_link": "https://twitter.com/BitcoinArchive/status/2136585103333589460",
+      "release_time": 1798236559000
     },
     {
-      "id": "2136441077938126848",
-      "title": "A vulnerability in the Coinbase platform led to the transfer of company funds, but user funds were unaffected",
-      "source_link": "https://sosovalue.com/research/2136441077938126848?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151222.html",
-      "release_time": 1798202205000
+      "id": "2136583897503899648",
+      "title": "ETH is now at $1,600",
+      "source_link": "https://sosovalue.com/research/2136583897503899648?from=888001",
+      "original_link": "https://sosovalue.com/coins/ethereum",
+      "release_time": 1798236271857
     },
     {
-      "id": "2136440628339904512",
-      "title": "Coinbase confirmed that approximately $86 million in funds was stolen due to a platform vulnerability\n",
-      "source_link": "https://sosovalue.com/research/2136440628339904512?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/551117",
-      "release_time": 1798202066000
-    },
-    {
-      "id": "2136440885018726400",
+      "id": "2136584331154878464",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136440885018726400?from=888001",
-      "original_link": "https://twitter.com/zebpay/status/2136439701804319039",
-      "release_time": 1798201892000
+      "source_link": "https://sosovalue.com/research/2136584331154878464?from=888001",
+      "original_link": "https://twitter.com/PharaohExchange/status/2136582788874985724",
+      "release_time": 1798236007000
     },
     {
-      "id": "2136439834927161344",
-      "title": "Analysis: After the hacker exchanged the stolen stablecoins from Coinbase for ETH, they may have further transferred them into Tornado Cash",
-      "source_link": "https://sosovalue.com/research/2136439834927161344?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a2ad2f-b392-7014-9a4d-eb607709370f",
-      "release_time": 1798201888000
-    },
-    {
-      "id": "2136440637286182912",
-      "title": "Analysts: After hackers exchanged stolen stablecoins from Coinbase for ETH, they may further transfer them into Tornado Cash\n",
-      "source_link": "https://sosovalue.com/research/2136440637286182912?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/551115",
-      "release_time": 1798201829000
-    },
-    {
-      "id": "2136440100317167616",
-      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients\n",
-      "source_link": "https://sosovalue.com/research/2136440100317167616?from=888001",
-      "original_link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
-      "release_time": 1798201800000
-    },
-    {
-      "id": "2136439387811581952",
-      "title": "Hackers exchanged a large amount of stablecoins for ETH, which is expected to be subsequently laundered through Tornado Cash.\n",
-      "source_link": "https://sosovalue.com/research/2136439387811581952?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/551114",
-      "release_time": 1798201789000
-    },
-    {
-      "id": "2136439343280484352",
+      "id": "2136583840299675648",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136439343280484352?from=888001",
-      "original_link": "https://twitter.com/scottmelker/status/2136438344334688390",
-      "release_time": 1798201569000
+      "source_link": "https://sosovalue.com/research/2136583840299675648?from=888001",
+      "original_link": "https://twitter.com/CryptoCurb/status/2136582776304386134",
+      "release_time": 1798236004000
     },
     {
-      "id": "2136437930534211584",
-      "title": "Coinbase responds to approximately $80 million in its own assets being stolen: the vulnerability has been fixed, and customer funds are unaffected",
-      "source_link": "https://sosovalue.com/research/2136437930534211584?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2315483",
-      "release_time": 1798201464000
+      "id": "2136582633485168640",
+      "title": "Dan Ives: The tech stock bull market is still ongoing",
+      "source_link": "https://sosovalue.com/research/2136582633485168640?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151244.html",
+      "release_time": 1798235960000
+    },
+    {
+      "id": "2136582824798707712",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136582824798707712?from=888001",
+      "original_link": "https://twitter.com/colludingnode/status/2136581796666257604",
+      "release_time": 1798235770000
+    },
+    {
+      "id": "2136582858331783168",
+      "title": "After the Lido node operator Launchnodes was compromised, it began exiting validators, with the affected ETH estimated at approximately $289 million.\n",
+      "source_link": "https://sosovalue.com/research/2136582858331783168?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/551205",
+      "release_time": 1798235762000
+    },
+    {
+      "id": "2136582825924030464",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136582825924030464?from=888001",
+      "original_link": "https://twitter.com/etherisc/status/2136580708592164898",
+      "release_time": 1798235511000
+    },
+    {
+      "id": "2136580828926566400",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136580828926566400?from=888001",
+      "original_link": "https://twitter.com/scottmelker/status/2136580522726002896",
+      "release_time": 1798235467000
+    },
+    {
+      "id": "2136582134140694528",
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "source_link": "https://sosovalue.com/research/2136582134140694528?from=888001",
+      "original_link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+      "release_time": 1798235446000
+    },
+    {
+      "id": "2136588103260237824",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136588103260237824?from=888001",
+      "original_link": "https://twitter.com/Cramer___/status/2136580272451948709",
+      "release_time": 1798235407000
+    },
+    {
+      "id": "2136582830843949056",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136582830843949056?from=888001",
+      "original_link": "https://twitter.com/ICODrops/status/2136579938354708917",
+      "release_time": 1798235327000
+    },
+    {
+      "id": "2136579798618009600",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136579798618009600?from=888001",
+      "original_link": "https://twitter.com/BSCNews/status/2136578984133656678",
+      "release_time": 1798235100000
+    },
+    {
+      "id": "2136586736041328640",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136586736041328640?from=888001",
+      "original_link": "https://twitter.com/whalewatchalert/status/2136578266030845993",
+      "release_time": 1798234928000
+    },
+    {
+      "id": "2136582929531727872",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136582929531727872?from=888001",
+      "original_link": "https://twitter.com/saylor/status/2136577695211303376",
+      "release_time": 1798234792000
+    },
+    {
+      "id": "2136583013438779392",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136583013438779392?from=888001",
+      "original_link": "https://twitter.com/polkadex/status/2136577242561970610",
+      "release_time": 1798234684000
+    },
+    {
+      "id": "2136582930894876672",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136582930894876672?from=888001",
+      "original_link": "https://twitter.com/hughmfer/status/2136576934154789258",
+      "release_time": 1798234611000
+    },
+    {
+      "id": "2136582948359958528",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136582948359958528?from=888001",
+      "original_link": "https://twitter.com/DeFiTracer/status/2136576669133787374",
+      "release_time": 1798234548000
     }
   ],
   "news_sentiment": {
-    "score": -0.71,
-    "bullish": 1,
-    "bearish": 6,
-    "contested": 8,
-    "total": 15,
+    "score": 1,
+    "bullish": 2,
+    "bearish": 0,
+    "contested": 2,
+    "total": 4,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
