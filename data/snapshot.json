@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-26T04:25:34.793Z",
-  "fetch_commit": "ee6d406",
+  "fetched_at": "2026-12-26T12:21:31.913Z",
+  "fetch_commit": "ab45a50",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-26T04:25:21.742Z",
+      "fetched_at": "2026-12-26T12:21:18.371Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-26T04:25:33.518Z",
+      "fetched_at": "2026-12-26T12:21:30.585Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-26T04:25:34.792Z",
+      "fetched_at": "2026-12-26T12:21:31.913Z",
       "error": null
     }
   },
@@ -29,50 +29,50 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 48799.47,
-      "change_pct_24h": -0.0098,
-      "turnover_24h": 27522677178,
-      "turnover_rate": 0.02804125,
-      "high_24h": 50704.68,
-      "low_24h": 48741.45,
-      "marketcap": 981506666537.6007,
-      "fdv": 981506666537.6007,
+      "price": 49251.83,
+      "change_pct_24h": -0.0192,
+      "turnover_24h": 20991979312,
+      "turnover_rate": 0.02119427,
+      "high_24h": 50435,
+      "low_24h": 48688,
+      "marketcap": 990455344726.6145,
+      "fdv": 990455344726.6145,
       "marketcap_rank": 1,
       "ath": 126199.63,
       "down_from_ath": 0.61,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.2
+      "up_from_cycle_low": 0.21
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1553.06,
-      "change_pct_24h": -0.0074,
-      "turnover_24h": 9455726905,
-      "turnover_rate": 0.04979547,
-      "high_24h": 1625.73,
+      "price": 1573.08,
+      "change_pct_24h": -0.0228,
+      "turnover_24h": 7072669867,
+      "turnover_rate": 0.03677743,
+      "high_24h": 1613.94,
       "low_24h": 1552.07,
-      "marketcap": 189891311649.99603,
-      "fdv": 189891311649.99603,
+      "marketcap": 192310080276.0834,
+      "fdv": 192310080276.0834,
       "marketcap_rank": 2,
       "ath": 4956.78,
-      "down_from_ath": 0.69,
+      "down_from_ath": 0.68,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.25
+      "up_from_cycle_low": 0.27
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 59.58,
-      "change_pct_24h": -0.0303,
-      "turnover_24h": 2102430761,
-      "turnover_rate": 0.05917735,
-      "high_24h": 62.69,
+      "price": 59.95,
+      "change_pct_24h": -0.0368,
+      "turnover_24h": 1652751289,
+      "turnover_rate": 0.04624005,
+      "high_24h": 62.43,
       "low_24h": 59.56,
-      "marketcap": 35527627777.16121,
-      "fdv": 38104846407.19392,
+      "marketcap": 35742850659.09762,
+      "fdv": 38335683272.801285,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.8,
@@ -83,32 +83,32 @@
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 458.8,
-      "change_pct_24h": -0.0129,
-      "turnover_24h": 385533981,
-      "turnover_rate": 0.0063934,
-      "high_24h": 476,
+      "price": 466.2,
+      "change_pct_24h": -0.01,
+      "turnover_24h": 368753663,
+      "turnover_rate": 0.00601898,
+      "high_24h": 473.1,
       "low_24h": 458.6,
-      "marketcap": 60301846738.50302,
-      "fdv": 60301846738.50302,
+      "marketcap": 61265190663.20122,
+      "fdv": 61265190663.20122,
       "marketcap_rank": 5,
       "ath": 1375.11,
-      "down_from_ath": 0.67,
+      "down_from_ath": 0.66,
       "cycle_low": 398.65,
-      "up_from_cycle_low": 0.15
+      "up_from_cycle_low": 0.17
     },
     {
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7999,
-      "change_pct_24h": -0.0134,
-      "turnover_24h": 1127406897,
-      "turnover_rate": 0.02212241,
-      "high_24h": 0.8329,
-      "low_24h": 0.7985,
-      "marketcap": 50962209248.97821,
-      "fdv": 79933398957.33446,
+      "price": 0.8031,
+      "change_pct_24h": -0.0301,
+      "turnover_24h": 866728832,
+      "turnover_rate": 0.01694208,
+      "high_24h": 0.8325,
+      "low_24h": 0.7982,
+      "marketcap": 51158353139.412605,
+      "fdv": 80241047469.40225,
       "marketcap_rank": 6,
       "ath": 3.6607,
       "down_from_ath": 0.78,
@@ -119,14 +119,14 @@
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04895,
-      "change_pct_24h": -0.0228,
-      "turnover_24h": 401415067,
-      "turnover_rate": 0.05219398,
-      "high_24h": 0.05138,
+      "price": 0.04919,
+      "change_pct_24h": -0.0353,
+      "turnover_24h": 323102661,
+      "turnover_rate": 0.04181275,
+      "high_24h": 0.05119,
       "low_24h": 0.04887,
-      "marketcap": 7690831464.156392,
-      "fdv": 7696139548.972245,
+      "marketcap": 7727371653.326656,
+      "fdv": 7732904526.383451,
       "marketcap_rank": 14,
       "ath": 0.73995,
       "down_from_ath": 0.93,
@@ -187,7 +187,6 @@
       "cum_inflow": -5536952995,
       "net_assets": 1043831986.1999999,
       "mkt_price": 12.56,
-      "prem_dsc": null,
       "value_traded": 39581881.727,
       "volume": "3140607"
     },
@@ -201,7 +200,6 @@
       "cum_inflow": 386427191.2,
       "net_assets": 162157655.16,
       "mkt_price": 11.25,
-      "prem_dsc": null,
       "value_traded": 6835792,
       "volume": "605206"
     },
@@ -236,152 +234,152 @@
   ],
   "news": [
     {
-      "id": "2136679492156121088",
+      "id": "2136799218084376576",
+      "title": "The EU MiCA temporary crypto registry exposed 9%–10% of whitepaper links失效 or incorrect, with duplicate records and omissions present\n",
+      "source_link": "https://sosovalue.com/research/2136799218084376576?from=888001",
+      "original_link": "https://www.wublock123.com/news/eu-mica-temporary-encryption-registry-exposed-9-10-of-white-paper-links-are-invalid-or-incorrect-with-duplicate-records-and-omissions-74543",
+      "release_time": 1798287475000
+    },
+    {
+      "id": "2136798755380604928",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136679492156121088?from=888001",
-      "original_link": "https://twitter.com/scottmelker/status/2136678163841474916",
-      "release_time": 1798258746000
+      "source_link": "https://sosovalue.com/research/2136798755380604928?from=888001",
+      "original_link": "https://twitter.com/cookiedotfun/status/2136797615178002734",
+      "release_time": 1798287225000
     },
     {
-      "id": "2136678160074530816",
-      "title": "JD launches the first industry-level Computer Use voice payment",
-      "source_link": "https://sosovalue.com/research/2136678160074530816?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a2b092-a267-73c4-a185-af53e4f46af4",
-      "release_time": 1798258704000
+      "id": "2136797291815972864",
+      "title": "Analyst: Bitcoin perpetual contracts recorded $1.47 billion in net buying during the U.S. trading session",
+      "source_link": "https://sosovalue.com/research/2136797291815972864?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2b244-372c-7372-8715-51a6d4bcabfe",
+      "release_time": 1798287118000
     },
     {
-      "id": "2136677154364317696",
-      "title": "2026 Crypto Treasury Company Review: Some firms reducing holdings or exiting, Bitmine has staked over 5.22 million ETH\n",
-      "source_link": "https://sosovalue.com/research/2136677154364317696?from=888001",
-      "original_link": "https://www.wublock123.com/news/crypto-treasury-firms-2026-reductions-exits-bitmine-staked-522k-eth-74531",
-      "release_time": 1798258489000
+      "id": "2136797967405101056",
+      "title": "About 9% to 10% of the white paper links in ESMA's temporary MiCA registry are失效 or incorrect, with 1,090 records listed\n",
+      "source_link": "https://sosovalue.com/research/2136797967405101056?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/551293",
+      "release_time": 1798287104000
     },
     {
-      "id": "2136676658963910656",
-      "title": "El Salvador increased its Bitcoin holdings by 31 BTC over the past 30 days, bringing its total holdings to 7,876.37 BTC",
-      "source_link": "https://sosovalue.com/research/2136676658963910656?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a2b08d-4bb6-735f-b4d3-a8a8d92dbb68",
-      "release_time": 1798258354000
+      "id": "2136796821123526656",
+      "title": "About 10% of links in the EU crypto white paper registry information are broken or incorrect, and duplicate records also exist in the regulatory register.",
+      "source_link": "https://sosovalue.com/research/2136796821123526656?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2b242-6ce9-7634-89e2-e2b2732a6716",
+      "release_time": 1798287001000
     },
     {
-      "id": "2136678437003067392",
-      "title": "WSJ: North Korean hackers launched attacks using various AI tools, with the FBI estimating stolen cryptocurrency worth $400 million",
-      "source_link": "https://sosovalue.com/research/2136678437003067392?from=888001",
-      "original_link": "https://foresightnews.pro/news/detail/120994",
-      "release_time": 1798258334000
-    },
-    {
-      "id": "2136677947364597760",
+      "id": "2136798062999855104",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136677947364597760?from=888001",
-      "original_link": "https://twitter.com/BSCNews/status/2136676376128475450",
-      "release_time": 1798258320000
+      "source_link": "https://sosovalue.com/research/2136798062999855104?from=888001",
+      "original_link": "https://twitter.com/LongtermR/status/2136796668674863350",
+      "release_time": 1798287000000
     },
     {
-      "id": "2136676470252363776",
+      "id": "2136796040978051072",
+      "title": "The EU’s MiCA crypto register is alleged to have broken links and duplicate records.",
+      "source_link": "https://sosovalue.com/research/2136796040978051072?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151311.html",
+      "release_time": 1798286840000
+    },
+    {
+      "id": "2136798064147460096",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136676470252363776?from=888001",
-      "original_link": "https://twitter.com/martypartymusic/status/2136675199189741776",
-      "release_time": 1798258039000
+      "source_link": "https://sosovalue.com/research/2136798064147460096?from=888001",
+      "original_link": "https://twitter.com/whalewatchalert/status/2136795925859205264",
+      "release_time": 1798286823000
     },
     {
-      "id": "2136676483447259136",
+      "id": "2136794837955448832",
+      "title": "Data: A Hyperliquid trader lost $7 million on the 30th, then opened a 25x long BTC position",
+      "source_link": "https://sosovalue.com/research/2136794837955448832?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2315616",
+      "release_time": 1798286494000
+    },
+    {
+      "id": "2136795429838852096",
+      "title": "Nearly 10% of the white paper entries in ESMA's temporary MiCA register have link or document errors; the new system is expected to go live by mid-2027\n",
+      "source_link": "https://sosovalue.com/research/2136795429838852096?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/551292",
+      "release_time": 1798286460000
+    },
+    {
+      "id": "2136799504326287360",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136676483447259136?from=888001",
-      "original_link": "https://twitter.com/martypartymusic/status/2136675194508828800",
-      "release_time": 1798258038000
+      "source_link": "https://sosovalue.com/research/2136799504326287360?from=888001",
+      "original_link": "https://twitter.com/thealexbanks/status/2136794190449377372",
+      "release_time": 1798286409000
     },
     {
-      "id": "2136674911548334080",
-      "title": "China plans to accelerate the introduction of rules to support the use of legally obtained data for artificial intelligence training and inference, state broadcaster China Central Television reported on Saturday",
-      "source_link": "https://sosovalue.com/research/2136674911548334080?from=888001",
-      "original_link": "https://twitter.com/business/status/2136674880766595085",
-      "release_time": 1798257963000
-    },
-    {
-      "id": "2136674501950631936",
-      "title": "Annual Review of the Crypto Treasury Model: Top Enterprises Shift to Asset Yield, Partially Exit Coin Hoarding Strategy",
-      "source_link": "https://sosovalue.com/research/2136674501950631936?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151283.html",
-      "release_time": 1798257867000
-    },
-    {
-      "id": "2136677962136936448",
+      "id": "2136799545051344896",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136677962136936448?from=888001",
-      "original_link": "https://twitter.com/DyorNetCrypto/status/2136674409746210973",
-      "release_time": 1798257851000
+      "source_link": "https://sosovalue.com/research/2136799545051344896?from=888001",
+      "original_link": "https://twitter.com/GpaAndy/status/2136794168504557809",
+      "release_time": 1798286404000
     },
     {
-      "id": "2136674456757178368",
+      "id": "2136794187421016064",
+      "title": "unlost money completes its first rescue return of 1.04 million KAS",
+      "source_link": "https://sosovalue.com/research/2136794187421016064?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/121008",
+      "release_time": 1798286379000
+    },
+    {
+      "id": "2136792703122305024",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136674456757178368?from=888001",
-      "original_link": "https://twitter.com/JesusMartinez/status/2136674057731088536",
-      "release_time": 1798257767000
+      "source_link": "https://sosovalue.com/research/2136792703122305024?from=888001",
+      "original_link": "https://twitter.com/BSCNews/status/2136791635564654854",
+      "release_time": 1798285800000
     },
     {
-      "id": "2136677274612068352",
+      "id": "2136794418763870208",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136677274612068352?from=888001",
-      "original_link": "https://twitter.com/HTX_Global/status/2136673267452969106",
-      "release_time": 1798257579000
+      "source_link": "https://sosovalue.com/research/2136794418763870208?from=888001",
+      "original_link": "https://twitter.com/0xBeyondLee/status/2136789429125566632",
+      "release_time": 1798285274000
     },
     {
-      "id": "2136673553923432448",
+      "id": "2136794400753528832",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136673553923432448?from=888001",
-      "original_link": "https://twitter.com/naiivememe/status/2136672577930264720",
-      "release_time": 1798257414000
+      "source_link": "https://sosovalue.com/research/2136794400753528832?from=888001",
+      "original_link": "https://twitter.com/rektober/status/2136789216101351666",
+      "release_time": 1798285223000
     },
     {
-      "id": "2136672492524933120",
-      "title": "BTC is now at $49,000",
-      "source_link": "https://sosovalue.com/research/2136672492524933120?from=888001",
-      "original_link": "https://sosovalue.com/coins/bitcoin",
-      "release_time": 1798257394408
-    },
-    {
-      "id": "2136672489163034624",
-      "title": "El Salvador's Bitcoin reserves reach 7,876.37 BTC, with an increase of 31 BTC over the past 30 days",
-      "source_link": "https://sosovalue.com/research/2136672489163034624?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2315567",
-      "release_time": 1798257389000
-    },
-    {
-      "id": "2136672123415359488",
-      "title": "JPYC, a JPY stablecoin issuer, has secured additional investment, bringing the total funding in its Series B round to approximately $40.8 million\n",
-      "source_link": "https://sosovalue.com/research/2136672123415359488?from=888001",
-      "original_link": "https://www.wublock123.com/news/jpyc-jpy-stablecoin-series-b-additional-funding-40m-74530",
-      "release_time": 1798257272000
-    },
-    {
-      "id": "2136671668797693952",
-      "title": "New study validates the big sleep theory: starting work later may lead to earlier completion",
-      "source_link": "https://sosovalue.com/research/2136671668797693952?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2315564",
-      "release_time": 1798257171000
-    },
-    {
-      "id": "2136671599974780928",
-      "title": "Ant Group open-sources the Ling-3.3-flash model, supporting a context length of 1 million",
-      "source_link": "https://sosovalue.com/research/2136671599974780928?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a2b07a-e0ae-77c8-96fe-ddb030cc5464",
-      "release_time": 1798257147000
-    },
-    {
-      "id": "2136671947288317952",
+      "id": "2136790661892476928",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136671947288317952?from=888001",
-      "original_link": "https://twitter.com/GUNbyGUNZ/status/2136671430473388156",
-      "release_time": 1798257141000
+      "source_link": "https://sosovalue.com/research/2136790661892476928?from=888001",
+      "original_link": "https://twitter.com/GodotSancho/status/2136788925423432157",
+      "release_time": 1798285154000
+    },
+    {
+      "id": "2136788934655041536",
+      "title": "A trader who lost $7 million over 30 days opened a new $22.26 million BTC long position.",
+      "source_link": "https://sosovalue.com/research/2136788934655041536?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2b225-aa18-72ee-bed3-03dd48ad646f",
+      "release_time": 1798285116000
+    },
+    {
+      "id": "2136795511329984512",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136795511329984512?from=888001",
+      "original_link": "https://twitter.com/WhaleInsider/status/2136788227508052394",
+      "release_time": 1798284987000
+    },
+    {
+      "id": "2136794475403751424",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136794475403751424?from=888001",
+      "original_link": "https://twitter.com/DyorNetCrypto/status/2136786996924162276",
+      "release_time": 1798284694000
     }
   ],
   "news_sentiment": {
     "score": 1,
-    "bullish": 1,
+    "bullish": 5,
     "bearish": 0,
-    "contested": 10,
-    "total": 11,
+    "contested": 4,
+    "total": 9,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
