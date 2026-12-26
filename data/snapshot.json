@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-26T12:21:31.913Z",
-  "fetch_commit": "ab45a50",
+  "fetched_at": "2026-12-26T21:20:49.657Z",
+  "fetch_commit": "79f8ccf",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-26T12:21:18.371Z",
+      "fetched_at": "2026-12-26T21:20:36.897Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-26T12:21:30.585Z",
+      "fetched_at": "2026-12-26T21:20:48.415Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-26T12:21:31.913Z",
+      "fetched_at": "2026-12-26T21:20:49.657Z",
       "error": null
     }
   },
@@ -29,14 +29,14 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 49251.83,
-      "change_pct_24h": -0.0192,
-      "turnover_24h": 20991979312,
-      "turnover_rate": 0.02119427,
-      "high_24h": 50435,
+      "price": 49340.99,
+      "change_pct_24h": -0.0024,
+      "turnover_24h": 17957146423,
+      "turnover_rate": 0.01809743,
+      "high_24h": 50299,
       "low_24h": 48688,
-      "marketcap": 990455344726.6145,
-      "fdv": 990455344726.6145,
+      "marketcap": 992248354215.5173,
+      "fdv": 992248354215.5173,
       "marketcap_rank": 1,
       "ath": 126199.63,
       "down_from_ath": 0.61,
@@ -47,14 +47,14 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1573.08,
-      "change_pct_24h": -0.0228,
-      "turnover_24h": 7072669867,
-      "turnover_rate": 0.03677743,
-      "high_24h": 1613.94,
+      "price": 1576.12,
+      "change_pct_24h": 0.0008,
+      "turnover_24h": 5864974083,
+      "turnover_rate": 0.03043866,
+      "high_24h": 1604.9,
       "low_24h": 1552.07,
-      "marketcap": 192310080276.0834,
-      "fdv": 192310080276.0834,
+      "marketcap": 192681722305.7572,
+      "fdv": 192681722305.7572,
       "marketcap_rank": 2,
       "ath": 4956.78,
       "down_from_ath": 0.68,
@@ -65,14 +65,14 @@
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 59.95,
-      "change_pct_24h": -0.0368,
-      "turnover_24h": 1652751289,
-      "turnover_rate": 0.04624005,
-      "high_24h": 62.43,
+      "price": 60.04,
+      "change_pct_24h": -0.0144,
+      "turnover_24h": 1367908679,
+      "turnover_rate": 0.03821348,
+      "high_24h": 61.87,
       "low_24h": 59.56,
-      "marketcap": 35742850659.09762,
-      "fdv": 38335683272.801285,
+      "marketcap": 35796499511.39757,
+      "fdv": 38393224917.751335,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.8,
@@ -83,14 +83,14 @@
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 466.2,
-      "change_pct_24h": -0.01,
-      "turnover_24h": 368753663,
-      "turnover_rate": 0.00601898,
-      "high_24h": 473.1,
+      "price": 466.4,
+      "change_pct_24h": 0.003,
+      "turnover_24h": 323802765,
+      "turnover_rate": 0.005283,
+      "high_24h": 470.5,
       "low_24h": 458.6,
-      "marketcap": 61265190663.20122,
-      "fdv": 61265190663.20122,
+      "marketcap": 61291464601.00571,
+      "fdv": 61291464601.00571,
       "marketcap_rank": 5,
       "ath": 1375.11,
       "down_from_ath": 0.66,
@@ -101,14 +101,14 @@
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.8031,
-      "change_pct_24h": -0.0301,
-      "turnover_24h": 866728832,
-      "turnover_rate": 0.01694208,
-      "high_24h": 0.8325,
+      "price": 0.8038,
+      "change_pct_24h": -0.0107,
+      "turnover_24h": 691277328,
+      "turnover_rate": 0.01350073,
+      "high_24h": 0.8242,
       "low_24h": 0.7982,
-      "marketcap": 51158353139.412605,
-      "fdv": 80241047469.40225,
+      "marketcap": 51202943909.17676,
+      "fdv": 80310987368.82771,
       "marketcap_rank": 6,
       "ath": 3.6607,
       "down_from_ath": 0.78,
@@ -119,14 +119,14 @@
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04919,
-      "change_pct_24h": -0.0353,
-      "turnover_24h": 323102661,
-      "turnover_rate": 0.04181275,
-      "high_24h": 0.05119,
+      "price": 0.04913,
+      "change_pct_24h": -0.0129,
+      "turnover_24h": 240871952,
+      "turnover_rate": 0.03120933,
+      "high_24h": 0.05063,
       "low_24h": 0.04887,
-      "marketcap": 7727371653.326656,
-      "fdv": 7732904526.383451,
+      "marketcap": 7717946113.599077,
+      "fdv": 7723716239.636268,
       "marketcap_rank": 14,
       "ath": 0.73995,
       "down_from_ath": 0.93,
@@ -145,7 +145,6 @@
       "cum_inflow": 59657352143.659996,
       "net_assets": 33971331880,
       "mkt_price": 28.1,
-      "prem_dsc": null,
       "value_traded": 1858318627,
       "volume": "66728140"
     },
@@ -159,7 +158,6 @@
       "cum_inflow": 9950452973.975,
       "net_assets": 8195694009.006,
       "mkt_price": 43.12,
-      "prem_dsc": null,
       "value_traded": 307180866,
       "volume": "7172921"
     },
@@ -187,6 +185,7 @@
       "cum_inflow": -5536952995,
       "net_assets": 1043831986.1999999,
       "mkt_price": 12.56,
+      "prem_dsc": null,
       "value_traded": 39581881.727,
       "volume": "3140607"
     },
@@ -200,6 +199,7 @@
       "cum_inflow": 386427191.2,
       "net_assets": 162157655.16,
       "mkt_price": 11.25,
+      "prem_dsc": null,
       "value_traded": 6835792,
       "volume": "605206"
     },
@@ -234,152 +234,152 @@
   ],
   "news": [
     {
-      "id": "2136799218084376576",
-      "title": "The EU MiCA temporary crypto registry exposed 9%–10% of whitepaper links失效 or incorrect, with duplicate records and omissions present\n",
-      "source_link": "https://sosovalue.com/research/2136799218084376576?from=888001",
-      "original_link": "https://www.wublock123.com/news/eu-mica-temporary-encryption-registry-exposed-9-10-of-white-paper-links-are-invalid-or-incorrect-with-duplicate-records-and-omissions-74543",
-      "release_time": 1798287475000
-    },
-    {
-      "id": "2136798755380604928",
+      "id": "2136933966326358016",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136798755380604928?from=888001",
-      "original_link": "https://twitter.com/cookiedotfun/status/2136797615178002734",
-      "release_time": 1798287225000
+      "source_link": "https://sosovalue.com/research/2136933966326358016?from=888001",
+      "original_link": "https://twitter.com/pete_rizzo_/status/2136932563935514936",
+      "release_time": 1798319400000
     },
     {
-      "id": "2136797291815972864",
-      "title": "Analyst: Bitcoin perpetual contracts recorded $1.47 billion in net buying during the U.S. trading session",
-      "source_link": "https://sosovalue.com/research/2136797291815972864?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a2b244-372c-7372-8715-51a6d4bcabfe",
-      "release_time": 1798287118000
-    },
-    {
-      "id": "2136797967405101056",
-      "title": "About 9% to 10% of the white paper links in ESMA's temporary MiCA registry are失效 or incorrect, with 1,090 records listed\n",
-      "source_link": "https://sosovalue.com/research/2136797967405101056?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/551293",
-      "release_time": 1798287104000
-    },
-    {
-      "id": "2136796821123526656",
-      "title": "About 10% of links in the EU crypto white paper registry information are broken or incorrect, and duplicate records also exist in the regulatory register.",
-      "source_link": "https://sosovalue.com/research/2136796821123526656?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a2b242-6ce9-7634-89e2-e2b2732a6716",
-      "release_time": 1798287001000
-    },
-    {
-      "id": "2136798062999855104",
+      "id": "2136933128650428416",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136798062999855104?from=888001",
-      "original_link": "https://twitter.com/LongtermR/status/2136796668674863350",
-      "release_time": 1798287000000
+      "source_link": "https://sosovalue.com/research/2136933128650428416?from=888001",
+      "original_link": "https://twitter.com/LBank_Exchange/status/2136932312336187793",
+      "release_time": 1798319340000
     },
     {
-      "id": "2136796040978051072",
-      "title": "The EU’s MiCA crypto register is alleged to have broken links and duplicate records.",
-      "source_link": "https://sosovalue.com/research/2136796040978051072?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151311.html",
-      "release_time": 1798286840000
+      "id": "2136931326559072256",
+      "title": "North Korean hacker group targets Binance employees in a breach, possibly involving an AI-driven social engineering attack\n",
+      "source_link": "https://sosovalue.com/research/2136931326559072256?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/551339",
+      "release_time": 1798318987000
     },
     {
-      "id": "2136798064147460096",
+      "id": "2136927089884467200",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136798064147460096?from=888001",
-      "original_link": "https://twitter.com/whalewatchalert/status/2136795925859205264",
-      "release_time": 1798286823000
+      "source_link": "https://sosovalue.com/research/2136927089884467200?from=888001",
+      "original_link": "https://twitter.com/BSCNews/status/2136926020947398764",
+      "release_time": 1798317840000
     },
     {
-      "id": "2136794837955448832",
-      "title": "Data: A Hyperliquid trader lost $7 million on the 30th, then opened a 25x long BTC position",
-      "source_link": "https://sosovalue.com/research/2136794837955448832?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2315616",
-      "release_time": 1798286494000
-    },
-    {
-      "id": "2136795429838852096",
-      "title": "Nearly 10% of the white paper entries in ESMA's temporary MiCA register have link or document errors; the new system is expected to go live by mid-2027\n",
-      "source_link": "https://sosovalue.com/research/2136795429838852096?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/551292",
-      "release_time": 1798286460000
-    },
-    {
-      "id": "2136799504326287360",
+      "id": "2136930186442387456",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136799504326287360?from=888001",
-      "original_link": "https://twitter.com/thealexbanks/status/2136794190449377372",
-      "release_time": 1798286409000
+      "source_link": "https://sosovalue.com/research/2136930186442387456?from=888001",
+      "original_link": "https://twitter.com/nmkr_io/status/2136925826528469408",
+      "release_time": 1798317793000
     },
     {
-      "id": "2136799545051344896",
+      "id": "2136927077377536000",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136799545051344896?from=888001",
-      "original_link": "https://twitter.com/GpaAndy/status/2136794168504557809",
-      "release_time": 1798286404000
+      "source_link": "https://sosovalue.com/research/2136927077377536000?from=888001",
+      "original_link": "https://twitter.com/Alecco/status/2136925769326575739",
+      "release_time": 1798317780000
     },
     {
-      "id": "2136794187421016064",
-      "title": "unlost money completes its first rescue return of 1.04 million KAS",
-      "source_link": "https://sosovalue.com/research/2136794187421016064?from=888001",
-      "original_link": "https://foresightnews.pro/news/detail/121008",
-      "release_time": 1798286379000
-    },
-    {
-      "id": "2136792703122305024",
+      "id": "2136926345978261504",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136792703122305024?from=888001",
-      "original_link": "https://twitter.com/BSCNews/status/2136791635564654854",
-      "release_time": 1798285800000
+      "source_link": "https://sosovalue.com/research/2136926345978261504?from=888001",
+      "original_link": "https://twitter.com/WhaleFactor/status/2136925070056366556",
+      "release_time": 1798317613000
     },
     {
-      "id": "2136794418763870208",
+      "id": "2136930191169368064",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136794418763870208?from=888001",
-      "original_link": "https://twitter.com/0xBeyondLee/status/2136789429125566632",
-      "release_time": 1798285274000
+      "source_link": "https://sosovalue.com/research/2136930191169368064?from=888001",
+      "original_link": "https://twitter.com/ChimeraDefi/status/2136924838807642138",
+      "release_time": 1798317558000
     },
     {
-      "id": "2136794400753528832",
+      "id": "2136930226070171648",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136794400753528832?from=888001",
-      "original_link": "https://twitter.com/rektober/status/2136789216101351666",
-      "release_time": 1798285223000
+      "source_link": "https://sosovalue.com/research/2136930226070171648?from=888001",
+      "original_link": "https://twitter.com/CryptosR_Us/status/2136924769081491759",
+      "release_time": 1798317541000
     },
     {
-      "id": "2136790661892476928",
+      "id": "2136930243828854784",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136790661892476928?from=888001",
-      "original_link": "https://twitter.com/GodotSancho/status/2136788925423432157",
-      "release_time": 1798285154000
+      "source_link": "https://sosovalue.com/research/2136930243828854784?from=888001",
+      "original_link": "https://twitter.com/MadYakK/status/2136924685602586706",
+      "release_time": 1798317521000
     },
     {
-      "id": "2136788934655041536",
-      "title": "A trader who lost $7 million over 30 days opened a new $22.26 million BTC long position.",
-      "source_link": "https://sosovalue.com/research/2136788934655041536?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a2b225-aa18-72ee-bed3-03dd48ad646f",
-      "release_time": 1798285116000
-    },
-    {
-      "id": "2136795511329984512",
+      "id": "2136930256189468672",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136795511329984512?from=888001",
-      "original_link": "https://twitter.com/WhaleInsider/status/2136788227508052394",
-      "release_time": 1798284987000
+      "source_link": "https://sosovalue.com/research/2136930256189468672?from=888001",
+      "original_link": "https://twitter.com/BTC_for_Freedom/status/2136923560836771933",
+      "release_time": 1798317253000
     },
     {
-      "id": "2136794475403751424",
+      "id": "2136930390155538432",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2136794475403751424?from=888001",
-      "original_link": "https://twitter.com/DyorNetCrypto/status/2136786996924162276",
-      "release_time": 1798284694000
+      "source_link": "https://sosovalue.com/research/2136930390155538432?from=888001",
+      "original_link": "https://twitter.com/moonpay/status/2136923515240759781",
+      "release_time": 1798317242000
+    },
+    {
+      "id": "2136930395998203904",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136930395998203904?from=888001",
+      "original_link": "https://twitter.com/aztecnetwork/status/2136923509062312046",
+      "release_time": 1798317241000
+    },
+    {
+      "id": "2136930244248285184",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136930244248285184?from=888001",
+      "original_link": "https://twitter.com/Lucathedegen/status/2136923372676116762",
+      "release_time": 1798317208000
+    },
+    {
+      "id": "2136930251324076032",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136930251324076032?from=888001",
+      "original_link": "https://twitter.com/XRPcryptowolf/status/2136922884299964772",
+      "release_time": 1798317092000
+    },
+    {
+      "id": "2136930276879970304",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136930276879970304?from=888001",
+      "original_link": "https://twitter.com/Cointelegraph/status/2136922705140044272",
+      "release_time": 1798317049000
+    },
+    {
+      "id": "2136930290133970944",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136930290133970944?from=888001",
+      "original_link": "https://twitter.com/CryptoCoinShow/status/2136922609472139538",
+      "release_time": 1798317026000
+    },
+    {
+      "id": "2136930294479269888",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136930294479269888?from=888001",
+      "original_link": "https://twitter.com/stocktrader/status/2136922501603369326",
+      "release_time": 1798317001000
+    },
+    {
+      "id": "2136927865771732992",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136927865771732992?from=888001",
+      "original_link": "https://twitter.com/cryptodotnews/status/2136922498537062548",
+      "release_time": 1798317000000
+    },
+    {
+      "id": "2136927899664080896",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2136927899664080896?from=888001",
+      "original_link": "https://twitter.com/WazzCrypto/status/2136922208173707319",
+      "release_time": 1798316931000
     }
   ],
   "news_sentiment": {
-    "score": 1,
-    "bullish": 5,
-    "bearish": 0,
-    "contested": 4,
-    "total": 9,
+    "score": -1,
+    "bullish": 0,
+    "bearish": 1,
+    "contested": 0,
+    "total": 1,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
