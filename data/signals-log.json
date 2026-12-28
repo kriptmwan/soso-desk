@@ -1,5 +1,50 @@
 [
   {
+    "fetched_at": "2026-12-28T15:29:01.343Z",
+    "source": "live",
+    "regime": "NEUTRAL — no confirmed market edge",
+    "regimeScore": 11.1,
+    "profile": "Balanced",
+    "signals": [
+      {
+        "asset": "BTC",
+        "direction": "ACCUMULATE",
+        "strength": 34.1,
+        "capPct": 1.7
+      },
+      {
+        "asset": "SOL",
+        "direction": "WAIT",
+        "strength": 6.8,
+        "capPct": 0
+      },
+      {
+        "asset": "BNB",
+        "direction": "WAIT",
+        "strength": 6.5,
+        "capPct": 0
+      },
+      {
+        "asset": "ETH",
+        "direction": "WAIT",
+        "strength": 6.4,
+        "capPct": 0
+      },
+      {
+        "asset": "DOGE",
+        "direction": "WAIT",
+        "strength": 6.4,
+        "capPct": 0
+      },
+      {
+        "asset": "XRP",
+        "direction": "WAIT",
+        "strength": 6.3,
+        "capPct": 0
+      }
+    ]
+  },
+  {
     "fetched_at": "2026-12-28T04:33:43.930Z",
     "source": "live",
     "regime": "NEUTRAL — no confirmed market edge",
@@ -1300,51 +1345,6 @@
         "asset": "XRP",
         "direction": "WAIT",
         "strength": 0.2,
-        "capPct": 0
-      }
-    ]
-  },
-  {
-    "fetched_at": "2026-12-18T21:32:40.618Z",
-    "source": "live",
-    "regime": "DIVERGENT — mixed signals, trade small or not at all",
-    "regimeScore": 5.4,
-    "profile": "Balanced",
-    "signals": [
-      {
-        "asset": "ETH",
-        "direction": "WAIT",
-        "strength": 6.6,
-        "capPct": 0
-      },
-      {
-        "asset": "DOGE",
-        "direction": "WAIT",
-        "strength": 6.6,
-        "capPct": 0
-      },
-      {
-        "asset": "SOL",
-        "direction": "WAIT",
-        "strength": 6.5,
-        "capPct": 0
-      },
-      {
-        "asset": "BNB",
-        "direction": "WAIT",
-        "strength": 6.5,
-        "capPct": 0
-      },
-      {
-        "asset": "XRP",
-        "direction": "WAIT",
-        "strength": 6.5,
-        "capPct": 0
-      },
-      {
-        "asset": "BTC",
-        "direction": "DIVERGENT",
-        "strength": -0.4,
         "capPct": 0
       }
     ]
