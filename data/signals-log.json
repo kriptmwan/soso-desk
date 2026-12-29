@@ -1,5 +1,50 @@
 [
   {
+    "fetched_at": "2026-12-29T23:01:49.148Z",
+    "source": "live",
+    "regime": "RISK-ON — flows, price and news mostly agree upward",
+    "regimeScore": 22.2,
+    "profile": "Balanced",
+    "signals": [
+      {
+        "asset": "BTC",
+        "direction": "ACCUMULATE",
+        "strength": 34.5,
+        "capPct": 1.7
+      },
+      {
+        "asset": "SOL",
+        "direction": "WAIT",
+        "strength": 20,
+        "capPct": 0
+      },
+      {
+        "asset": "BNB",
+        "direction": "WAIT",
+        "strength": 20,
+        "capPct": 0
+      },
+      {
+        "asset": "XRP",
+        "direction": "WAIT",
+        "strength": 19.9,
+        "capPct": 0
+      },
+      {
+        "asset": "DOGE",
+        "direction": "WAIT",
+        "strength": 19.9,
+        "capPct": 0
+      },
+      {
+        "asset": "ETH",
+        "direction": "WAIT",
+        "strength": 18.9,
+        "capPct": 0
+      }
+    ]
+  },
+  {
     "fetched_at": "2026-12-29T14:28:51.899Z",
     "source": "live",
     "regime": "RISK-ON — flows, price and news mostly agree upward",
@@ -1288,51 +1333,6 @@
         "asset": "DOGE",
         "direction": "WAIT",
         "strength": 0.3,
-        "capPct": 0
-      },
-      {
-        "asset": "BNB",
-        "direction": "WAIT",
-        "strength": 0.2,
-        "capPct": 0
-      },
-      {
-        "asset": "XRP",
-        "direction": "WAIT",
-        "strength": 0.2,
-        "capPct": 0
-      }
-    ]
-  },
-  {
-    "fetched_at": "2026-12-19T16:28:11.102Z",
-    "source": "live",
-    "regime": "NEUTRAL — no confirmed market edge",
-    "regimeScore": 0.8,
-    "profile": "Balanced",
-    "signals": [
-      {
-        "asset": "BTC",
-        "direction": "WAIT",
-        "strength": 2.4,
-        "capPct": 0
-      },
-      {
-        "asset": "ETH",
-        "direction": "WAIT",
-        "strength": 1.3,
-        "capPct": 0
-      },
-      {
-        "asset": "SOL",
-        "direction": "WAIT",
-        "strength": 0.4,
-        "capPct": 0
-      },
-      {
-        "asset": "DOGE",
-        "direction": "WAIT",
-        "strength": 0.4,
         "capPct": 0
       },
       {
