@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-28T15:29:01.343Z",
-  "fetch_commit": "319e806",
+  "fetched_at": "2026-12-29T01:27:29.117Z",
+  "fetch_commit": "18d5164",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-28T15:28:47.998Z",
+      "fetched_at": "2026-12-29T01:27:15.720Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-28T15:29:00.039Z",
+      "fetched_at": "2026-12-29T01:27:27.821Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-28T15:29:01.343Z",
+      "fetched_at": "2026-12-29T01:27:29.117Z",
       "error": null
     }
   },
@@ -29,104 +29,104 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 48706.91,
-      "change_pct_24h": -0.025,
-      "turnover_24h": 22564208960,
-      "turnover_rate": 0.02303856,
-      "high_24h": 50419.29,
+      "price": 49026.19,
+      "change_pct_24h": -0.0006,
+      "turnover_24h": 23555525277,
+      "turnover_rate": 0.0238947,
+      "high_24h": 49288,
       "low_24h": 47676.34,
-      "marketcap": 979410734659.167,
-      "fdv": 979410734659.167,
+      "marketcap": 985805244619.1831,
+      "fdv": 985805244619.1831,
       "marketcap_rank": 1,
       "ath": 126199.63,
       "down_from_ath": 0.61,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.19
+      "up_from_cycle_low": 0.2
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1545.66,
-      "change_pct_24h": -0.0323,
-      "turnover_24h": 7279434973,
-      "turnover_rate": 0.03852563,
-      "high_24h": 1617.99,
+      "price": 1575.31,
+      "change_pct_24h": 0.0024,
+      "turnover_24h": 7560432138,
+      "turnover_rate": 0.0392607,
+      "high_24h": 1585.51,
       "low_24h": 1521.8,
-      "marketcap": 188950424967.2389,
-      "fdv": 188950424967.2389,
+      "marketcap": 192570001617.8229,
+      "fdv": 192574602436.31833,
       "marketcap_rank": 2,
       "ath": 4956.78,
-      "down_from_ath": 0.69,
+      "down_from_ath": 0.68,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.24
+      "up_from_cycle_low": 0.27
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 59.13,
-      "change_pct_24h": -0.0257,
-      "turnover_24h": 1667558766,
-      "turnover_rate": 0.04729681,
-      "high_24h": 61.34,
+      "price": 60,
+      "change_pct_24h": 0.005,
+      "turnover_24h": 1564827836,
+      "turnover_rate": 0.04374066,
+      "high_24h": 60.23,
       "low_24h": 58.05,
-      "marketcap": 35257319054.937225,
-      "fdv": 37815099027.334564,
+      "marketcap": 35775128046.7968,
+      "fdv": 38370474039.51264,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.8,
       "cycle_low": 52,
-      "up_from_cycle_low": 0.14
+      "up_from_cycle_low": 0.15
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 459.1,
-      "change_pct_24h": -0.0232,
-      "turnover_24h": 341253968,
-      "turnover_rate": 0.00565676,
-      "high_24h": 473,
+      "price": 462.4,
+      "change_pct_24h": -0.003,
+      "turnover_24h": 336384638,
+      "turnover_rate": 0.00553639,
+      "high_24h": 464.3,
       "low_24h": 451.6,
-      "marketcap": 60326782062.11413,
-      "fdv": 60326782062.11413,
+      "marketcap": 60758819735.46522,
+      "fdv": 60758819735.46522,
       "marketcap_rank": 5,
       "ath": 1375.11,
-      "down_from_ath": 0.67,
+      "down_from_ath": 0.66,
       "cycle_low": 398.65,
-      "up_from_cycle_low": 0.15
+      "up_from_cycle_low": 0.16
     },
     {
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7642,
-      "change_pct_24h": -0.051,
-      "turnover_24h": 990795584,
-      "turnover_rate": 0.02035487,
-      "high_24h": 0.8096,
-      "low_24h": 0.7601,
-      "marketcap": 48676093428.17611,
-      "fdv": 76347663357.17476,
+      "price": 0.7718,
+      "change_pct_24h": -0.0194,
+      "turnover_24h": 1042138155,
+      "turnover_rate": 0.02119938,
+      "high_24h": 0.7876,
+      "low_24h": 0.7556,
+      "marketcap": 49158899961.31072,
+      "fdv": 77104937576.65987,
       "marketcap_rank": 6,
       "ath": 3.6607,
       "down_from_ath": 0.79,
       "cycle_low": 0.6461,
-      "up_from_cycle_low": 0.18
+      "up_from_cycle_low": 0.19
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04721,
-      "change_pct_24h": -0.0304,
-      "turnover_24h": 360098095,
-      "turnover_rate": 0.04855904,
-      "high_24h": 0.0493,
+      "price": 0.04741,
+      "change_pct_24h": -0.0141,
+      "turnover_24h": 330488212,
+      "turnover_rate": 0.04437931,
+      "high_24h": 0.04807,
       "low_24h": 0.04668,
-      "marketcap": 7415675739.06271,
-      "fdv": 7422380786.651159,
+      "marketcap": 7446897658.232044,
+      "fdv": 7453900001.63962,
       "marketcap_rank": 14,
       "ath": 0.73995,
       "down_from_ath": 0.94,
@@ -144,10 +144,10 @@
       "net_inflow": 135670880,
       "cum_inflow": 59657352143.659996,
       "net_assets": 33971331880,
-      "mkt_price": 27.5499,
+      "mkt_price": 27.52,
       "prem_dsc": null,
-      "value_traded": 420989817.764,
-      "volume": "15361173"
+      "value_traded": 1026957389.808,
+      "volume": "37414467"
     },
     {
       "asset": "BTC",
@@ -158,16 +158,16 @@
       "net_inflow": 140795307.5,
       "cum_inflow": 9950452973.975,
       "net_assets": 8195694009.006,
-      "mkt_price": 42.3099,
+      "mkt_price": 42.27,
       "prem_dsc": null,
-      "value_traded": 64864009.075,
-      "volume": "1539622"
+      "value_traded": 175496964,
+      "volume": "4161458"
     },
     {
       "asset": "BTC",
       "ticker": "TBIT",
       "name": "21Shares Bitcoin ETF",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "sponsor_fee": 0.0021,
       "net_inflow": 0,
       "cum_inflow": 764209943.005,
@@ -186,10 +186,10 @@
       "net_inflow": 0,
       "cum_inflow": -5536952995,
       "net_assets": 1043831986.1999999,
-      "mkt_price": 12.3201,
+      "mkt_price": 12.39,
       "prem_dsc": null,
-      "value_traded": 9233575.072,
-      "volume": "749879"
+      "value_traded": 27031781,
+      "volume": "2195397"
     },
     {
       "asset": "ETH",
@@ -200,10 +200,10 @@
       "net_inflow": 0,
       "cum_inflow": 386427191.2,
       "net_assets": 162157655.16,
-      "mkt_price": 11.0303,
+      "mkt_price": 11.11,
       "prem_dsc": null,
-      "value_traded": 1494968.059,
-      "volume": "135961"
+      "value_traded": 6154535,
+      "volume": "558657"
     },
     {
       "asset": "SOL",
@@ -214,10 +214,10 @@
       "net_inflow": 0,
       "cum_inflow": 1077232072.31,
       "net_assets": 583734870.8100001,
-      "mkt_price": 8.2031,
+      "mkt_price": 8.24,
       "prem_dsc": null,
-      "value_traded": 3880677.963,
-      "volume": "471915"
+      "value_traded": 13944483,
+      "volume": "1694699"
     },
     {
       "asset": "SOL",
@@ -228,160 +228,160 @@
       "net_inflow": 4107644.3589999997,
       "cum_inflow": 122699654.11299999,
       "net_assets": 86234698.733,
-      "mkt_price": 4.4599,
+      "mkt_price": 4.48,
       "prem_dsc": null,
-      "value_traded": 369403.277,
-      "volume": "82666"
+      "value_traded": 3271187,
+      "volume": "730497"
     }
   ],
   "news": [
     {
-      "id": "2137570991968985088",
-      "title": "Liquidations across the entire network totaled $310 million over the past 24 hours, with long positions accounting for the bulk.",
-      "source_link": "https://sosovalue.com/research/2137570991968985088?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151510.html",
-      "release_time": 1798471605000
+      "id": "2137721653964259328",
+      "title": "Taiwan's Ministry of Economic Affairs: Target for global market share of silicon photonics to rise to 50% by 2031",
+      "source_link": "https://sosovalue.com/research/2137721653964259328?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2316014",
+      "release_time": 1798507528000
     },
     {
-      "id": "2137570374939922432",
-      "title": "Whales unstaked approximately 182 thousand HYPE, worth about $12.51 million",
-      "source_link": "https://sosovalue.com/research/2137570374939922432?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151509.html",
-      "release_time": 1798471455000
+      "id": "2137721557889531904",
+      "title": "South Korea cracks down on rebate promotions by overseas crypto exchanges, 8 rebate platforms referred to police for investigation\n",
+      "source_link": "https://sosovalue.com/research/2137721557889531904?from=888001",
+      "original_link": "https://www.wublock123.com/news/news-74638",
+      "release_time": 1798507440000
     },
     {
-      "id": "2137570796665978880",
-      "title": "A state charities regulator has asked Tata Trusts to resolve their disputes by Jan. 15, sources say, putting pressure on the largest shareholder of Tata Group’s holding company to find a breakthrough in the fierce power battle",
-      "source_link": "https://sosovalue.com/research/2137570796665978880?from=888001",
-      "original_link": "https://twitter.com/business/status/2137570281895907420",
-      "release_time": 1798471443000
+      "id": "2137721577670549504",
+      "title": "Anthropic ends Claude device detection test: covered fewer than 10% of individual users and pledged to delete the data collected\n",
+      "source_link": "https://sosovalue.com/research/2137721577670549504?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/551871",
+      "release_time": 1798507224000
     },
     {
-      "id": "2137570537797165056",
-      "title": "A whale staked HYPE for half a year and received approximately $136,000 in rewards, having already unstaked a total of 181,978 tokens\n",
-      "source_link": "https://sosovalue.com/research/2137570537797165056?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/551764",
-      "release_time": 1798471419000
+      "id": "2137721559077765120",
+      "title": "Hong Kong's first batch of licensed stablecoins have a combined circulation of less than 700 million Hong Kong dollars, only one-third of the industry's estimated break-even line.\n",
+      "source_link": "https://sosovalue.com/research/2137721559077765120?from=888001",
+      "original_link": "https://www.wublock123.com/news/hong-kong-licensed-stablecoins-circulation-under-700m-hkd-one-third-return-line-74637",
+      "release_time": 1798507102000
     },
     {
-      "id": "2137570352295002112",
+      "id": "2137720317193437184",
+      "title": "The combined circulation of Hong Kong’s first batch of licensed stablecoins is less than HK$700 million, only one-third of the industry’s estimated break-even threshold.\n",
+      "source_link": "https://sosovalue.com/research/2137720317193437184?from=888001",
+      "original_link": "https://www.wublock123.com/news/news-74637",
+      "release_time": 1798507102000
+    },
+    {
+      "id": "2137720295019397120",
+      "title": "Ownership stake increased to nearly 21%, YZi Labs increased its holding of BNB Standard shares by approximately $1.4 million\n",
+      "source_link": "https://sosovalue.com/research/2137720295019397120?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/551870",
+      "release_time": 1798507045000
+    },
+    {
+      "id": "2137720305396105216",
+      "title": "GoPlus: Ultron allegedly suffered unauthorized withdrawal, losing approximately $333 thousand",
+      "source_link": "https://sosovalue.com/research/2137720305396105216?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/121116",
+      "release_time": 1798507001000
+    },
+    {
+      "id": "2137719341507297280",
+      "title": "YZi Labs increased its holdings by approximately $1.4 million in BNB Standard stock, raising its stake to nearly 21%",
+      "source_link": "https://sosovalue.com/research/2137719341507297280?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2bf5e-7b63-741e-b6a7-fbace486868d",
+      "release_time": 1798506943000
+    },
+    {
+      "id": "2137718943618277376",
+      "title": "A whale converted 690.1 BTC into ETH within two days",
+      "source_link": "https://sosovalue.com/research/2137718943618277376?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151537.html",
+      "release_time": 1798506879000
+    },
+    {
+      "id": "2137720318645346304",
+      "title": "Anthropic signs a 20-year lease, with Google providing credit support; TeraWulf completes a $5.25 billion bond issuance\n",
+      "source_link": "https://sosovalue.com/research/2137720318645346304?from=888001",
+      "original_link": "https://www.wublock123.com/news/anthropic-20-year-lease-google-credit-support-terawulf-5-25b-bond-74636",
+      "release_time": 1798506860000
+    },
+    {
+      "id": "2137719072496656384",
+      "title": "Anthropic signs a 20-year lease, with Google providing credit support; TeraWulf completes a $5.25 billion bond issuance\n",
+      "source_link": "https://sosovalue.com/research/2137719072496656384?from=888001",
+      "original_link": "https://www.wublock123.com/news/news-74636",
+      "release_time": 1798506860000
+    },
+    {
+      "id": "2137720366384107520",
+      "title": "Market Take | Trump Won't Block China Chip Curbs. So Why Are Semiconductor Stocks Rallying?",
+      "source_link": "https://sosovalue.com/research/2137720366384107520?from=888001",
+      "original_link": "https://www.moomoo.com/community/feed/market-take-trump-won-t-block-china-chip-curbs-so-117866944790534?futusource=news_headline_list&report_id=1008691318&report_type=market&src=3",
+      "release_time": 1798506859000
+    },
+    {
+      "id": "2137720305528950784",
+      "title": "Within two days, a whale converted 690 BTC into 21,000 ETH",
+      "source_link": "https://sosovalue.com/research/2137720305528950784?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/121115",
+      "release_time": 1798506840000
+    },
+    {
+      "id": "2137720304258883584",
+      "title": "A total of $432 million was exchanged, as a BTC whale exchanged 690.1 BTC for 21.429 thousand ETH over two days.\n",
+      "source_link": "https://sosovalue.com/research/2137720304258883584?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/551869",
+      "release_time": 1798506829000
+    },
+    {
+      "id": "2137718841344933888",
+      "title": "The U.S. Department of Defense has removed Changxin Memory Technologies from the list of 'Chinese military companies'",
+      "source_link": "https://sosovalue.com/research/2137718841344933888?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2316009",
+      "release_time": 1798506819000
+    },
+    {
+      "id": "2137718761014378496",
+      "title": "The whale transferred 690.1 BTC across chains into 21.4 thousand ETH over the past two days, equivalent to approximately $34 million",
+      "source_link": "https://sosovalue.com/research/2137718761014378496?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2bf5c-6730-775a-892e-71043559611f",
+      "release_time": 1798506805000
+    },
+    {
+      "id": "2137717796873912320",
+      "title": "Lido community releases proposal for the 'Lido Core Staking PQAI Program'",
+      "source_link": "https://sosovalue.com/research/2137717796873912320?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/121114",
+      "release_time": 1798506602000
+    },
+    {
+      "id": "2137717848939053056",
+      "title": "The cross-chain bridge Ultron is suspected of unauthorized withdrawals, resulting in losses of approximately $333 thousand",
+      "source_link": "https://sosovalue.com/research/2137717848939053056?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2bf59-2913-70e9-8c41-cfc426b7a47a",
+      "release_time": 1798506593000
+    },
+    {
+      "id": "2137719165559193600",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2137570352295002112?from=888001",
-      "original_link": "https://twitter.com/iEx_ec/status/2137569861073092736",
-      "release_time": 1798471343000
+      "source_link": "https://sosovalue.com/research/2137719165559193600?from=888001",
+      "original_link": "https://twitter.com/whalewatchalert/status/2137717354935009681",
+      "release_time": 1798506508000
     },
     {
-      "id": "2137570546709254144",
-      "title": "WalletConnect: All affected parties have been notified, and the network and user signing functions are unaffected\n",
-      "source_link": "https://sosovalue.com/research/2137570546709254144?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/551763",
-      "release_time": 1798471300000
-    },
-    {
-      "id": "2137570320095330304",
+      "id": "2137718308945149952",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2137570320095330304?from=888001",
-      "original_link": "https://twitter.com/ankr/status/2137569639182082053",
-      "release_time": 1798471290000
-    },
-    {
-      "id": "2137570365617356800",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2137570365617356800?from=888001",
-      "original_link": "https://twitter.com/scottmelker/status/2137569533439156566",
-      "release_time": 1798471265000
-    },
-    {
-      "id": "2137569571160281088",
-      "title": "Michael Saylor’s Strategy paused its Bitcoin buying after eight consecutive weeks of purchases and bought back $243 million more of its preferred shares",
-      "source_link": "https://sosovalue.com/research/2137569571160281088?from=888001",
-      "original_link": "https://twitter.com/business/status/2137569530566091081",
-      "release_time": 1798471264000
-    },
-    {
-      "id": "2137569322477174784",
-      "title": "The Fidelity ETF address received 2,607.73 BTC from Coinbase, worth approximately $127 million",
-      "source_link": "https://sosovalue.com/research/2137569322477174784?from=888001",
-      "original_link": "https://foresightnews.pro/news/detail/121106",
-      "release_time": 1798471168000
-    },
-    {
-      "id": "2137569307552468992",
-      "title": "Data: A Fidelity-related address received approximately 2,607.73 BTC from Coinbase",
-      "source_link": "https://sosovalue.com/research/2137569307552468992?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2315954",
-      "release_time": 1798471124000
-    },
-    {
-      "id": "2137569322607198208",
-      "title": "A Dragonfly partner predicts that BTC will reach $80,000 in 2027, with altcoins outperforming.",
-      "source_link": "https://sosovalue.com/research/2137569322607198208?from=888001",
-      "original_link": "https://foresightnews.pro/news/detail/121105",
-      "release_time": 1798471109000
-    },
-    {
-      "id": "2137568824284762112",
-      "title": "Monitoring: Fidelity-related address received approximately 2,607.73 BTC from Coinbase",
-      "source_link": "https://sosovalue.com/research/2137568824284762112?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151508.html",
-      "release_time": 1798471087000
-    },
-    {
-      "id": "2137569319787253760",
-      "title": "2,607.73 bitcoins transferred from Coinbase to Fidelity, valued at over $120 million\n",
-      "source_link": "https://sosovalue.com/research/2137569319787253760?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/551761",
-      "release_time": 1798471052000
-    },
-    {
-      "id": "2137567847806025728",
-      "title": "Dragonfly Partner Releases 2027 Crypto Market Forecast: BTC Could Reach $80,000 by Year-End, Altcoin Performance Expected to Outperform",
-      "source_link": "https://sosovalue.com/research/2137567847806025728?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2315952",
-      "release_time": 1798470772000
-    },
-    {
-      "id": "2137568035488546816",
-      "title": "Dragonfly partner releases 2027 crypto market forecast: BTC may reach $80,000 by year-end, with altcoins potentially outperforming\n",
-      "source_link": "https://sosovalue.com/research/2137568035488546816?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/551757",
-      "release_time": 1798470758000
-    },
-    {
-      "id": "2137568827306033152",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2137568827306033152?from=888001",
-      "original_link": "https://twitter.com/BlockcastNews/status/2137567386890903744",
-      "release_time": 1798470753000
-    },
-    {
-      "id": "2137568288710017024",
-      "title": "India’s banking system continued to clean up its balance sheet as bad loans fell further, giving lenders more headroom to support credit growth",
-      "source_link": "https://sosovalue.com/research/2137568288710017024?from=888001",
-      "original_link": "https://twitter.com/business/status/2137567260357128555",
-      "release_time": 1798470723000
-    },
-    {
-      "id": "2137567309550993408",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2137567309550993408?from=888001",
-      "original_link": "https://twitter.com/hedera/status/2137566995168006348",
-      "release_time": 1798470660000
-    },
-    {
-      "id": "2137568113153908736",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2137568113153908736?from=888001",
-      "original_link": "https://twitter.com/yzilabs/status/2137566983868805518",
-      "release_time": 1798470657000
+      "source_link": "https://sosovalue.com/research/2137718308945149952?from=888001",
+      "original_link": "https://twitter.com/Ministerr/status/2137717298643554559",
+      "release_time": 1798506495000
     }
   ],
   "news_sentiment": {
-    "score": 0.33,
-    "bullish": 2,
+    "score": 0,
+    "bullish": 1,
     "bearish": 1,
-    "contested": 11,
-    "total": 14,
+    "contested": 16,
+    "total": 18,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
