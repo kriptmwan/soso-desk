@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-30T04:47:05.017Z",
-  "fetch_commit": "0e81ad5",
+  "fetched_at": "2026-12-30T13:36:43.746Z",
+  "fetch_commit": "03e1f30",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-30T04:46:51.389Z",
+      "fetched_at": "2026-12-30T13:36:30.662Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-30T04:47:03.746Z",
+      "fetched_at": "2026-12-30T13:36:42.411Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-30T04:47:05.016Z",
+      "fetched_at": "2026-12-30T13:36:43.746Z",
       "error": null
     }
   },
@@ -29,109 +29,109 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 47938.73,
-      "change_pct_24h": -0.026,
-      "turnover_24h": 20311868969,
-      "turnover_rate": 0.02107012,
-      "high_24h": 49292,
+      "price": 48621.53,
+      "change_pct_24h": 0.0088,
+      "turnover_24h": 22487409596,
+      "turnover_rate": 0.02300113,
+      "high_24h": 48995,
       "low_24h": 47703.3,
-      "marketcap": 964013180613.0328,
-      "fdv": 964013180613.0328,
+      "marketcap": 977665516373.411,
+      "fdv": 977665516373.411,
       "marketcap_rank": 1,
       "ath": 126199.63,
-      "down_from_ath": 0.62,
+      "down_from_ath": 0.61,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.17
+      "up_from_cycle_low": 0.19
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1543.66,
-      "change_pct_24h": -0.0246,
-      "turnover_24h": 6544735238,
-      "turnover_rate": 0.03467876,
-      "high_24h": 1586.49,
+      "price": 1574.98,
+      "change_pct_24h": 0.0183,
+      "turnover_24h": 7712423240,
+      "turnover_rate": 0.04005657,
+      "high_24h": 1590.61,
       "low_24h": 1524.3,
-      "marketcap": 188724588747.27686,
-      "fdv": 188724588747.27686,
+      "marketcap": 192538289466.27863,
+      "fdv": 192538289466.27863,
       "marketcap_rank": 2,
       "ath": 4956.78,
-      "down_from_ath": 0.69,
+      "down_from_ath": 0.68,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.24
+      "up_from_cycle_low": 0.27
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 59.09,
-      "change_pct_24h": -0.0189,
-      "turnover_24h": 1274869732,
-      "turnover_rate": 0.03617834,
-      "high_24h": 60.4,
+      "price": 60.27,
+      "change_pct_24h": 0.0136,
+      "turnover_24h": 1466955028,
+      "turnover_rate": 0.04081382,
+      "high_24h": 60.92,
       "low_24h": 58.68,
-      "marketcap": 35238476468.4992,
-      "fdv": 37794979371.79497,
+      "marketcap": 35942604112.67869,
+      "fdv": 38550279598.70313,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.8,
       "cycle_low": 52,
-      "up_from_cycle_low": 0.14
+      "up_from_cycle_low": 0.16
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 455.6,
-      "change_pct_24h": -0.0175,
-      "turnover_24h": 322417531,
-      "turnover_rate": 0.0053853,
-      "high_24h": 464.2,
+      "price": 460.1,
+      "change_pct_24h": 0.0017,
+      "turnover_24h": 359515934,
+      "turnover_rate": 0.0059467,
+      "high_24h": 463,
       "low_24h": 453.3,
-      "marketcap": 59869887440.078285,
-      "fdv": 59869887440.078285,
+      "marketcap": 60456370333.71901,
+      "fdv": 60456370333.71901,
       "marketcap_rank": 5,
       "ath": 1375.11,
       "down_from_ath": 0.67,
       "cycle_low": 398.65,
-      "up_from_cycle_low": 0.14
+      "up_from_cycle_low": 0.15
     },
     {
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7482,
-      "change_pct_24h": -0.0316,
-      "turnover_24h": 889808629,
-      "turnover_rate": 0.01867016,
-      "high_24h": 0.7729,
+      "price": 0.7548,
+      "change_pct_24h": 0.0045,
+      "turnover_24h": 869901805,
+      "turnover_rate": 0.01809432,
+      "high_24h": 0.7608,
       "low_24h": 0.7442,
-      "marketcap": 47659398044.87533,
-      "fdv": 74752993132.13756,
+      "marketcap": 48075960460.143456,
+      "fdv": 75406364526.76416,
       "marketcap_rank": 6,
       "ath": 3.6607,
-      "down_from_ath": 0.8,
+      "down_from_ath": 0.79,
       "cycle_low": 0.6461,
-      "up_from_cycle_low": 0.16
+      "up_from_cycle_low": 0.17
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04599,
-      "change_pct_24h": -0.0365,
-      "turnover_24h": 325601510,
-      "turnover_rate": 0.04506964,
-      "high_24h": 0.04786,
+      "price": 0.04688,
+      "change_pct_24h": 0.0158,
+      "turnover_24h": 339879562,
+      "turnover_rate": 0.04615655,
+      "high_24h": 0.04714,
       "low_24h": 0.04566,
-      "marketcap": 7224408697.17181,
-      "fdv": 7231905411.56198,
+      "marketcap": 7363626113.02093,
+      "fdv": 7371502434.307458,
       "marketcap_rank": 14,
       "ath": 0.73995,
       "down_from_ath": 0.94,
       "cycle_low": 0.04156,
-      "up_from_cycle_low": 0.11
+      "up_from_cycle_low": 0.13
     }
   ],
   "etf": [
@@ -141,9 +141,9 @@
       "name": "iShares Bitcoin Trust",
       "date": "2026-12-29",
       "sponsor_fee": 0.0025,
-      "net_inflow": 78108520,
-      "cum_inflow": 59735460663.659996,
-      "net_assets": 34235734400,
+      "net_inflow": -14085240,
+      "cum_inflow": 59721375423.659996,
+      "net_assets": 33703812360,
       "mkt_price": 27.11,
       "prem_dsc": null,
       "value_traded": 932941364,
@@ -167,15 +167,15 @@
       "asset": "BTC",
       "ticker": "TBIT",
       "name": "21Shares Bitcoin ETF",
-      "date": "2026-12-30",
+      "date": "2026-12-29",
       "sponsor_fee": 0.0021,
       "net_inflow": -12059687.6,
       "cum_inflow": 752150255.405,
       "net_assets": 1219773928.7,
-      "mkt_price": 15.4,
+      "mkt_price": 15.87,
       "prem_dsc": null,
-      "value_traded": 31919507,
-      "volume": "2061041"
+      "value_traded": 11922361,
+      "volume": "749002"
     },
     {
       "asset": "ETH",
@@ -236,152 +236,152 @@
   ],
   "news": [
     {
-      "id": "2138134716862832640",
-      "title": "If Hackers Get the Weights for Google’s Gemini 4 Carbon, Can Traditional Cyber Defenses Keep Up?",
-      "source_link": "https://sosovalue.com/research/2138134716862832640?from=888001",
-      "original_link": null,
-      "release_time": 1798606015791
+      "id": "2138267547574816768",
+      "title": "Huobi HTX 2026 Annual Partner Gala Concludes Successfully: Navigating Cycles with Resilience, Honoring Partners with Gratitude",
+      "source_link": "https://sosovalue.com/research/2138267547574816768?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151764.html",
+      "release_time": 1798637679000
     },
     {
-      "id": "2138134522996408320",
-      "title": "Singapore is reeling from a wave of cyberattacks that have compromised the personal data of millions of people, exposing vulnerabilities in one of the world’s most digitally advanced economies",
-      "source_link": "https://sosovalue.com/research/2138134522996408320?from=888001",
-      "original_link": "https://twitter.com/business/status/2138133493351604299",
-      "release_time": 1798605724000
+      "id": "2138266884951089152",
+      "title": "Vadim: Bittensor’s code fix was merged in 11 minutes, with AI still the sole reviewer.",
+      "source_link": "https://sosovalue.com/research/2138266884951089152?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151763.html",
+      "release_time": 1798637515000
     },
     {
-      "id": "2138134092820201472",
+      "id": "2138266838456422400",
+      "title": "The circulating supply of the stablecoin USA₮ has increased by nearly 900% since January",
+      "source_link": "https://sosovalue.com/research/2138266838456422400?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151762.html",
+      "release_time": 1798637507000
+    },
+    {
+      "id": "2138268035796803584",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138134092820201472?from=888001",
-      "original_link": "https://twitter.com/kirbyongeo/status/2138133435608866838",
-      "release_time": 1798605710000
+      "source_link": "https://sosovalue.com/research/2138268035796803584?from=888001",
+      "original_link": "https://twitter.com/JesusMartinez/status/2138266535429083201",
+      "release_time": 1798637443000
     },
     {
-      "id": "2138133372441346048",
-      "title": "Singapore collaborates with Manus to offer 6-month free memberships to citizens attending AI courses",
-      "source_link": "https://sosovalue.com/research/2138133372441346048?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151700.html",
-      "release_time": 1798605687000
+      "id": "2138266423599185920",
+      "title": "Former NEAR core developer: Bittensor's use of proofs instead of signatures on mainnet is its own decision; the theft of approximately $37 million stems from a RISC Zero vulnerability",
+      "source_link": "https://sosovalue.com/research/2138266423599185920?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2316346",
+      "release_time": 1798637414000
     },
     {
-      "id": "2138133030474301440",
-      "title": "Singapore severely impacted by cyberattacks, AI technology elevates security threat level\n",
-      "source_link": "https://sosovalue.com/research/2138133030474301440?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/552346",
-      "release_time": 1798605575000
+      "id": "2138266388210470912",
+      "title": "Ledger CTO criticizes Ethereum Foundation's elliptic curve research: first raised alarm, then retracted statement, but never disclosed evidence",
+      "source_link": "https://sosovalue.com/research/2138266388210470912?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/121286",
+      "release_time": 1798637308000
     },
     {
-      "id": "2138130799151390720",
-      "title": "Samsung and SK Hynix plan to slow down NAND flash memory expansion and shift to high-end storage products for AI data centers",
-      "source_link": "https://sosovalue.com/research/2138130799151390720?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2316265",
-      "release_time": 1798605074000
+      "id": "2138266416455720960",
+      "title": "The time for lifting restrictions on the Bittensor network has been postponed to 01:30 Beijing time on December 31.\n",
+      "source_link": "https://sosovalue.com/research/2138266416455720960?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/552488",
+      "release_time": 1798637162000
     },
     {
-      "id": "2138132030326980608",
+      "id": "2138266383147945984",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138132030326980608?from=888001",
-      "original_link": "https://twitter.com/defiprime/status/2138130733931934071",
-      "release_time": 1798605066000
+      "source_link": "https://sosovalue.com/research/2138266383147945984?from=888001",
+      "original_link": "https://twitter.com/SolanaSensei/status/2138265352987615236",
+      "release_time": 1798637161000
     },
     {
-      "id": "2138130646503718912",
-      "title": "Crypto Market Shows Broad Drawdown; Federal Judge Halts CFTC Approval of Single-Stock Perpetual Futures",
-      "source_link": "https://sosovalue.com/research/2138130646503718912?from=888001",
-      "original_link": null,
-      "release_time": 1798605045338
-    },
-    {
-      "id": "2138130607433142272",
-      "title": "Approximately 2,838 ETH was withdrawn from one address and deposited into Aave",
-      "source_link": "https://sosovalue.com/research/2138130607433142272?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151699.html",
-      "release_time": 1798605025000
-    },
-    {
-      "id": "2138130550849159168",
-      "title": "An address withdrew 2,838 ETH from an exchange within 6 hours and deposited it into Aave.",
-      "source_link": "https://sosovalue.com/research/2138130550849159168?from=888001",
-      "original_link": "https://foresightnews.pro/news/detail/121230",
-      "release_time": 1798604909000
-    },
-    {
-      "id": "2138130533241470976",
-      "title": "An Ethereum whale is suspected of increasing their holdings by $4.365 million in ETH, with the related funds deposited into Aave\n",
-      "source_link": "https://sosovalue.com/research/2138130533241470976?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/552344",
-      "release_time": 1798604908000
-    },
-    {
-      "id": "2138130022852829184",
+      "id": "2138266381239537664",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138130022852829184?from=888001",
-      "original_link": "https://twitter.com/hmalviya9/status/2138129618318365022",
-      "release_time": 1798604800000
+      "source_link": "https://sosovalue.com/research/2138266381239537664?from=888001",
+      "original_link": "https://twitter.com/QuintenFrancois/status/2138265346138407176",
+      "release_time": 1798637160000
     },
     {
-      "id": "2138129646933331968",
-      "title": "Huawei Xu Zhijun: 2026 revenue is expected to exceed 1 trillion yuan, with focus on AI factories and computing infrastructure in 2027",
-      "source_link": "https://sosovalue.com/research/2138129646933331968?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151698.html",
-      "release_time": 1798604799000
-    },
-    {
-      "id": "2138130507610079232",
-      "title": "The tokenized gold open interest increased to 1.26 million ounces, nearly tripling from year-end 2024, with Tether Gold accounting for 66%\n",
-      "source_link": "https://sosovalue.com/research/2138130507610079232?from=888001",
-      "original_link": "https://www.wublock123.com/news/tokenized-gold-holdings-rise-to-1-26m-ounces-nearly-3x-2024-tether-gold-66-74717",
-      "release_time": 1798604729000
-    },
-    {
-      "id": "2138129218921385984",
-      "title": "Li Lin attended the New Huo Group board meeting and called for an organizational upgrade centered on AI.\n",
-      "source_link": "https://sosovalue.com/research/2138129218921385984?from=888001",
-      "original_link": "https://www.wublock123.com/news/li-lin-attends-xinhuo-group-board-calls-ai-driven-org-restructuring-74716",
-      "release_time": 1798604591000
-    },
-    {
-      "id": "2138130550995394560",
-      "title": "YZi Labs spent approximately $1.41 million to increase its stake in BNB Standard, raising its ownership to 20.98%.",
-      "source_link": "https://sosovalue.com/research/2138130550995394560?from=888001",
-      "original_link": "https://foresightnews.pro/news/detail/121229",
-      "release_time": 1798604579000
-    },
-    {
-      "id": "2138130495185178624",
+      "id": "2138266381864488960",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138130495185178624?from=888001",
-      "original_link": "https://twitter.com/cryptoady/status/2138128307099254855",
-      "release_time": 1798604487000
+      "source_link": "https://sosovalue.com/research/2138266381864488960?from=888001",
+      "original_link": "https://twitter.com/hellosuoha/status/2138264927286767821",
+      "release_time": 1798637060000
     },
     {
-      "id": "2138128250377707520",
-      "title": "Huawei reached a new high with 1 trillion yuan ($150 billion) in sales in 2026 and committed to investing to overcome supply bottlenecks in the AI era",
-      "source_link": "https://sosovalue.com/research/2138128250377707520?from=888001",
-      "original_link": "https://twitter.com/business/status/2138128205953282308",
-      "release_time": 1798604463000
+      "id": "2138265072197259264",
+      "title": "Bittensor postpones network unblocking time to 1:30 AM tomorrow",
+      "source_link": "https://sosovalue.com/research/2138265072197259264?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2c71f-d8ea-7349-8988-5c5a7c142178",
+      "release_time": 1798637055000
     },
     {
-      "id": "2138130531499462656",
+      "id": "2138266482372722688",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138130531499462656?from=888001",
-      "original_link": "https://twitter.com/artsch00lreject/status/2138127713881997401",
-      "release_time": 1798604346000
+      "source_link": "https://sosovalue.com/research/2138266482372722688?from=888001",
+      "original_link": "https://twitter.com/InverseFinance/status/2138264843404947574",
+      "release_time": 1798637040000
     },
     {
-      "id": "2138130540051648512",
+      "id": "2138266380602003456",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138130540051648512?from=888001",
-      "original_link": "https://twitter.com/UnicornBitcoin/status/2138127575092482084",
-      "release_time": 1798604313000
+      "source_link": "https://sosovalue.com/research/2138266380602003456?from=888001",
+      "original_link": "https://twitter.com/sauciii/status/2138264789231059083",
+      "release_time": 1798637027000
+    },
+    {
+      "id": "2138266806470660096",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2138266806470660096?from=888001",
+      "original_link": "https://twitter.com/cryptorover/status/2138264783111541144",
+      "release_time": 1798637025000
+    },
+    {
+      "id": "2138266383156334592",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2138266383156334592?from=888001",
+      "original_link": "https://twitter.com/yaojiusi/status/2138264678728142936",
+      "release_time": 1798637001000
+    },
+    {
+      "id": "2138264759718789120",
+      "title": "Former core NEAR developer: Bittensor theft fix patch merged just 11 minutes after being opened, with the sole reviewer still an AI bot",
+      "source_link": "https://sosovalue.com/research/2138264759718789120?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2c71e-bb00-771e-840a-e5d061f782e7",
+      "release_time": 1798636982000
+    },
+    {
+      "id": "2138264902664863744",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2138264902664863744?from=888001",
+      "original_link": "https://twitter.com/Kalshi/status/2138264342957293824",
+      "release_time": 1798636921000
+    },
+    {
+      "id": "2138266391804989440",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2138266391804989440?from=888001",
+      "original_link": "https://twitter.com/Sea_Bitcoin/status/2138264312489906528",
+      "release_time": 1798636913000
+    },
+    {
+      "id": "2138266441658486784",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2138266441658486784?from=888001",
+      "original_link": "https://twitter.com/Zcash/status/2138263847391670505",
+      "release_time": 1798636802000
+    },
+    {
+      "id": "2138264922557202432",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2138264922557202432?from=888001",
+      "original_link": "https://twitter.com/DeeZe/status/2138263829200925043",
+      "release_time": 1798636798000
     }
   ],
   "news_sentiment": {
     "score": 0,
-    "bullish": 1,
-    "bearish": 1,
-    "contested": 12,
-    "total": 14,
+    "bullish": 0,
+    "bearish": 0,
+    "contested": 8,
+    "total": 8,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
