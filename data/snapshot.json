@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-31T04:52:17.315Z",
-  "fetch_commit": "2d0ff07",
+  "fetched_at": "2026-12-31T13:50:49.883Z",
+  "fetch_commit": "f39c0b7",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-31T04:52:03.954Z",
+      "fetched_at": "2026-12-31T13:50:37.013Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-31T04:52:16.023Z",
+      "fetched_at": "2026-12-31T13:50:48.480Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-31T04:52:17.314Z",
+      "fetched_at": "2026-12-31T13:50:49.883Z",
       "error": null
     }
   },
@@ -29,107 +29,107 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 51292.58,
-      "change_pct_24h": 0.0709,
-      "turnover_24h": 31744728639,
-      "turnover_rate": 0.030779,
+      "price": 50967.51,
+      "change_pct_24h": 0.046,
+      "turnover_24h": 31339279799,
+      "turnover_rate": 0.03058379,
       "high_24h": 51691.63,
-      "low_24h": 47900.06,
-      "marketcap": 1031376163794.3423,
-      "fdv": 1031376163794.3423,
+      "low_24h": 48198.09,
+      "marketcap": 1024702309052.1282,
+      "fdv": 1024702309052.1282,
       "marketcap_rank": 1,
       "ath": 126199.63,
-      "down_from_ath": 0.59,
+      "down_from_ath": 0.6,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.26
+      "up_from_cycle_low": 0.25
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1647.92,
-      "change_pct_24h": 0.0684,
-      "turnover_24h": 10765221276,
-      "turnover_rate": 0.05343597,
+      "price": 1640.73,
+      "change_pct_24h": 0.0395,
+      "turnover_24h": 10142188473,
+      "turnover_rate": 0.05057078,
       "high_24h": 1659.9,
-      "low_24h": 1542.39,
-      "marketcap": 201460203545.95697,
-      "fdv": 201460205192.51083,
+      "low_24h": 1549.73,
+      "marketcap": 200554317208.21295,
+      "fdv": 200554317208.21295,
       "marketcap_rank": 2,
       "ath": 4956.78,
       "down_from_ath": 0.67,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.33
+      "up_from_cycle_low": 0.32
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 61.29,
-      "change_pct_24h": 0.0374,
-      "turnover_24h": 2437797074,
-      "turnover_rate": 0.06669629,
-      "high_24h": 62.11,
+      "price": 62.67,
+      "change_pct_24h": 0.0379,
+      "turnover_24h": 2897174243,
+      "turnover_rate": 0.07752237,
+      "high_24h": 62.79,
       "low_24h": 58.47,
-      "marketcap": 36550714214.15603,
-      "fdv": 39202751829.511734,
+      "marketcap": 37372104572.39797,
+      "fdv": 40083840595.37385,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.79,
       "cycle_low": 52,
-      "up_from_cycle_low": 0.18
+      "up_from_cycle_low": 0.21
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 477.6,
-      "change_pct_24h": 0.049,
-      "turnover_24h": 614443031,
-      "turnover_rate": 0.00979099,
-      "high_24h": 478.1,
+      "price": 473.4,
+      "change_pct_24h": 0.0278,
+      "turnover_24h": 642748488,
+      "turnover_rate": 0.01033429,
+      "high_24h": 478.8,
       "low_24h": 453.9,
-      "marketcap": 62755940906.3499,
-      "fdv": 62755940906.3499,
+      "marketcap": 62195710605.11551,
+      "fdv": 62195710605.11551,
       "marketcap_rank": 5,
       "ath": 1375.11,
-      "down_from_ath": 0.65,
+      "down_from_ath": 0.66,
       "cycle_low": 398.65,
-      "up_from_cycle_low": 0.2
+      "up_from_cycle_low": 0.19
     },
     {
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.769,
-      "change_pct_24h": 0.0283,
-      "turnover_24h": 1237839103,
-      "turnover_rate": 0.02527208,
+      "price": 0.7604,
+      "change_pct_24h": 0.0065,
+      "turnover_24h": 1299261061,
+      "turnover_rate": 0.02682969,
       "high_24h": 0.7775,
       "low_24h": 0.7396,
-      "marketcap": 48980508209.02681,
-      "fdv": 76825133005.4659,
+      "marketcap": 48426246425.2621,
+      "fdv": 75955782383.8706,
       "marketcap_rank": 6,
       "ath": 3.6607,
       "down_from_ath": 0.79,
       "cycle_low": 0.6461,
-      "up_from_cycle_low": 0.19
+      "up_from_cycle_low": 0.18
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04817,
-      "change_pct_24h": 0.0476,
-      "turnover_24h": 423498227,
-      "turnover_rate": 0.05597189,
+      "price": 0.04805,
+      "change_pct_24h": 0.0247,
+      "turnover_24h": 393112231,
+      "turnover_rate": 0.05209265,
       "high_24h": 0.04839,
       "low_24h": 0.04538,
-      "marketcap": 7566266635.366241,
-      "fdv": 7574775549.875417,
+      "marketcap": 7546405532.250929,
+      "fdv": 7555133570.000612,
       "marketcap_rank": 14,
       "ath": 0.73995,
-      "down_from_ath": 0.93,
+      "down_from_ath": 0.94,
       "cycle_low": 0.04156,
       "up_from_cycle_low": 0.16
     }
@@ -141,9 +141,9 @@
       "name": "iShares Bitcoin Trust",
       "date": "2026-12-30",
       "sponsor_fee": 0.0025,
-      "net_inflow": -14085240,
-      "cum_inflow": 59721375423.659996,
-      "net_assets": 33703812360,
+      "net_inflow": -8745280,
+      "cum_inflow": 59712630143.659996,
+      "net_assets": 33996182840,
       "mkt_price": 27.3,
       "value_traded": 1244788223,
       "volume": "45107798"
@@ -171,6 +171,7 @@
       "cum_inflow": 752150255.405,
       "net_assets": 1230591536.32,
       "mkt_price": 15.98,
+      "prem_dsc": null,
       "value_traded": 12897478,
       "volume": "800632"
     },
@@ -232,144 +233,144 @@
   ],
   "news": [
     {
-      "id": "2138497325956743168",
-      "title": "A major holder sold 2,000 ETH, worth approximately $3.28 million",
-      "source_link": "https://sosovalue.com/research/2138497325956743168?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151844.html",
-      "release_time": 1798692459000
+      "id": "2138633184302157824",
+      "title": "Google did not release the model Gemini 4 Neon, but version 2 appeared on GitHub, and a blind test uncovered a kernel deadlock",
+      "source_link": "https://sosovalue.com/research/2138633184302157824?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2cc5b-0b40-7793-9dc0-5a8dd69dc2b3",
+      "release_time": 1798724819000
     },
     {
-      "id": "2138497936511815680",
-      "title": "An address sold 2,000 ETH one hour ago, worth $3.28 million, with a realized loss of $804 thousand, leaving 10 thousand still unrealized at a loss of $4.017 million\n",
-      "source_link": "https://sosovalue.com/research/2138497936511815680?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/552711",
-      "release_time": 1798692370000
+      "id": "2138632056034381824",
+      "title": "The number of initial jobless claims in the U.S. for the week ending December 26 was 188 thousand.",
+      "source_link": "https://sosovalue.com/research/2138632056034381824?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2cc57-032b-717f-8b46-d455a5586d82",
+      "release_time": 1798724555000
     },
     {
-      "id": "2138496906480205824",
-      "title": "President Donald Trump is stripping Rwanda and South Africa of duty-free benefits the two nations had enjoyed under the African Growth and Opportunity Act",
-      "source_link": "https://sosovalue.com/research/2138496906480205824?from=888001",
-      "original_link": "https://twitter.com/business/status/2138496648141480006",
-      "release_time": 1798692306000
+      "id": "2138632809310408704",
+      "title": "Applications for US unemployment benefits remained near historic lows last week",
+      "source_link": "https://sosovalue.com/research/2138632809310408704?from=888001",
+      "original_link": "https://twitter.com/business/status/2138631778243912091",
+      "release_time": 1798724524000
     },
     {
-      "id": "2138497458462629888",
+      "id": "2138631827361734656",
+      "title": "Wallet linked to 10 DeFi attacks records $544K in net inflows, Arisk says",
+      "source_link": "https://sosovalue.com/research/2138631827361734656?from=888001",
+      "original_link": "https://crypto.news/wallet-10-defi-attacks-544k-net-inflows-arisk/",
+      "release_time": 1798724507000
+    },
+    {
+      "id": "2138631307943886848",
+      "title": "CZ joked: He will not buy any more cryptocurrency for the rest of this year.",
+      "source_link": "https://sosovalue.com/research/2138631307943886848?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151899.html",
+      "release_time": 1798724404000
+    },
+    {
+      "id": "2138631313228709888",
+      "title": "Citigroup: U.S. copper tariffs will reduce the risk of inventory outflows, pushing up London and Shanghai copper prices\n",
+      "source_link": "https://sosovalue.com/research/2138631313228709888?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/552857",
+      "release_time": 1798724397000
+    },
+    {
+      "id": "2138631310601703424",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138497458462629888?from=888001",
-      "original_link": "https://twitter.com/CryptoKaleo/status/2138496606311707054",
-      "release_time": 1798692296000
+      "source_link": "https://sosovalue.com/research/2138631310601703424?from=888001",
+      "original_link": "https://twitter.com/theunipcs/status/2138630994559160624",
+      "release_time": 1798724337000
     },
     {
-      "id": "2138496906571915264",
-      "title": "Indians are increasingly borrowing to meet consumption, raising concerns about their ability to repay loans, the country’s central bank said",
-      "source_link": "https://sosovalue.com/research/2138496906571915264?from=888001",
-      "original_link": "https://twitter.com/business/status/2138495879946342692",
-      "release_time": 1798692123000
+      "id": "2138631322317201408",
+      "title": "MegaETH acquires Zoku Trading, a trading infrastructure provider on MegaETH\n",
+      "source_link": "https://sosovalue.com/research/2138631322317201408?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/552856",
+      "release_time": 1798724260000
     },
     {
-      "id": "2138497507263922176",
+      "id": "2138631307105026048",
+      "title": "MegaETH acquires Zoku Trading, the trading infrastructure of MegaETH",
+      "source_link": "https://sosovalue.com/research/2138631307105026048?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/121369",
+      "release_time": 1798724233000
+    },
+    {
+      "id": "2138631399651778560",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138497507263922176?from=888001",
-      "original_link": "https://twitter.com/WuBlockchain/status/2138495781762125919",
-      "release_time": 1798692100000
+      "source_link": "https://sosovalue.com/research/2138631399651778560?from=888001",
+      "original_link": "https://twitter.com/Skylinee/status/2138630365128306759",
+      "release_time": 1798724187000
     },
     {
-      "id": "2138495656892186624",
-      "title": "China has significantly raised its estimate of the cost of adapting to climate change as the world’s top emitter braces for another year of extreme weather amplified by the El Niño weather pattern",
-      "source_link": "https://sosovalue.com/research/2138495656892186624?from=888001",
-      "original_link": "https://twitter.com/business/status/2138495123621085487",
-      "release_time": 1798691943000
+      "id": "2138630223426330624",
+      "title": "CZ: No more cryptocurrency purchases for the rest of this year",
+      "source_link": "https://sosovalue.com/research/2138630223426330624?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2cc50-4fc7-76a2-8d72-7736264a55ed",
+      "release_time": 1798724116000
     },
     {
-      "id": "2138495410632015872",
-      "title": "The Ethereum mainnet deployed the Alpha version of an EVM post-quantum signature verifier, with each use consuming approximately 489 thousand to 570 thousand gas.",
-      "source_link": "https://sosovalue.com/research/2138495410632015872?from=888001",
-      "original_link": "https://foresightnews.pro/news/detail/121341",
-      "release_time": 1798691927000
+      "id": "2138630046012030976",
+      "title": "CZ jokes: will not buy any more cryptocurrency for the rest of the year\n",
+      "source_link": "https://sosovalue.com/research/2138630046012030976?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/552855",
+      "release_time": 1798724051000
     },
     {
-      "id": "2138495504441253888",
+      "id": "2138629931004215296",
+      "title": "Poland's MiCA legislative deadlock drives local companies to obtain licenses in Latvia, and OKX takes advantage of the situation to top the local compliant app rankings",
+      "source_link": "https://sosovalue.com/research/2138629931004215296?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2cc4f-4730-7748-8bea-4cc165733c93",
+      "release_time": 1798724048000
+    },
+    {
+      "id": "2138630055024218112",
+      "title": "Chairman of Miller Value Partners: It's still premature for quantum computers to break Bitcoin\n",
+      "source_link": "https://sosovalue.com/research/2138630055024218112?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/552854",
+      "release_time": 1798723995000
+    },
+    {
+      "id": "2138630324831211520",
+      "title": "Sugar futures are set for their biggest annual gains since 2021 as El Niño-linked adverse weather hurt production in key growing regions",
+      "source_link": "https://sosovalue.com/research/2138630324831211520?from=888001",
+      "original_link": "https://twitter.com/business/status/2138629509968490743",
+      "release_time": 1798723983000
+    },
+    {
+      "id": "2138631822051745792",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138495504441253888?from=888001",
-      "original_link": "https://twitter.com/LarkDavis/status/2138495011717341692",
-      "release_time": 1798691916000
+      "source_link": "https://sosovalue.com/research/2138631822051745792?from=888001",
+      "original_link": "https://twitter.com/RTB_io/status/2138629376543789555",
+      "release_time": 1798723951000
     },
     {
-      "id": "2138494428098961408",
-      "title": "The Trump administration will impose a 15% tariff on imports of refined copper as of Jan. 1, 2027, according to a White House fact sheet",
-      "source_link": "https://sosovalue.com/research/2138494428098961408?from=888001",
-      "original_link": "https://twitter.com/business/status/2138494371037171826",
-      "release_time": 1798691764000
-    },
-    {
-      "id": "2138496840096956416",
+      "id": "2138631819351179264",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138496840096956416?from=888001",
-      "original_link": "https://twitter.com/okcontract/status/2138494127524426076",
-      "release_time": 1798691705000
+      "source_link": "https://sosovalue.com/research/2138631819351179264?from=888001",
+      "original_link": "https://twitter.com/CryptoCraft/status/2138629319618371978",
+      "release_time": 1798723938000
     },
     {
-      "id": "2138494139069472768",
-      "title": "Upbit will list USDGO, POPCAT, and TURBO tokens\n",
-      "source_link": "https://sosovalue.com/research/2138494139069472768?from=888001",
-      "original_link": "https://www.wublock123.com/news/upbit-listing-usdgo-popcat-turbo-tokens-74781",
-      "release_time": 1798691542000
+      "id": "2138629362596331520",
+      "title": "Initial jobless claims in the United States for the week ending December 26 were 188 thousand, compared to an expected 190 thousand",
+      "source_link": "https://sosovalue.com/research/2138629362596331520?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151898.html",
+      "release_time": 1798723937000
     },
     {
-      "id": "2138492998784589824",
-      "title": "Crypto Market Recovers Above $51,000 as Federal Reserve Minutes Reveal Hawkish Sentiment",
-      "source_link": "https://sosovalue.com/research/2138492998784589824?from=888001",
-      "original_link": null,
-      "release_time": 1798691436854
-    },
-    {
-      "id": "2138493025040551936",
-      "title": "Upbit will list the Korean won, BTC, and USDT trading pairs for USDGO, POPCAT, and TURBO tokens",
-      "source_link": "https://sosovalue.com/research/2138493025040551936?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151843.html",
-      "release_time": 1798691435000
-    },
-    {
-      "id": "2138495410740502528",
-      "title": "Upbit adds trading support for USDGO, POPCAT, and TURBO",
-      "source_link": "https://sosovalue.com/research/2138495410740502528?from=888001",
-      "original_link": "https://foresightnews.pro/news/detail/121340",
-      "release_time": 1798691423000
-    },
-    {
-      "id": "2138492888441831424",
-      "title": "Upbit will list USDGO, POPCAT, and TURBO tokens in the KRW, BTC, and USDT markets.\n",
-      "source_link": "https://sosovalue.com/research/2138492888441831424?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/552709",
-      "release_time": 1798691351000
-    },
-    {
-      "id": "2138493126753230848",
-      "title": "Gold is heading for its biggest annual loss since 2013, capping a tumultuous year in which the US-Iran war, the unraveling of AI bets and a global shift toward tighter monetary policy have fueled an extraordinary reversal for precious metals. Read more: \n\n📷: Damian Lemanski/Bloomberg",
-      "source_link": "https://sosovalue.com/research/2138493126753230848?from=888001",
-      "original_link": "https://twitter.com/business/status/2138492621974577551",
-      "release_time": 1798691347000
-    },
-    {
-      "id": "2138492514800648192",
-      "title": "UPBIT lists USDGO, POPCAT, and TURBO and supports multiple trading pairs",
-      "source_link": "https://sosovalue.com/research/2138492514800648192?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2316492",
-      "release_time": 1798691318000
-    },
-    {
-      "id": "2138492396859641856",
-      "title": "Upbit will list the USDGO, POPCAT, and TURBO tokens in its KRW, BTC, and USDT markets.",
-      "source_link": "https://sosovalue.com/research/2138492396859641856?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a2ca5a-d8a0-7317-b7f7-fe4ecd08c262",
-      "release_time": 1798691252000
-    },
-    {
-      "id": "2138492959262089216",
+      "id": "2138631829807013888",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138492959262089216?from=888001",
-      "original_link": "https://twitter.com/BSCNews/status/2138491816299413522",
-      "release_time": 1798691154000
+      "source_link": "https://sosovalue.com/research/2138631829807013888?from=888001",
+      "original_link": "https://twitter.com/BSCNews/status/2138629244569928009",
+      "release_time": 1798723920000
+    },
+    {
+      "id": "2138630031520145408",
+      "title": "Initial jobless claims in the United States for the week ending December 26 were 188 thousand, compared to an expected 190 thousand\n",
+      "source_link": "https://sosovalue.com/research/2138630031520145408?from=888001",
+      "original_link": "https://www.wublock123.com/news/us-initial-jobless-claims-week-ending-dec-26-188k-74800",
+      "release_time": 1798723898000
     }
   ],
   "news_sentiment": {
