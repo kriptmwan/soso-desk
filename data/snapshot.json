@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-30T23:14:55.426Z",
-  "fetch_commit": "de6d101",
+  "fetched_at": "2026-12-31T04:52:17.315Z",
+  "fetch_commit": "2d0ff07",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-30T23:14:42.234Z",
+      "fetched_at": "2026-12-31T04:52:03.954Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-30T23:14:54.165Z",
+      "fetched_at": "2026-12-31T04:52:16.023Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-30T23:14:55.426Z",
+      "fetched_at": "2026-12-31T04:52:17.314Z",
       "error": null
     }
   },
@@ -29,109 +29,109 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 49826.78,
-      "change_pct_24h": 0.0348,
-      "turnover_24h": 25116178544,
-      "turnover_rate": 0.02506731,
-      "high_24h": 49999,
-      "low_24h": 47703.3,
-      "marketcap": 1001949415525.6256,
-      "fdv": 1001949415525.6256,
+      "price": 51292.58,
+      "change_pct_24h": 0.0709,
+      "turnover_24h": 31744728639,
+      "turnover_rate": 0.030779,
+      "high_24h": 51691.63,
+      "low_24h": 47900.06,
+      "marketcap": 1031376163794.3423,
+      "fdv": 1031376163794.3423,
       "marketcap_rank": 1,
       "ath": 126199.63,
-      "down_from_ath": 0.61,
+      "down_from_ath": 0.59,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.22
+      "up_from_cycle_low": 0.26
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1583.52,
-      "change_pct_24h": 0.0288,
-      "turnover_24h": 8412267984,
-      "turnover_rate": 0.04345364,
-      "high_24h": 1598.48,
-      "low_24h": 1533.89,
-      "marketcap": 193591781536.32767,
-      "fdv": 193591781536.32767,
+      "price": 1647.92,
+      "change_pct_24h": 0.0684,
+      "turnover_24h": 10765221276,
+      "turnover_rate": 0.05343597,
+      "high_24h": 1659.9,
+      "low_24h": 1542.39,
+      "marketcap": 201460203545.95697,
+      "fdv": 201460205192.51083,
       "marketcap_rank": 2,
       "ath": 4956.78,
-      "down_from_ath": 0.68,
+      "down_from_ath": 0.67,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.27
+      "up_from_cycle_low": 0.33
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 60.1,
-      "change_pct_24h": 0.0101,
-      "turnover_24h": 1848878919,
-      "turnover_rate": 0.05158307,
-      "high_24h": 60.92,
+      "price": 61.29,
+      "change_pct_24h": 0.0374,
+      "turnover_24h": 2437797074,
+      "turnover_rate": 0.06669629,
+      "high_24h": 62.11,
       "low_24h": 58.47,
-      "marketcap": 35842744201.4823,
-      "fdv": 38443413489.78252,
+      "marketcap": 36550714214.15603,
+      "fdv": 39202751829.511734,
       "marketcap_rank": 7,
       "ath": 295.83,
-      "down_from_ath": 0.8,
+      "down_from_ath": 0.79,
       "cycle_low": 52,
-      "up_from_cycle_low": 0.16
+      "up_from_cycle_low": 0.18
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 462.7,
-      "change_pct_24h": 0.0116,
-      "turnover_24h": 434189423,
-      "turnover_rate": 0.00714116,
-      "high_24h": 466,
-      "low_24h": 453.3,
-      "marketcap": 60800969995.51264,
-      "fdv": 60800969995.51264,
+      "price": 477.6,
+      "change_pct_24h": 0.049,
+      "turnover_24h": 614443031,
+      "turnover_rate": 0.00979099,
+      "high_24h": 478.1,
+      "low_24h": 453.9,
+      "marketcap": 62755940906.3499,
+      "fdv": 62755940906.3499,
       "marketcap_rank": 5,
       "ath": 1375.11,
-      "down_from_ath": 0.66,
+      "down_from_ath": 0.65,
       "cycle_low": 398.65,
-      "up_from_cycle_low": 0.16
+      "up_from_cycle_low": 0.2
     },
     {
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7543,
-      "change_pct_24h": 0.0052,
-      "turnover_24h": 990520164,
-      "turnover_rate": 0.02061588,
-      "high_24h": 0.7608,
+      "price": 0.769,
+      "change_pct_24h": 0.0283,
+      "turnover_24h": 1237839103,
+      "turnover_rate": 0.02527208,
+      "high_24h": 0.7775,
       "low_24h": 0.7396,
-      "marketcap": 48046469758.99252,
-      "fdv": 75360108840.14131,
+      "marketcap": 48980508209.02681,
+      "fdv": 76825133005.4659,
       "marketcap_rank": 6,
       "ath": 3.6607,
       "down_from_ath": 0.79,
       "cycle_low": 0.6461,
-      "up_from_cycle_low": 0.17
+      "up_from_cycle_low": 0.19
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.0467,
-      "change_pct_24h": 0.0084,
-      "turnover_24h": 355619563,
-      "turnover_rate": 0.04847785,
-      "high_24h": 0.04726,
+      "price": 0.04817,
+      "change_pct_24h": 0.0476,
+      "turnover_24h": 423498227,
+      "turnover_rate": 0.05597189,
+      "high_24h": 0.04839,
       "low_24h": 0.04538,
-      "marketcap": 7335712535.790569,
-      "fdv": 7343802583.375528,
+      "marketcap": 7566266635.366241,
+      "fdv": 7574775549.875417,
       "marketcap_rank": 14,
       "ath": 0.73995,
-      "down_from_ath": 0.94,
+      "down_from_ath": 0.93,
       "cycle_low": 0.04156,
-      "up_from_cycle_low": 0.12
+      "up_from_cycle_low": 0.16
     }
   ],
   "etf": [
@@ -145,9 +145,8 @@
       "cum_inflow": 59721375423.659996,
       "net_assets": 33703812360,
       "mkt_price": 27.3,
-      "prem_dsc": null,
-      "value_traded": 1165193365.767,
-      "volume": "42337525"
+      "value_traded": 1244788223,
+      "volume": "45107798"
     },
     {
       "asset": "BTC",
@@ -155,13 +154,12 @@
       "name": "Fidelity Wise Origin Bitcoin Fund",
       "date": "2026-12-30",
       "sponsor_fee": 0,
-      "net_inflow": 13528306.675,
-      "cum_inflow": 10031593896.65,
-      "net_assets": 8197258063.020321,
+      "net_inflow": 56692148.4,
+      "cum_inflow": 10088286045.05,
+      "net_assets": 8326542972.360319,
       "mkt_price": 41.95,
-      "prem_dsc": null,
-      "value_traded": 185706779.599,
-      "volume": "4392563"
+      "value_traded": 190329178,
+      "volume": "4493707"
     },
     {
       "asset": "BTC",
@@ -169,13 +167,12 @@
       "name": "21Shares Bitcoin ETF",
       "date": "2026-12-30",
       "sponsor_fee": 0.0021,
-      "net_inflow": -12059687.6,
+      "net_inflow": 0,
       "cum_inflow": 752150255.405,
-      "net_assets": 1219773928.7,
+      "net_assets": 1230591536.32,
       "mkt_price": 15.98,
-      "prem_dsc": null,
-      "value_traded": 12324057.438,
-      "volume": "766794"
+      "value_traded": 12897478,
+      "volume": "800632"
     },
     {
       "asset": "ETH",
@@ -185,11 +182,10 @@
       "sponsor_fee": 0.025,
       "net_inflow": 0,
       "cum_inflow": -5546628193,
-      "net_assets": 1026454833.95,
+      "net_assets": 1042172677.7,
       "mkt_price": 12.43,
-      "prem_dsc": null,
-      "value_traded": 42240738.327,
-      "volume": "3373344"
+      "value_traded": 43488166,
+      "volume": "3471706"
     },
     {
       "asset": "ETH",
@@ -199,11 +195,11 @@
       "sponsor_fee": 0.002,
       "net_inflow": 0,
       "cum_inflow": 386427191.2,
-      "net_assets": 161569351.08,
+      "net_assets": 164582280.35999998,
       "mkt_price": 11.12,
       "prem_dsc": null,
-      "value_traded": 5833135.714,
-      "volume": "520066"
+      "value_traded": 5949289,
+      "volume": "530098"
     },
     {
       "asset": "SOL",
@@ -211,13 +207,13 @@
       "name": "Bitwise Solana Staking ETF",
       "date": "2026-12-30",
       "sponsor_fee": 0.002,
-      "net_inflow": 0,
-      "cum_inflow": 1077232072.31,
-      "net_assets": 574200404.82,
+      "net_inflow": 5409981.72,
+      "cum_inflow": 1082642054.03,
+      "net_assets": 578622135.78,
       "mkt_price": 8.17,
       "prem_dsc": null,
-      "value_traded": 27173624.329,
-      "volume": "3290093"
+      "value_traded": 28334393,
+      "volume": "3427552"
     },
     {
       "asset": "SOL",
@@ -227,161 +223,161 @@
       "sponsor_fee": 0.0035,
       "net_inflow": 0,
       "cum_inflow": 122699654.11299999,
-      "net_assets": 84403857.536,
+      "net_assets": 84073210.26099999,
       "mkt_price": 4.45,
       "prem_dsc": null,
-      "value_traded": 3546711.816,
-      "volume": "785288"
+      "value_traded": 3634003,
+      "volume": "806141"
     }
   ],
   "news": [
     {
-      "id": "2138412450670551040",
-      "title": "Top Gap Ups and Downs on Wednesday: ABT, HMC, OKTA and More",
-      "source_link": "https://sosovalue.com/research/2138412450670551040?from=888001",
-      "original_link": "https://www.moomoo.com/news/post/1008892623/top-gap-ups-and-downs-on-wednesday-abt-hmc-okta",
-      "release_time": 1798671620000
+      "id": "2138497325956743168",
+      "title": "A major holder sold 2,000 ETH, worth approximately $3.28 million",
+      "source_link": "https://sosovalue.com/research/2138497325956743168?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151844.html",
+      "release_time": 1798692459000
     },
     {
-      "id": "2138410108315344896",
-      "title": "China looks likely to slow-roll any retaliation to sweeping US AI chip curbs set to take effect this weekend while keeping bigger countermeasures in reserve: Evening Briefing Americas",
-      "source_link": "https://sosovalue.com/research/2138410108315344896?from=888001",
-      "original_link": "https://twitter.com/business/status/2138409060034593068",
-      "release_time": 1798671424000
+      "id": "2138497936511815680",
+      "title": "An address sold 2,000 ETH one hour ago, worth $3.28 million, with a realized loss of $804 thousand, leaving 10 thousand still unrealized at a loss of $4.017 million\n",
+      "source_link": "https://sosovalue.com/research/2138497936511815680?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/552711",
+      "release_time": 1798692370000
     },
     {
-      "id": "2138409882335199232",
+      "id": "2138496906480205824",
+      "title": "President Donald Trump is stripping Rwanda and South Africa of duty-free benefits the two nations had enjoyed under the African Growth and Opportunity Act",
+      "source_link": "https://sosovalue.com/research/2138496906480205824?from=888001",
+      "original_link": "https://twitter.com/business/status/2138496648141480006",
+      "release_time": 1798692306000
+    },
+    {
+      "id": "2138497458462629888",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138409882335199232?from=888001",
-      "original_link": "https://twitter.com/0xsmac/status/2138408967860887770",
-      "release_time": 1798671402000
+      "source_link": "https://sosovalue.com/research/2138497458462629888?from=888001",
+      "original_link": "https://twitter.com/CryptoKaleo/status/2138496606311707054",
+      "release_time": 1798692296000
     },
     {
-      "id": "2138408325823418368",
-      "title": "An address that had been dormant for about seven years transferred about 2,913 ETH to Binance",
-      "source_link": "https://sosovalue.com/research/2138408325823418368?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151798.html",
-      "release_time": 1798671239000
+      "id": "2138496906571915264",
+      "title": "Indians are increasingly borrowing to meet consumption, raising concerns about their ability to repay loans, the country’s central bank said",
+      "source_link": "https://sosovalue.com/research/2138496906571915264?from=888001",
+      "original_link": "https://twitter.com/business/status/2138495879946342692",
+      "release_time": 1798692123000
     },
     {
-      "id": "2138409866236088320",
+      "id": "2138497507263922176",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138409866236088320?from=888001",
-      "original_link": "https://twitter.com/_0xghost_/status/2138407603453808682",
-      "release_time": 1798671077000
+      "source_link": "https://sosovalue.com/research/2138497507263922176?from=888001",
+      "original_link": "https://twitter.com/WuBlockchain/status/2138495781762125919",
+      "release_time": 1798692100000
     },
     {
-      "id": "2138409927158353920",
+      "id": "2138495656892186624",
+      "title": "China has significantly raised its estimate of the cost of adapting to climate change as the world’s top emitter braces for another year of extreme weather amplified by the El Niño weather pattern",
+      "source_link": "https://sosovalue.com/research/2138495656892186624?from=888001",
+      "original_link": "https://twitter.com/business/status/2138495123621085487",
+      "release_time": 1798691943000
+    },
+    {
+      "id": "2138495410632015872",
+      "title": "The Ethereum mainnet deployed the Alpha version of an EVM post-quantum signature verifier, with each use consuming approximately 489 thousand to 570 thousand gas.",
+      "source_link": "https://sosovalue.com/research/2138495410632015872?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/121341",
+      "release_time": 1798691927000
+    },
+    {
+      "id": "2138495504441253888",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138409927158353920?from=888001",
-      "original_link": "https://twitter.com/0xOmnia/status/2138407236305096933",
-      "release_time": 1798670989000
+      "source_link": "https://sosovalue.com/research/2138495504441253888?from=888001",
+      "original_link": "https://twitter.com/LarkDavis/status/2138495011717341692",
+      "release_time": 1798691916000
     },
     {
-      "id": "2138409917503066112",
+      "id": "2138494428098961408",
+      "title": "The Trump administration will impose a 15% tariff on imports of refined copper as of Jan. 1, 2027, according to a White House fact sheet",
+      "source_link": "https://sosovalue.com/research/2138494428098961408?from=888001",
+      "original_link": "https://twitter.com/business/status/2138494371037171826",
+      "release_time": 1798691764000
+    },
+    {
+      "id": "2138496840096956416",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138409917503066112?from=888001",
-      "original_link": "https://twitter.com/CupOJoseph/status/2138407029702074657",
-      "release_time": 1798670940000
+      "source_link": "https://sosovalue.com/research/2138496840096956416?from=888001",
+      "original_link": "https://twitter.com/okcontract/status/2138494127524426076",
+      "release_time": 1798691705000
     },
     {
-      "id": "2138409879779495936",
+      "id": "2138494139069472768",
+      "title": "Upbit will list USDGO, POPCAT, and TURBO tokens\n",
+      "source_link": "https://sosovalue.com/research/2138494139069472768?from=888001",
+      "original_link": "https://www.wublock123.com/news/upbit-listing-usdgo-popcat-turbo-tokens-74781",
+      "release_time": 1798691542000
+    },
+    {
+      "id": "2138492998784589824",
+      "title": "Crypto Market Recovers Above $51,000 as Federal Reserve Minutes Reveal Hawkish Sentiment",
+      "source_link": "https://sosovalue.com/research/2138492998784589824?from=888001",
+      "original_link": null,
+      "release_time": 1798691436854
+    },
+    {
+      "id": "2138493025040551936",
+      "title": "Upbit will list the Korean won, BTC, and USDT trading pairs for USDGO, POPCAT, and TURBO tokens",
+      "source_link": "https://sosovalue.com/research/2138493025040551936?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151843.html",
+      "release_time": 1798691435000
+    },
+    {
+      "id": "2138495410740502528",
+      "title": "Upbit adds trading support for USDGO, POPCAT, and TURBO",
+      "source_link": "https://sosovalue.com/research/2138495410740502528?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/121340",
+      "release_time": 1798691423000
+    },
+    {
+      "id": "2138492888441831424",
+      "title": "Upbit will list USDGO, POPCAT, and TURBO tokens in the KRW, BTC, and USDT markets.\n",
+      "source_link": "https://sosovalue.com/research/2138492888441831424?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/552709",
+      "release_time": 1798691351000
+    },
+    {
+      "id": "2138493126753230848",
+      "title": "Gold is heading for its biggest annual loss since 2013, capping a tumultuous year in which the US-Iran war, the unraveling of AI bets and a global shift toward tighter monetary policy have fueled an extraordinary reversal for precious metals. Read more: \n\n📷: Damian Lemanski/Bloomberg",
+      "source_link": "https://sosovalue.com/research/2138493126753230848?from=888001",
+      "original_link": "https://twitter.com/business/status/2138492621974577551",
+      "release_time": 1798691347000
+    },
+    {
+      "id": "2138492514800648192",
+      "title": "UPBIT lists USDGO, POPCAT, and TURBO and supports multiple trading pairs",
+      "source_link": "https://sosovalue.com/research/2138492514800648192?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2316492",
+      "release_time": 1798691318000
+    },
+    {
+      "id": "2138492396859641856",
+      "title": "Upbit will list the USDGO, POPCAT, and TURBO tokens in its KRW, BTC, and USDT markets.",
+      "source_link": "https://sosovalue.com/research/2138492396859641856?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2ca5a-d8a0-7317-b7f7-fe4ecd08c262",
+      "release_time": 1798691252000
+    },
+    {
+      "id": "2138492959262089216",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138409879779495936?from=888001",
-      "original_link": "https://twitter.com/Polymarket/status/2138407029752340733",
-      "release_time": 1798670940000
-    },
-    {
-      "id": "2138409938155819008",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2138409938155819008?from=888001",
-      "original_link": "https://twitter.com/KingAnt/status/2138406854342423022",
-      "release_time": 1798670898000
-    },
-    {
-      "id": "2138410044561117184",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2138410044561117184?from=888001",
-      "original_link": "https://twitter.com/plumenetwork/status/2138406276212387888",
-      "release_time": 1798670760000
-    },
-    {
-      "id": "2138406854416809984",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2138406854416809984?from=888001",
-      "original_link": "https://twitter.com/BSCNews/status/2138406038105915542",
-      "release_time": 1798670703000
-    },
-    {
-      "id": "2138410041532829696",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2138410041532829696?from=888001",
-      "original_link": "https://twitter.com/Celo/status/2138406029948076442",
-      "release_time": 1798670701000
-    },
-    {
-      "id": "2138410018648707072",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2138410018648707072?from=888001",
-      "original_link": "https://twitter.com/MartiniGuyYT/status/2138406023732068469",
-      "release_time": 1798670700000
-    },
-    {
-      "id": "2138406868912324608",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2138406868912324608?from=888001",
-      "original_link": "https://twitter.com/TedPillows/status/2138405978534265256",
-      "release_time": 1798670689000
-    },
-    {
-      "id": "2138411377049554944",
-      "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session\n",
-      "source_link": "https://sosovalue.com/research/2138411377049554944?from=888001",
-      "original_link": "https://www.cnbc.com/2026/12/30/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
-      "release_time": 1798670535000
-    },
-    {
-      "id": "2138410069903101952",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2138410069903101952?from=888001",
-      "original_link": "https://twitter.com/pete_rizzo_/status/2138404613636477079",
-      "release_time": 1798670364000
-    },
-    {
-      "id": "2138405044938166272",
-      "title": "Brookfield has reached a deal to subordinate around $1.2 billion of its debt in CDK in exchange for a 2 1/2-year maturity extension, according to sources",
-      "source_link": "https://sosovalue.com/research/2138405044938166272?from=888001",
-      "original_link": "https://twitter.com/business/status/2138404527459971232",
-      "release_time": 1798670343000
-    },
-    {
-      "id": "2138410094926319616",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2138410094926319616?from=888001",
-      "original_link": "https://twitter.com/damskotrades/status/2138404133459591248",
-      "release_time": 1798670249000
-    },
-    {
-      "id": "2138410160097415168",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2138410160097415168?from=888001",
-      "original_link": "https://twitter.com/Crypto_Potato/status/2138403640905802103",
-      "release_time": 1798670132000
-    },
-    {
-      "id": "2138410144733679616",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2138410144733679616?from=888001",
-      "original_link": "https://twitter.com/birdeye_so/status/2138403471389057143",
-      "release_time": 1798670091000
+      "source_link": "https://sosovalue.com/research/2138492959262089216?from=888001",
+      "original_link": "https://twitter.com/BSCNews/status/2138491816299413522",
+      "release_time": 1798691154000
     }
   ],
   "news_sentiment": {
     "score": 0,
-    "bullish": 0,
-    "bearish": 0,
-    "contested": 5,
-    "total": 5,
+    "bullish": 1,
+    "bearish": 1,
+    "contested": 13,
+    "total": 15,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
