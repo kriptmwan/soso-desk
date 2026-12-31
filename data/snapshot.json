@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-31T13:50:49.883Z",
-  "fetch_commit": "f39c0b7",
+  "fetched_at": "2026-12-31T23:06:25.960Z",
+  "fetch_commit": "7f6645f",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-31T13:50:37.013Z",
+      "fetched_at": "2026-12-31T23:06:12.454Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-31T13:50:48.480Z",
+      "fetched_at": "2026-12-31T23:06:24.682Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-31T13:50:49.883Z",
+      "fetched_at": "2026-12-31T23:06:25.960Z",
       "error": null
     }
   },
@@ -29,109 +29,109 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 50967.51,
-      "change_pct_24h": 0.046,
-      "turnover_24h": 31339279799,
-      "turnover_rate": 0.03058379,
+      "price": 49447.12,
+      "change_pct_24h": -0.0066,
+      "turnover_24h": 31510580595,
+      "turnover_rate": 0.03169709,
       "high_24h": 51691.63,
-      "low_24h": 48198.09,
-      "marketcap": 1024702309052.1282,
-      "fdv": 1024702309052.1282,
+      "low_24h": 48874.01,
+      "marketcap": 994115945805.8339,
+      "fdv": 994115945805.8339,
       "marketcap_rank": 1,
       "ath": 126199.63,
-      "down_from_ath": 0.6,
+      "down_from_ath": 0.61,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.25
+      "up_from_cycle_low": 0.21
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1640.73,
-      "change_pct_24h": 0.0395,
-      "turnover_24h": 10142188473,
-      "turnover_rate": 0.05057078,
+      "price": 1603.86,
+      "change_pct_24h": 0.0124,
+      "turnover_24h": 10456596385,
+      "turnover_rate": 0.05333806,
       "high_24h": 1659.9,
-      "low_24h": 1549.73,
-      "marketcap": 200554317208.21295,
-      "fdv": 200554317208.21295,
+      "low_24h": 1577.42,
+      "marketcap": 196043791328.59296,
+      "fdv": 196043791328.59296,
       "marketcap_rank": 2,
       "ath": 4956.78,
-      "down_from_ath": 0.67,
+      "down_from_ath": 0.68,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.32
+      "up_from_cycle_low": 0.29
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 62.67,
-      "change_pct_24h": 0.0379,
-      "turnover_24h": 2897174243,
-      "turnover_rate": 0.07752237,
-      "high_24h": 62.79,
-      "low_24h": 58.47,
-      "marketcap": 37372104572.39797,
-      "fdv": 40083840595.37385,
+      "price": 59.98,
+      "change_pct_24h": -0.0007,
+      "turnover_24h": 3228394832,
+      "turnover_rate": 0.09026113,
+      "high_24h": 63.07,
+      "low_24h": 59.05,
+      "marketcap": 35767277563.724556,
+      "fdv": 38362568247.11231,
       "marketcap_rank": 7,
       "ath": 295.83,
-      "down_from_ath": 0.79,
+      "down_from_ath": 0.8,
       "cycle_low": 52,
-      "up_from_cycle_low": 0.21
+      "up_from_cycle_low": 0.15
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 473.4,
-      "change_pct_24h": 0.0278,
-      "turnover_24h": 642748488,
-      "turnover_rate": 0.01033429,
+      "price": 463.6,
+      "change_pct_24h": 0.0019,
+      "turnover_24h": 659361264,
+      "turnover_rate": 0.0108257,
       "high_24h": 478.8,
-      "low_24h": 453.9,
-      "marketcap": 62195710605.11551,
-      "fdv": 62195710605.11551,
+      "low_24h": 459,
+      "marketcap": 60907010305.65447,
+      "fdv": 60907010305.65447,
       "marketcap_rank": 5,
       "ath": 1375.11,
       "down_from_ath": 0.66,
       "cycle_low": 398.65,
-      "up_from_cycle_low": 0.19
+      "up_from_cycle_low": 0.16
     },
     {
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7604,
-      "change_pct_24h": 0.0065,
-      "turnover_24h": 1299261061,
-      "turnover_rate": 0.02682969,
+      "price": 0.7405,
+      "change_pct_24h": -0.0189,
+      "turnover_24h": 1328596280,
+      "turnover_rate": 0.02817329,
       "high_24h": 0.7775,
-      "low_24h": 0.7396,
-      "marketcap": 48426246425.2621,
-      "fdv": 75955782383.8706,
+      "low_24h": 0.7323,
+      "marketcap": 47158013529.82153,
+      "fdv": 73966579649.21681,
       "marketcap_rank": 6,
       "ath": 3.6607,
-      "down_from_ath": 0.79,
+      "down_from_ath": 0.8,
       "cycle_low": 0.6461,
-      "up_from_cycle_low": 0.18
+      "up_from_cycle_low": 0.15
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04805,
-      "change_pct_24h": 0.0247,
-      "turnover_24h": 393112231,
-      "turnover_rate": 0.05209265,
+      "price": 0.04631,
+      "change_pct_24h": -0.0096,
+      "turnover_24h": 368664588,
+      "turnover_rate": 0.05068952,
       "high_24h": 0.04839,
-      "low_24h": 0.04538,
-      "marketcap": 7546405532.250929,
-      "fdv": 7555133570.000612,
+      "low_24h": 0.04578,
+      "marketcap": 7272994667.872769,
+      "fdv": 7281644283.155022,
       "marketcap_rank": 14,
       "ath": 0.73995,
       "down_from_ath": 0.94,
       "cycle_low": 0.04156,
-      "up_from_cycle_low": 0.16
+      "up_from_cycle_low": 0.11
     }
   ],
   "etf": [
@@ -139,246 +139,249 @@
       "asset": "BTC",
       "ticker": "IBIT",
       "name": "iShares Bitcoin Trust",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sponsor_fee": 0.0025,
       "net_inflow": -8745280,
       "cum_inflow": 59712630143.659996,
       "net_assets": 33996182840,
-      "mkt_price": 27.3,
-      "value_traded": 1244788223,
-      "volume": "45107798"
+      "mkt_price": 27.86,
+      "prem_dsc": null,
+      "value_traded": 1690557573.893,
+      "volume": "60026866"
     },
     {
       "asset": "BTC",
       "ticker": "FBTC",
       "name": "Fidelity Wise Origin Bitcoin Fund",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sponsor_fee": 0,
       "net_inflow": 56692148.4,
       "cum_inflow": 10088286045.05,
       "net_assets": 8326542972.360319,
-      "mkt_price": 41.95,
-      "value_traded": 190329178,
-      "volume": "4493707"
+      "mkt_price": 42.78,
+      "prem_dsc": null,
+      "value_traded": 255207437.849,
+      "volume": "5906649"
     },
     {
       "asset": "BTC",
       "ticker": "TBIT",
       "name": "21Shares Bitcoin ETF",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sponsor_fee": 0.0021,
       "net_inflow": 0,
       "cum_inflow": 752150255.405,
       "net_assets": 1230591536.32,
-      "mkt_price": 15.98,
+      "mkt_price": 16.29,
       "prem_dsc": null,
-      "value_traded": 12897478,
-      "volume": "800632"
+      "value_traded": 22877677.223,
+      "volume": "1383607"
     },
     {
       "asset": "ETH",
       "ticker": "ETHE",
       "name": "Grayscale Ethereum Trust",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sponsor_fee": 0.025,
       "net_inflow": 0,
       "cum_inflow": -5546628193,
       "net_assets": 1042172677.7,
-      "mkt_price": 12.43,
-      "value_traded": 43488166,
-      "volume": "3471706"
+      "mkt_price": 12.64,
+      "prem_dsc": null,
+      "value_traded": 36388782.272,
+      "volume": "2838902"
     },
     {
       "asset": "ETH",
       "ticker": "ETHW",
       "name": "Bitwise Ethereum ETF",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sponsor_fee": 0.002,
       "net_inflow": 0,
       "cum_inflow": 386427191.2,
       "net_assets": 164582280.35999998,
-      "mkt_price": 11.12,
+      "mkt_price": 11.34,
       "prem_dsc": null,
-      "value_traded": 5949289,
-      "volume": "530098"
+      "value_traded": 7712359.64,
+      "volume": "675688"
     },
     {
       "asset": "SOL",
       "ticker": "BSOL",
       "name": "Bitwise Solana Staking ETF",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sponsor_fee": 0.002,
       "net_inflow": 5409981.72,
       "cum_inflow": 1082642054.03,
       "net_assets": 578622135.78,
-      "mkt_price": 8.17,
+      "mkt_price": 8.28,
       "prem_dsc": null,
-      "value_traded": 28334393,
-      "volume": "3427552"
+      "value_traded": 29392714.84,
+      "volume": "3511120"
     },
     {
       "asset": "SOL",
       "ticker": "GSOL",
       "name": "Grayscale Solana Trust",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "sponsor_fee": 0.0035,
       "net_inflow": 0,
       "cum_inflow": 122699654.11299999,
       "net_assets": 84073210.26099999,
-      "mkt_price": 4.45,
+      "mkt_price": 4.51,
       "prem_dsc": null,
-      "value_traded": 3634003,
-      "volume": "806141"
+      "value_traded": 6404124.737,
+      "volume": "1413689"
     }
   ],
   "news": [
     {
-      "id": "2138633184302157824",
-      "title": "Google did not release the model Gemini 4 Neon, but version 2 appeared on GitHub, and a blind test uncovered a kernel deadlock",
-      "source_link": "https://sosovalue.com/research/2138633184302157824?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a2cc5b-0b40-7793-9dc0-5a8dd69dc2b3",
-      "release_time": 1798724819000
+      "id": "2138773089305862144",
+      "title": "Whales withdrew approximately 130.5 thousand HYPE from Coinbase Prime",
+      "source_link": "https://sosovalue.com/research/2138773089305862144?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151939.html",
+      "release_time": 1798758206000
     },
     {
-      "id": "2138632056034381824",
-      "title": "The number of initial jobless claims in the U.S. for the week ending December 26 was 188 thousand.",
-      "source_link": "https://sosovalue.com/research/2138632056034381824?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a2cc57-032b-717f-8b46-d455a5586d82",
-      "release_time": 1798724555000
+      "id": "2138773486774886400",
+      "title": "A whale withdrew 130.517 thousand HYPE from Coinbase Prime, worth $9.24 million\n",
+      "source_link": "https://sosovalue.com/research/2138773486774886400?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/552973",
+      "release_time": 1798758191000
     },
     {
-      "id": "2138632809310408704",
-      "title": "Applications for US unemployment benefits remained near historic lows last week",
-      "source_link": "https://sosovalue.com/research/2138632809310408704?from=888001",
-      "original_link": "https://twitter.com/business/status/2138631778243912091",
-      "release_time": 1798724524000
+      "id": "2138772433571762176",
+      "title": "Trump will raise Canada's auto tariffs to 35%",
+      "source_link": "https://sosovalue.com/research/2138772433571762176?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151938.html",
+      "release_time": 1798758052000
     },
     {
-      "id": "2138631827361734656",
-      "title": "Wallet linked to 10 DeFi attacks records $544K in net inflows, Arisk says",
-      "source_link": "https://sosovalue.com/research/2138631827361734656?from=888001",
-      "original_link": "https://crypto.news/wallet-10-defi-attacks-544k-net-inflows-arisk/",
-      "release_time": 1798724507000
+      "id": "2138773518681522176",
+      "title": "Top Gap Ups and Downs on Thursday: SCCO, FCX, DAL and More",
+      "source_link": "https://sosovalue.com/research/2138773518681522176?from=888001",
+      "original_link": "https://www.moomoo.com/news/post/1008983697/top-gap-ups-and-downs-on-thursday-scco-fcx-dal",
+      "release_time": 1798758011000
     },
     {
-      "id": "2138631307943886848",
-      "title": "CZ joked: He will not buy any more cryptocurrency for the rest of this year.",
-      "source_link": "https://sosovalue.com/research/2138631307943886848?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151899.html",
-      "release_time": 1798724404000
-    },
-    {
-      "id": "2138631313228709888",
-      "title": "Citigroup: U.S. copper tariffs will reduce the risk of inventory outflows, pushing up London and Shanghai copper prices\n",
-      "source_link": "https://sosovalue.com/research/2138631313228709888?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/552857",
-      "release_time": 1798724397000
-    },
-    {
-      "id": "2138631310601703424",
+      "id": "2138771279912476672",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138631310601703424?from=888001",
-      "original_link": "https://twitter.com/theunipcs/status/2138630994559160624",
-      "release_time": 1798724337000
+      "source_link": "https://sosovalue.com/research/2138771279912476672?from=888001",
+      "original_link": "https://twitter.com/bfresh/status/2138770495273386205",
+      "release_time": 1798757597000
     },
     {
-      "id": "2138631322317201408",
-      "title": "MegaETH acquires Zoku Trading, a trading infrastructure provider on MegaETH\n",
-      "source_link": "https://sosovalue.com/research/2138631322317201408?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/552856",
-      "release_time": 1798724260000
-    },
-    {
-      "id": "2138631307105026048",
-      "title": "MegaETH acquires Zoku Trading, the trading infrastructure of MegaETH",
-      "source_link": "https://sosovalue.com/research/2138631307105026048?from=888001",
-      "original_link": "https://foresightnews.pro/news/detail/121369",
-      "release_time": 1798724233000
-    },
-    {
-      "id": "2138631399651778560",
+      "id": "2138772243683037184",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138631399651778560?from=888001",
-      "original_link": "https://twitter.com/Skylinee/status/2138630365128306759",
-      "release_time": 1798724187000
+      "source_link": "https://sosovalue.com/research/2138772243683037184?from=888001",
+      "original_link": "https://twitter.com/lex_node/status/2138770440512286811",
+      "release_time": 1798757584000
     },
     {
-      "id": "2138630223426330624",
-      "title": "CZ: No more cryptocurrency purchases for the rest of this year",
-      "source_link": "https://sosovalue.com/research/2138630223426330624?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a2cc50-4fc7-76a2-8d72-7736264a55ed",
-      "release_time": 1798724116000
-    },
-    {
-      "id": "2138630046012030976",
-      "title": "CZ jokes: will not buy any more cryptocurrency for the rest of the year\n",
-      "source_link": "https://sosovalue.com/research/2138630046012030976?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/552855",
-      "release_time": 1798724051000
-    },
-    {
-      "id": "2138629931004215296",
-      "title": "Poland's MiCA legislative deadlock drives local companies to obtain licenses in Latvia, and OKX takes advantage of the situation to top the local compliant app rankings",
-      "source_link": "https://sosovalue.com/research/2138629931004215296?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a2cc4f-4730-7748-8bea-4cc165733c93",
-      "release_time": 1798724048000
-    },
-    {
-      "id": "2138630055024218112",
-      "title": "Chairman of Miller Value Partners: It's still premature for quantum computers to break Bitcoin\n",
-      "source_link": "https://sosovalue.com/research/2138630055024218112?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/552854",
-      "release_time": 1798723995000
-    },
-    {
-      "id": "2138630324831211520",
-      "title": "Sugar futures are set for their biggest annual gains since 2021 as El Niño-linked adverse weather hurt production in key growing regions",
-      "source_link": "https://sosovalue.com/research/2138630324831211520?from=888001",
-      "original_link": "https://twitter.com/business/status/2138629509968490743",
-      "release_time": 1798723983000
-    },
-    {
-      "id": "2138631822051745792",
+      "id": "2138770738549465088",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138631822051745792?from=888001",
-      "original_link": "https://twitter.com/RTB_io/status/2138629376543789555",
-      "release_time": 1798723951000
+      "source_link": "https://sosovalue.com/research/2138770738549465088?from=888001",
+      "original_link": "https://twitter.com/BSCNews/status/2138770172513047016",
+      "release_time": 1798757520000
     },
     {
-      "id": "2138631819351179264",
+      "id": "2138772244794527744",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138631819351179264?from=888001",
-      "original_link": "https://twitter.com/CryptoCraft/status/2138629319618371978",
-      "release_time": 1798723938000
+      "source_link": "https://sosovalue.com/research/2138772244794527744?from=888001",
+      "original_link": "https://twitter.com/CPOfficialtx/status/2138768412427825193",
+      "release_time": 1798757100000
     },
     {
-      "id": "2138629362596331520",
-      "title": "Initial jobless claims in the United States for the week ending December 26 were 188 thousand, compared to an expected 190 thousand",
-      "source_link": "https://sosovalue.com/research/2138629362596331520?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151898.html",
-      "release_time": 1798723937000
-    },
-    {
-      "id": "2138631829807013888",
+      "id": "2138769266722619392",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138631829807013888?from=888001",
-      "original_link": "https://twitter.com/BSCNews/status/2138629244569928009",
-      "release_time": 1798723920000
+      "source_link": "https://sosovalue.com/research/2138769266722619392?from=888001",
+      "original_link": "https://twitter.com/metaplex/status/2138768008390849013",
+      "release_time": 1798757004000
     },
     {
-      "id": "2138630031520145408",
-      "title": "Initial jobless claims in the United States for the week ending December 26 were 188 thousand, compared to an expected 190 thousand\n",
-      "source_link": "https://sosovalue.com/research/2138630031520145408?from=888001",
-      "original_link": "https://www.wublock123.com/news/us-initial-jobless-claims-week-ending-dec-26-188k-74800",
-      "release_time": 1798723898000
+      "id": "2138768235267768320",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2138768235267768320?from=888001",
+      "original_link": "https://twitter.com/OttoSuwen/status/2138767371351572740",
+      "release_time": 1798756852000
+    },
+    {
+      "id": "2138772434968465408",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2138772434968465408?from=888001",
+      "original_link": "https://twitter.com/Gemini/status/2138767020573298846",
+      "release_time": 1798756768000
+    },
+    {
+      "id": "2138772478299820032",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2138772478299820032?from=888001",
+      "original_link": "https://twitter.com/QuaiNetwork/status/2138766803467968753",
+      "release_time": 1798756716000
+    },
+    {
+      "id": "2138772470150287360",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2138772470150287360?from=888001",
+      "original_link": "https://twitter.com/TheBlockCo/status/2138765993161748924",
+      "release_time": 1798756523000
+    },
+    {
+      "id": "2138772454694277120",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2138772454694277120?from=888001",
+      "original_link": "https://twitter.com/Dior100x/status/2138765912744604068",
+      "release_time": 1798756504000
+    },
+    {
+      "id": "2138772486243831808",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2138772486243831808?from=888001",
+      "original_link": "https://twitter.com/BSCNews/status/2138765894713274720",
+      "release_time": 1798756500000
+    },
+    {
+      "id": "2138766214622695424",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2138766214622695424?from=888001",
+      "original_link": "https://twitter.com/chillguycto/status/2138765642874650726",
+      "release_time": 1798756440000
+    },
+    {
+      "id": "2138765644684697600",
+      "title": "Venture capital funding in the crypto space declined by 40% in 2026, with a projected market share of 27%",
+      "source_link": "https://sosovalue.com/research/2138765644684697600?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151937.html",
+      "release_time": 1798756432000
+    },
+    {
+      "id": "2138771005240090624",
+      "title": "AT&T moves to shut down a phone service customers still value",
+      "source_link": "https://sosovalue.com/research/2138771005240090624?from=888001",
+      "original_link": "https://finance.yahoo.com/technology/articles/t-moves-shut-down-phone-223300852.html",
+      "release_time": 1798756398000
+    },
+    {
+      "id": "2138765310583783424",
+      "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+      "source_link": "https://sosovalue.com/research/2138765310583783424?from=888001",
+      "original_link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+      "release_time": 1798756333000
+    },
+    {
+      "id": "2138772328831602688",
+      "title": null,
+      "source_link": "https://sosovalue.com/research/2138772328831602688?from=888001",
+      "original_link": "https://twitter.com/YourFriendAndy/status/2138765140455792745",
+      "release_time": 1798756320000
     }
   ],
   "news_sentiment": {
-    "score": 0,
-    "bullish": 1,
+    "score": -1,
+    "bullish": 0,
     "bearish": 1,
-    "contested": 13,
-    "total": 15,
+    "contested": 6,
+    "total": 7,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
