@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2027-01-01T05:10:32.554Z",
-  "fetch_commit": "a6ccb69",
+  "fetched_at": "2027-01-01T14:27:05.456Z",
+  "fetch_commit": "81a3f66",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2027-01-01T05:10:19.303Z",
+      "fetched_at": "2027-01-01T14:26:52.178Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2027-01-01T05:10:31.308Z",
+      "fetched_at": "2027-01-01T14:27:04.212Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2027-01-01T05:10:32.554Z",
+      "fetched_at": "2027-01-01T14:27:05.455Z",
       "error": null
     }
   },
@@ -29,68 +29,68 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 49158.13,
-      "change_pct_24h": -0.0426,
-      "turnover_24h": 25479326976,
-      "turnover_rate": 0.02578045,
-      "high_24h": 51475.19,
+      "price": 49301.21,
+      "change_pct_24h": -0.0288,
+      "turnover_24h": 21019565788,
+      "turnover_rate": 0.02120484,
+      "high_24h": 51234.56,
       "low_24h": 48874.01,
-      "marketcap": 988319759287.0626,
-      "fdv": 988319759287.0626,
+      "marketcap": 991262844255.3618,
+      "fdv": 991262844255.3618,
       "marketcap_rank": 1,
       "ath": 126199.63,
       "down_from_ath": 0.61,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.2
+      "up_from_cycle_low": 0.21
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1591.47,
-      "change_pct_24h": -0.0342,
-      "turnover_24h": 8203451914,
-      "turnover_rate": 0.04216917,
-      "high_24h": 1656.15,
+      "price": 1616.72,
+      "change_pct_24h": -0.0142,
+      "turnover_24h": 7212733577,
+      "turnover_rate": 0.03649496,
+      "high_24h": 1652.16,
       "low_24h": 1577.42,
-      "marketcap": 194536694767.26004,
-      "fdv": 194536694767.26004,
+      "marketcap": 197636435398.28214,
+      "fdv": 197636435398.28214,
       "marketcap_rank": 2,
       "ath": 4956.78,
-      "down_from_ath": 0.68,
+      "down_from_ath": 0.67,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.28
+      "up_from_cycle_low": 0.3
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 59.96,
-      "change_pct_24h": -0.0222,
-      "turnover_24h": 2694861877,
-      "turnover_rate": 0.07536344,
+      "price": 60.85,
+      "change_pct_24h": -0.0255,
+      "turnover_24h": 1850095167,
+      "turnover_rate": 0.0509742,
       "high_24h": 63.07,
       "low_24h": 59.05,
-      "marketcap": 35758211887.32481,
-      "fdv": 38350306397.31097,
+      "marketcap": 36294738300.41538,
+      "fdv": 38925828929.11072,
       "marketcap_rank": 7,
       "ath": 295.83,
-      "down_from_ath": 0.8,
+      "down_from_ath": 0.79,
       "cycle_low": 52,
-      "up_from_cycle_low": 0.15
+      "up_from_cycle_low": 0.17
     },
     {
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 462.4,
-      "change_pct_24h": -0.0328,
-      "turnover_24h": 517196379,
-      "turnover_rate": 0.00851349,
-      "high_24h": 478.8,
+      "price": 463.7,
+      "change_pct_24h": -0.017,
+      "turnover_24h": 465386139,
+      "turnover_rate": 0.00763866,
+      "high_24h": 474.6,
       "low_24h": 459,
-      "marketcap": 60750202974.36641,
-      "fdv": 60750202974.36641,
+      "marketcap": 60925072236.37768,
+      "fdv": 60925072236.37768,
       "marketcap_rank": 5,
       "ath": 1375.11,
       "down_from_ath": 0.66,
@@ -101,37 +101,37 @@
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7398,
-      "change_pct_24h": -0.038,
-      "turnover_24h": 1101279335,
-      "turnover_rate": 0.02337473,
-      "high_24h": 0.7695,
+      "price": 0.7478,
+      "change_pct_24h": -0.0115,
+      "turnover_24h": 893899663,
+      "turnover_rate": 0.01876885,
+      "high_24h": 0.7611,
       "low_24h": 0.7323,
-      "marketcap": 47114094955.36056,
-      "fdv": 73897694077.22609,
+      "marketcap": 47626768090.68394,
+      "fdv": 74701813578.01743,
       "marketcap_rank": 6,
       "ath": 3.6607,
       "down_from_ath": 0.8,
       "cycle_low": 0.6461,
-      "up_from_cycle_low": 0.15
+      "up_from_cycle_low": 0.16
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04603,
-      "change_pct_24h": -0.0444,
-      "turnover_24h": 287461698,
-      "turnover_rate": 0.0397644,
-      "high_24h": 0.04839,
+      "price": 0.0466,
+      "change_pct_24h": -0.0253,
+      "turnover_24h": 251209165,
+      "turnover_rate": 0.03432226,
+      "high_24h": 0.04813,
       "low_24h": 0.04578,
-      "marketcap": 7229121918.212723,
-      "fdv": 7237880765.487329,
+      "marketcap": 7319132609.664041,
+      "fdv": 7328262170.465088,
       "marketcap_rank": 14,
       "ath": 0.73995,
       "down_from_ath": 0.94,
       "cycle_low": 0.04156,
-      "up_from_cycle_low": 0.11
+      "up_from_cycle_low": 0.12
     }
   ],
   "etf": [
@@ -141,9 +141,9 @@
       "name": "iShares Bitcoin Trust",
       "date": "2026-12-31",
       "sponsor_fee": 0.0025,
-      "net_inflow": -8745280,
-      "cum_inflow": 59712630143.659996,
-      "net_assets": 33996182840,
+      "net_inflow": -6679440,
+      "cum_inflow": 59705950703.659996,
+      "net_assets": 34613971320,
       "mkt_price": 27.86,
       "prem_dsc": null,
       "value_traded": 1699207857,
@@ -155,9 +155,9 @@
       "name": "Fidelity Wise Origin Bitcoin Fund",
       "date": "2026-12-31",
       "sponsor_fee": 0,
-      "net_inflow": 56692148.4,
-      "cum_inflow": 10088286045.05,
-      "net_assets": 8326542972.360319,
+      "net_inflow": -25657433.4,
+      "cum_inflow": 10062628611.65,
+      "net_assets": 8453204058.68872,
       "mkt_price": 42.78,
       "prem_dsc": null,
       "value_traded": 256669287,
@@ -199,7 +199,7 @@
       "sponsor_fee": 0.002,
       "net_inflow": 0,
       "cum_inflow": 386427191.2,
-      "net_assets": 164582280.35999998,
+      "net_assets": 167190519.96,
       "mkt_price": 11.34,
       "prem_dsc": null,
       "value_traded": 7759037,
@@ -211,9 +211,9 @@
       "name": "Bitwise Solana Staking ETF",
       "date": "2026-12-31",
       "sponsor_fee": 0.002,
-      "net_inflow": 5409981.72,
-      "cum_inflow": 1082642054.03,
-      "net_assets": 578622135.78,
+      "net_inflow": -3804394.5799999996,
+      "cum_inflow": 1078837659.45,
+      "net_assets": 580004764.9899999,
       "mkt_price": 8.28,
       "prem_dsc": null,
       "value_traded": 29428518,
@@ -236,152 +236,152 @@
   ],
   "news": [
     {
-      "id": "2138864877329334272",
+      "id": "2139004990691299328",
+      "title": "GoPlus warns that iOS 27 vulnerability exploitation tools have appeared on the public internet, related to attack infrastructure and cryptocurrency wallet theft tools\n",
+      "source_link": "https://sosovalue.com/research/2139004990691299328?from=888001",
+      "original_link": "https://www.wublock123.com/news/goplus-alert-ios-27-exploit-tools-targeting-infrastructure-crypto-wallets-74845",
+      "release_time": 1798813170000
+    },
+    {
+      "id": "2139003751047974912",
+      "title": "GoPlus warns that an iOS 27 exploit tool has appeared on the public internet, and that the attack infrastructure is linked to a cryptocurrency wallet-draining tool.\n",
+      "source_link": "https://sosovalue.com/research/2139003751047974912?from=888001",
+      "original_link": "https://www.wublock123.com/news/news-74845",
+      "release_time": 1798813170000
+    },
+    {
+      "id": "2139003880018628608",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138864877329334272?from=888001",
-      "original_link": "https://twitter.com/3orovik/status/2138863973512475037",
-      "release_time": 1798779884000
+      "source_link": "https://sosovalue.com/research/2139003880018628608?from=888001",
+      "original_link": "https://twitter.com/StarPlatinum_/status/2139003091877790185",
+      "release_time": 1798813052000
     },
     {
-      "id": "2138864368371515392",
+      "id": "2139003229516439552",
+      "title": "The U.S. Department of Justice has announced multiple seizures of digital assets, involving BTC, XRP, and USDT among others",
+      "source_link": "https://sosovalue.com/research/2139003229516439552?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2d19d-48bd-7206-a8be-24f97736028a",
+      "release_time": 1798813046000
+    },
+    {
+      "id": "2139003326617964544",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138864368371515392?from=888001",
-      "original_link": "https://twitter.com/DyorNetCrypto/status/2138863466836357572",
-      "release_time": 1798779763000
+      "source_link": "https://sosovalue.com/research/2139003326617964544?from=888001",
+      "original_link": "https://twitter.com/unisat_wallet/status/2139002365244260744",
+      "release_time": 1798812879000
     },
     {
-      "id": "2138863400300986368",
-      "title": "Garrett withdrew 100 PAXG from Binance, equivalent to approximately $355,000",
-      "source_link": "https://sosovalue.com/research/2138863400300986368?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a2cfa0-9ab8-7672-acb9-7faf217ffbde",
-      "release_time": 1798779709000
-    },
-    {
-      "id": "2138864348208930816",
+      "id": "2139004777210421248",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138864348208930816?from=888001",
-      "original_link": "https://twitter.com/UpholdInc/status/2138863046420275576",
-      "release_time": 1798779663000
+      "source_link": "https://sosovalue.com/research/2139004777210421248?from=888001",
+      "original_link": "https://twitter.com/getAlby/status/2139002123610415115",
+      "release_time": 1798812821000
     },
     {
-      "id": "2138862970173739008",
-      "title": "Chain game E4C announces closure and discontinuation of token support, failing to generate sustainable revenue despite nearly a million downloads",
-      "source_link": "https://sosovalue.com/research/2138862970173739008?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2316699",
-      "release_time": 1798779631000
-    },
-    {
-      "id": "2138863074557382656",
-      "title": "SpaceX’s $2 trillion valuation hinges on the success of its experimental heavy rocket, Starship. Here’s how that’s going (from the archive)",
-      "source_link": "https://sosovalue.com/research/2138863074557382656?from=888001",
-      "original_link": "https://twitter.com/business/status/2138862819344855421",
-      "release_time": 1798779608000
-    },
-    {
-      "id": "2138863111165267968",
+      "id": "2139002828489838592",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138863111165267968?from=888001",
-      "original_link": "https://twitter.com/Techub_News/status/2138862608912457986",
-      "release_time": 1798779558000
+      "source_link": "https://sosovalue.com/research/2139002828489838592?from=888001",
+      "original_link": "https://twitter.com/the_smart_ape/status/2139001596079984719",
+      "release_time": 1798812695000
     },
     {
-      "id": "2138862525440475136",
-      "title": "Garrett Jin, agent for the “1011 insider whale,” withdrew 100 PAXG gold tokens from Binance.",
-      "source_link": "https://sosovalue.com/research/2138862525440475136?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151978.html",
-      "release_time": 1798779527000
+      "id": "2139001490336268288",
+      "title": "The U.S. Department of Justice has announced multiple seizures of digital assets, involving BTC, XRP, USDT, and USDC",
+      "source_link": "https://sosovalue.com/research/2139001490336268288?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_152022.html",
+      "release_time": 1798812662000
     },
     {
-      "id": "2138862480103677952",
-      "title": "Garrett address withdrew 100 PAXG from Binance",
-      "source_link": "https://sosovalue.com/research/2138862480103677952?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151977.html",
-      "release_time": 1798779519000
+      "id": "2139001435093090304",
+      "title": "Revoke.cash advises users to revoke unused Relay approvals to reduce potential risks",
+      "source_link": "https://sosovalue.com/research/2139001435093090304?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2316765",
+      "release_time": 1798812653000
     },
     {
-      "id": "2138862832115400704",
-      "title": "Garrett withdrew 100 PAXG from Binance, valued at $355 thousand.\n",
-      "source_link": "https://sosovalue.com/research/2138862832115400704?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/553023",
-      "release_time": 1798779471000
-    },
-    {
-      "id": "2138863113006567424",
+      "id": "2139002560050995200",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138863113006567424?from=888001",
-      "original_link": "https://twitter.com/lookonchain/status/2138862102374990011",
-      "release_time": 1798779437000
+      "source_link": "https://sosovalue.com/research/2139002560050995200?from=888001",
+      "original_link": "https://twitter.com/LoveIsBitcoin21/status/2139001184610316782",
+      "release_time": 1798812597000
     },
     {
-      "id": "2138860890806394880",
-      "title": "Evergrande Real Estate, a subsidiary of China Evergrande, was declared bankrupt by the Guangzhou Intermediate People’s Court.",
-      "source_link": "https://sosovalue.com/research/2138860890806394880?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151976.html",
-      "release_time": 1798779139000
+      "id": "2139001250732457984",
+      "title": "The Information predicts: The Nvidia scandal could leave Donald Trump facing a third impeachment",
+      "source_link": "https://sosovalue.com/research/2139001250732457984?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_152021.html",
+      "release_time": 1798812596000
     },
     {
-      "id": "2138860557807210496",
-      "title": "A Chinese court declared China Evergrande Group’s main onshore property unit bankrupt, marking another step in the dismantling of what was once one of the country’s largest real estate developers.",
-      "source_link": "https://sosovalue.com/research/2138860557807210496?from=888001",
-      "original_link": "https://twitter.com/business/status/2138860535126900821",
-      "release_time": 1798779064000
+      "id": "2139001233254227968",
+      "title": "Hedge funds may see their worst performance since 2022 in 2026\n",
+      "source_link": "https://sosovalue.com/research/2139001233254227968?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2316764",
+      "release_time": 1798812549000
     },
     {
-      "id": "2138859840695844864",
+      "id": "2139002571488862208",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138859840695844864?from=888001",
-      "original_link": "https://twitter.com/0xcryptowizard/status/2138858932621992319",
-      "release_time": 1798778682000
+      "source_link": "https://sosovalue.com/research/2139002571488862208?from=888001",
+      "original_link": "https://twitter.com/whalewatchalert/status/2139000979928330334",
+      "release_time": 1798812548000
     },
     {
-      "id": "2138862809590616064",
+      "id": "2139001227096989696",
+      "title": "The Nvidia controversy could lead to Trump's third impeachment, a scenario predicted for 2027\n",
+      "source_link": "https://sosovalue.com/research/2139001227096989696?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/553095",
+      "release_time": 1798812540000
+    },
+    {
+      "id": "2139000414043742208",
+      "title": "Five U.S. states have declared states of emergency due to cyberattacks.",
+      "source_link": "https://sosovalue.com/research/2139000414043742208?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2d192-fbd0-759f-b933-40f863e5f1a5",
+      "release_time": 1798812372000
+    },
+    {
+      "id": "2139000765736697856",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138862809590616064?from=888001",
-      "original_link": "https://twitter.com/PANewsCN/status/2138858530887348631",
-      "release_time": 1798778586000
+      "source_link": "https://sosovalue.com/research/2139000765736697856?from=888001",
+      "original_link": "https://twitter.com/martypartymusic/status/2138999743602999499",
+      "release_time": 1798812254000
     },
     {
-      "id": "2138862906168659968",
+      "id": "2139001812320403456",
+      "title": "U.S. Department of Justice: Plans to seize $8.06 million in cryptocurrency assets related to the 2024 XRP theft incident",
+      "source_link": "https://sosovalue.com/research/2139001812320403456?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2316763",
+      "release_time": 1798812229000
+    },
+    {
+      "id": "2138999980478537728",
+      "title": "The U.S. Department of Justice plans to seize $8.06 million in cryptocurrency assets related to the 2024 XRP theft incident\n",
+      "source_link": "https://sosovalue.com/research/2138999980478537728?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/553094",
+      "release_time": 1798812203000
+    },
+    {
+      "id": "2139000256900513792",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138862906168659968?from=888001",
-      "original_link": "https://twitter.com/Super4DeFi/status/2138858485634978150",
-      "release_time": 1798778575000
+      "source_link": "https://sosovalue.com/research/2139000256900513792?from=888001",
+      "original_link": "https://twitter.com/DyorNetCrypto/status/2138999386676097325",
+      "release_time": 1798812169000
     },
     {
-      "id": "2138858031545729024",
-      "title": "Two high-profile brands owned by billionaire Solomon Lew’s Premier Investments, and Sigma Healthcare-owned pharmacy chain Chemist Warehouse, are among the latest Australian companies to report hacking incidents.",
-      "source_link": "https://sosovalue.com/research/2138858031545729024?from=888001",
-      "original_link": "https://twitter.com/business/status/2138857512728232136",
-      "release_time": 1798778343000
-    },
-    {
-      "id": "2138862930051026944",
+      "id": "2139004060974858240",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138862930051026944?from=888001",
-      "original_link": "https://twitter.com/stephanlivera/status/2138857453550985356",
-      "release_time": 1798778329000
-    },
-    {
-      "id": "2138863009289818112",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2138863009289818112?from=888001",
-      "original_link": "https://twitter.com/bounce_finance/status/2138857442029220015",
-      "release_time": 1798778326000
-    },
-    {
-      "id": "2138862941375647744",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2138862941375647744?from=888001",
-      "original_link": "https://twitter.com/Ultimae_Crypto/status/2138855894524047536",
-      "release_time": 1798777957000
+      "source_link": "https://sosovalue.com/research/2139004060974858240?from=888001",
+      "original_link": "https://twitter.com/RealAllinCrypto/status/2138999373321105903",
+      "release_time": 1798812165000
     }
   ],
   "news_sentiment": {
-    "score": -1,
+    "score": 0,
     "bullish": 0,
-    "bearish": 3,
-    "contested": 6,
-    "total": 9,
+    "bearish": 0,
+    "contested": 11,
+    "total": 11,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
