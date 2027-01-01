@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2026-12-31T23:06:25.960Z",
-  "fetch_commit": "7f6645f",
+  "fetched_at": "2027-01-01T05:10:32.554Z",
+  "fetch_commit": "a6ccb69",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-31T23:06:12.454Z",
+      "fetched_at": "2027-01-01T05:10:19.303Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-31T23:06:24.682Z",
+      "fetched_at": "2027-01-01T05:10:31.308Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2026-12-31T23:06:25.960Z",
+      "fetched_at": "2027-01-01T05:10:32.554Z",
       "error": null
     }
   },
@@ -29,50 +29,50 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 49447.12,
-      "change_pct_24h": -0.0066,
-      "turnover_24h": 31510580595,
-      "turnover_rate": 0.03169709,
-      "high_24h": 51691.63,
+      "price": 49158.13,
+      "change_pct_24h": -0.0426,
+      "turnover_24h": 25479326976,
+      "turnover_rate": 0.02578045,
+      "high_24h": 51475.19,
       "low_24h": 48874.01,
-      "marketcap": 994115945805.8339,
-      "fdv": 994115945805.8339,
+      "marketcap": 988319759287.0626,
+      "fdv": 988319759287.0626,
       "marketcap_rank": 1,
       "ath": 126199.63,
       "down_from_ath": 0.61,
       "cycle_low": 40832.87,
-      "up_from_cycle_low": 0.21
+      "up_from_cycle_low": 0.2
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1603.86,
-      "change_pct_24h": 0.0124,
-      "turnover_24h": 10456596385,
-      "turnover_rate": 0.05333806,
-      "high_24h": 1659.9,
+      "price": 1591.47,
+      "change_pct_24h": -0.0342,
+      "turnover_24h": 8203451914,
+      "turnover_rate": 0.04216917,
+      "high_24h": 1656.15,
       "low_24h": 1577.42,
-      "marketcap": 196043791328.59296,
-      "fdv": 196043791328.59296,
+      "marketcap": 194536694767.26004,
+      "fdv": 194536694767.26004,
       "marketcap_rank": 2,
       "ath": 4956.78,
       "down_from_ath": 0.68,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.29
+      "up_from_cycle_low": 0.28
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 59.98,
-      "change_pct_24h": -0.0007,
-      "turnover_24h": 3228394832,
-      "turnover_rate": 0.09026113,
+      "price": 59.96,
+      "change_pct_24h": -0.0222,
+      "turnover_24h": 2694861877,
+      "turnover_rate": 0.07536344,
       "high_24h": 63.07,
       "low_24h": 59.05,
-      "marketcap": 35767277563.724556,
-      "fdv": 38362568247.11231,
+      "marketcap": 35758211887.32481,
+      "fdv": 38350306397.31097,
       "marketcap_rank": 7,
       "ath": 295.83,
       "down_from_ath": 0.8,
@@ -83,14 +83,14 @@
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 463.6,
-      "change_pct_24h": 0.0019,
-      "turnover_24h": 659361264,
-      "turnover_rate": 0.0108257,
+      "price": 462.4,
+      "change_pct_24h": -0.0328,
+      "turnover_24h": 517196379,
+      "turnover_rate": 0.00851349,
       "high_24h": 478.8,
       "low_24h": 459,
-      "marketcap": 60907010305.65447,
-      "fdv": 60907010305.65447,
+      "marketcap": 60750202974.36641,
+      "fdv": 60750202974.36641,
       "marketcap_rank": 5,
       "ath": 1375.11,
       "down_from_ath": 0.66,
@@ -101,14 +101,14 @@
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7405,
-      "change_pct_24h": -0.0189,
-      "turnover_24h": 1328596280,
-      "turnover_rate": 0.02817329,
-      "high_24h": 0.7775,
+      "price": 0.7398,
+      "change_pct_24h": -0.038,
+      "turnover_24h": 1101279335,
+      "turnover_rate": 0.02337473,
+      "high_24h": 0.7695,
       "low_24h": 0.7323,
-      "marketcap": 47158013529.82153,
-      "fdv": 73966579649.21681,
+      "marketcap": 47114094955.36056,
+      "fdv": 73897694077.22609,
       "marketcap_rank": 6,
       "ath": 3.6607,
       "down_from_ath": 0.8,
@@ -119,14 +119,14 @@
       "symbol": "DOGE",
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
-      "price": 0.04631,
-      "change_pct_24h": -0.0096,
-      "turnover_24h": 368664588,
-      "turnover_rate": 0.05068952,
+      "price": 0.04603,
+      "change_pct_24h": -0.0444,
+      "turnover_24h": 287461698,
+      "turnover_rate": 0.0397644,
       "high_24h": 0.04839,
       "low_24h": 0.04578,
-      "marketcap": 7272994667.872769,
-      "fdv": 7281644283.155022,
+      "marketcap": 7229121918.212723,
+      "fdv": 7237880765.487329,
       "marketcap_rank": 14,
       "ath": 0.73995,
       "down_from_ath": 0.94,
@@ -146,8 +146,8 @@
       "net_assets": 33996182840,
       "mkt_price": 27.86,
       "prem_dsc": null,
-      "value_traded": 1690557573.893,
-      "volume": "60026866"
+      "value_traded": 1699207857,
+      "volume": "60299132"
     },
     {
       "asset": "BTC",
@@ -160,8 +160,8 @@
       "net_assets": 8326542972.360319,
       "mkt_price": 42.78,
       "prem_dsc": null,
-      "value_traded": 255207437.849,
-      "volume": "5906649"
+      "value_traded": 256669287,
+      "volume": "5937669"
     },
     {
       "asset": "BTC",
@@ -171,11 +171,11 @@
       "sponsor_fee": 0.0021,
       "net_inflow": 0,
       "cum_inflow": 752150255.405,
-      "net_assets": 1230591536.32,
+      "net_assets": 1253649692.13,
       "mkt_price": 16.29,
       "prem_dsc": null,
-      "value_traded": 22877677.223,
-      "volume": "1383607"
+      "value_traded": 22854355,
+      "volume": "1383706"
     },
     {
       "asset": "ETH",
@@ -185,11 +185,11 @@
       "sponsor_fee": 0.025,
       "net_inflow": 0,
       "cum_inflow": -5546628193,
-      "net_assets": 1042172677.7,
+      "net_assets": 1061067621.6,
       "mkt_price": 12.64,
       "prem_dsc": null,
-      "value_traded": 36388782.272,
-      "volume": "2838902"
+      "value_traded": 36506942,
+      "volume": "2844651"
     },
     {
       "asset": "ETH",
@@ -202,8 +202,8 @@
       "net_assets": 164582280.35999998,
       "mkt_price": 11.34,
       "prem_dsc": null,
-      "value_traded": 7712359.64,
-      "volume": "675688"
+      "value_traded": 7759037,
+      "volume": "678692"
     },
     {
       "asset": "SOL",
@@ -216,8 +216,8 @@
       "net_assets": 578622135.78,
       "mkt_price": 8.28,
       "prem_dsc": null,
-      "value_traded": 29392714.84,
-      "volume": "3511120"
+      "value_traded": 29428518,
+      "volume": "3512779"
     },
     {
       "asset": "SOL",
@@ -227,161 +227,161 @@
       "sponsor_fee": 0.0035,
       "net_inflow": 0,
       "cum_inflow": 122699654.11299999,
-      "net_assets": 84073210.26099999,
+      "net_assets": 85129392.128,
       "mkt_price": 4.51,
       "prem_dsc": null,
-      "value_traded": 6404124.737,
-      "volume": "1413689"
+      "value_traded": 6430834,
+      "volume": "1414120"
     }
   ],
   "news": [
     {
-      "id": "2138773089305862144",
-      "title": "Whales withdrew approximately 130.5 thousand HYPE from Coinbase Prime",
-      "source_link": "https://sosovalue.com/research/2138773089305862144?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151939.html",
-      "release_time": 1798758206000
-    },
-    {
-      "id": "2138773486774886400",
-      "title": "A whale withdrew 130.517 thousand HYPE from Coinbase Prime, worth $9.24 million\n",
-      "source_link": "https://sosovalue.com/research/2138773486774886400?from=888001",
-      "original_link": "https://www.odaily.news/newsflash/552973",
-      "release_time": 1798758191000
-    },
-    {
-      "id": "2138772433571762176",
-      "title": "Trump will raise Canada's auto tariffs to 35%",
-      "source_link": "https://sosovalue.com/research/2138772433571762176?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151938.html",
-      "release_time": 1798758052000
-    },
-    {
-      "id": "2138773518681522176",
-      "title": "Top Gap Ups and Downs on Thursday: SCCO, FCX, DAL and More",
-      "source_link": "https://sosovalue.com/research/2138773518681522176?from=888001",
-      "original_link": "https://www.moomoo.com/news/post/1008983697/top-gap-ups-and-downs-on-thursday-scco-fcx-dal",
-      "release_time": 1798758011000
-    },
-    {
-      "id": "2138771279912476672",
+      "id": "2138864877329334272",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138771279912476672?from=888001",
-      "original_link": "https://twitter.com/bfresh/status/2138770495273386205",
-      "release_time": 1798757597000
+      "source_link": "https://sosovalue.com/research/2138864877329334272?from=888001",
+      "original_link": "https://twitter.com/3orovik/status/2138863973512475037",
+      "release_time": 1798779884000
     },
     {
-      "id": "2138772243683037184",
+      "id": "2138864368371515392",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138772243683037184?from=888001",
-      "original_link": "https://twitter.com/lex_node/status/2138770440512286811",
-      "release_time": 1798757584000
+      "source_link": "https://sosovalue.com/research/2138864368371515392?from=888001",
+      "original_link": "https://twitter.com/DyorNetCrypto/status/2138863466836357572",
+      "release_time": 1798779763000
     },
     {
-      "id": "2138770738549465088",
+      "id": "2138863400300986368",
+      "title": "Garrett withdrew 100 PAXG from Binance, equivalent to approximately $355,000",
+      "source_link": "https://sosovalue.com/research/2138863400300986368?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2cfa0-9ab8-7672-acb9-7faf217ffbde",
+      "release_time": 1798779709000
+    },
+    {
+      "id": "2138864348208930816",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138770738549465088?from=888001",
-      "original_link": "https://twitter.com/BSCNews/status/2138770172513047016",
-      "release_time": 1798757520000
+      "source_link": "https://sosovalue.com/research/2138864348208930816?from=888001",
+      "original_link": "https://twitter.com/UpholdInc/status/2138863046420275576",
+      "release_time": 1798779663000
     },
     {
-      "id": "2138772244794527744",
+      "id": "2138862970173739008",
+      "title": "Chain game E4C announces closure and discontinuation of token support, failing to generate sustainable revenue despite nearly a million downloads",
+      "source_link": "https://sosovalue.com/research/2138862970173739008?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2316699",
+      "release_time": 1798779631000
+    },
+    {
+      "id": "2138863074557382656",
+      "title": "SpaceX’s $2 trillion valuation hinges on the success of its experimental heavy rocket, Starship. Here’s how that’s going (from the archive)",
+      "source_link": "https://sosovalue.com/research/2138863074557382656?from=888001",
+      "original_link": "https://twitter.com/business/status/2138862819344855421",
+      "release_time": 1798779608000
+    },
+    {
+      "id": "2138863111165267968",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138772244794527744?from=888001",
-      "original_link": "https://twitter.com/CPOfficialtx/status/2138768412427825193",
-      "release_time": 1798757100000
+      "source_link": "https://sosovalue.com/research/2138863111165267968?from=888001",
+      "original_link": "https://twitter.com/Techub_News/status/2138862608912457986",
+      "release_time": 1798779558000
     },
     {
-      "id": "2138769266722619392",
+      "id": "2138862525440475136",
+      "title": "Garrett Jin, agent for the “1011 insider whale,” withdrew 100 PAXG gold tokens from Binance.",
+      "source_link": "https://sosovalue.com/research/2138862525440475136?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151978.html",
+      "release_time": 1798779527000
+    },
+    {
+      "id": "2138862480103677952",
+      "title": "Garrett address withdrew 100 PAXG from Binance",
+      "source_link": "https://sosovalue.com/research/2138862480103677952?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151977.html",
+      "release_time": 1798779519000
+    },
+    {
+      "id": "2138862832115400704",
+      "title": "Garrett withdrew 100 PAXG from Binance, valued at $355 thousand.\n",
+      "source_link": "https://sosovalue.com/research/2138862832115400704?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/553023",
+      "release_time": 1798779471000
+    },
+    {
+      "id": "2138863113006567424",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138769266722619392?from=888001",
-      "original_link": "https://twitter.com/metaplex/status/2138768008390849013",
-      "release_time": 1798757004000
+      "source_link": "https://sosovalue.com/research/2138863113006567424?from=888001",
+      "original_link": "https://twitter.com/lookonchain/status/2138862102374990011",
+      "release_time": 1798779437000
     },
     {
-      "id": "2138768235267768320",
+      "id": "2138860890806394880",
+      "title": "Evergrande Real Estate, a subsidiary of China Evergrande, was declared bankrupt by the Guangzhou Intermediate People’s Court.",
+      "source_link": "https://sosovalue.com/research/2138860890806394880?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_151976.html",
+      "release_time": 1798779139000
+    },
+    {
+      "id": "2138860557807210496",
+      "title": "A Chinese court declared China Evergrande Group’s main onshore property unit bankrupt, marking another step in the dismantling of what was once one of the country’s largest real estate developers.",
+      "source_link": "https://sosovalue.com/research/2138860557807210496?from=888001",
+      "original_link": "https://twitter.com/business/status/2138860535126900821",
+      "release_time": 1798779064000
+    },
+    {
+      "id": "2138859840695844864",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138768235267768320?from=888001",
-      "original_link": "https://twitter.com/OttoSuwen/status/2138767371351572740",
-      "release_time": 1798756852000
+      "source_link": "https://sosovalue.com/research/2138859840695844864?from=888001",
+      "original_link": "https://twitter.com/0xcryptowizard/status/2138858932621992319",
+      "release_time": 1798778682000
     },
     {
-      "id": "2138772434968465408",
+      "id": "2138862809590616064",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138772434968465408?from=888001",
-      "original_link": "https://twitter.com/Gemini/status/2138767020573298846",
-      "release_time": 1798756768000
+      "source_link": "https://sosovalue.com/research/2138862809590616064?from=888001",
+      "original_link": "https://twitter.com/PANewsCN/status/2138858530887348631",
+      "release_time": 1798778586000
     },
     {
-      "id": "2138772478299820032",
+      "id": "2138862906168659968",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138772478299820032?from=888001",
-      "original_link": "https://twitter.com/QuaiNetwork/status/2138766803467968753",
-      "release_time": 1798756716000
+      "source_link": "https://sosovalue.com/research/2138862906168659968?from=888001",
+      "original_link": "https://twitter.com/Super4DeFi/status/2138858485634978150",
+      "release_time": 1798778575000
     },
     {
-      "id": "2138772470150287360",
+      "id": "2138858031545729024",
+      "title": "Two high-profile brands owned by billionaire Solomon Lew’s Premier Investments, and Sigma Healthcare-owned pharmacy chain Chemist Warehouse, are among the latest Australian companies to report hacking incidents.",
+      "source_link": "https://sosovalue.com/research/2138858031545729024?from=888001",
+      "original_link": "https://twitter.com/business/status/2138857512728232136",
+      "release_time": 1798778343000
+    },
+    {
+      "id": "2138862930051026944",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138772470150287360?from=888001",
-      "original_link": "https://twitter.com/TheBlockCo/status/2138765993161748924",
-      "release_time": 1798756523000
+      "source_link": "https://sosovalue.com/research/2138862930051026944?from=888001",
+      "original_link": "https://twitter.com/stephanlivera/status/2138857453550985356",
+      "release_time": 1798778329000
     },
     {
-      "id": "2138772454694277120",
+      "id": "2138863009289818112",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138772454694277120?from=888001",
-      "original_link": "https://twitter.com/Dior100x/status/2138765912744604068",
-      "release_time": 1798756504000
+      "source_link": "https://sosovalue.com/research/2138863009289818112?from=888001",
+      "original_link": "https://twitter.com/bounce_finance/status/2138857442029220015",
+      "release_time": 1798778326000
     },
     {
-      "id": "2138772486243831808",
+      "id": "2138862941375647744",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2138772486243831808?from=888001",
-      "original_link": "https://twitter.com/BSCNews/status/2138765894713274720",
-      "release_time": 1798756500000
-    },
-    {
-      "id": "2138766214622695424",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2138766214622695424?from=888001",
-      "original_link": "https://twitter.com/chillguycto/status/2138765642874650726",
-      "release_time": 1798756440000
-    },
-    {
-      "id": "2138765644684697600",
-      "title": "Venture capital funding in the crypto space declined by 40% in 2026, with a projected market share of 27%",
-      "source_link": "https://sosovalue.com/research/2138765644684697600?from=888001",
-      "original_link": "https://www.techflowpost.com/newsletter/detail_151937.html",
-      "release_time": 1798756432000
-    },
-    {
-      "id": "2138771005240090624",
-      "title": "AT&T moves to shut down a phone service customers still value",
-      "source_link": "https://sosovalue.com/research/2138771005240090624?from=888001",
-      "original_link": "https://finance.yahoo.com/technology/articles/t-moves-shut-down-phone-223300852.html",
-      "release_time": 1798756398000
-    },
-    {
-      "id": "2138765310583783424",
-      "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
-      "source_link": "https://sosovalue.com/research/2138765310583783424?from=888001",
-      "original_link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
-      "release_time": 1798756333000
-    },
-    {
-      "id": "2138772328831602688",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2138772328831602688?from=888001",
-      "original_link": "https://twitter.com/YourFriendAndy/status/2138765140455792745",
-      "release_time": 1798756320000
+      "source_link": "https://sosovalue.com/research/2138862941375647744?from=888001",
+      "original_link": "https://twitter.com/Ultimae_Crypto/status/2138855894524047536",
+      "release_time": 1798777957000
     }
   ],
   "news_sentiment": {
     "score": -1,
     "bullish": 0,
-    "bearish": 1,
+    "bearish": 3,
     "contested": 6,
-    "total": 7,
+    "total": 9,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
