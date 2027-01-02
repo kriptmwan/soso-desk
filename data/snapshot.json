@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "source": "live",
-  "fetched_at": "2027-01-02T04:41:55.266Z",
-  "fetch_commit": "1057ffa",
+  "fetched_at": "2027-01-02T12:57:22.578Z",
+  "fetch_commit": "c0cad1a",
   "generator": "fetch-data.mjs (SoSoValue API)",
   "sections": {
     "market": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2027-01-02T04:41:41.800Z",
+      "fetched_at": "2027-01-02T12:57:09.043Z",
       "error": null
     },
     "etf": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2027-01-02T04:41:54.017Z",
+      "fetched_at": "2027-01-02T12:57:21.260Z",
       "error": null
     },
     "news": {
       "status": "ok",
       "source": "live",
-      "fetched_at": "2027-01-02T04:41:55.266Z",
+      "fetched_at": "2027-01-02T12:57:22.577Z",
       "error": null
     }
   },
@@ -29,14 +29,14 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "currency_id": "1673723677362319866",
-      "price": 47051.45,
-      "change_pct_24h": -0.0428,
-      "turnover_24h": 19546396323,
-      "turnover_rate": 0.02065948,
-      "high_24h": 49657.06,
+      "price": 47002.15,
+      "change_pct_24h": -0.0473,
+      "turnover_24h": 21797495156,
+      "turnover_rate": 0.02306157,
+      "high_24h": 49600,
       "low_24h": 46411.19,
-      "marketcap": 946122330718.1478,
-      "fdv": 946122330718.1478,
+      "marketcap": 945186801467.6031,
+      "fdv": 945186801467.6031,
       "marketcap_rank": 1,
       "ath": 126199.63,
       "down_from_ath": 0.63,
@@ -47,35 +47,35 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "currency_id": "1673723677362319867",
-      "price": 1537.42,
-      "change_pct_24h": -0.0322,
-      "turnover_24h": 7093278017,
-      "turnover_rate": 0.03773713,
+      "price": 1526.6,
+      "change_pct_24h": -0.0543,
+      "turnover_24h": 7165035351,
+      "turnover_rate": 0.03838679,
       "high_24h": 1629.6,
-      "low_24h": 1525.45,
-      "marketcap": 187965506525.58105,
-      "fdv": 187965506525.58105,
+      "low_24h": 1513.61,
+      "marketcap": 186653670298.9787,
+      "fdv": 186653670298.9787,
       "marketcap_rank": 2,
       "ath": 4956.78,
       "down_from_ath": 0.69,
       "cycle_low": 1243.2,
-      "up_from_cycle_low": 0.24
+      "up_from_cycle_low": 0.23
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "currency_id": "1673723677362319875",
-      "price": 57.78,
-      "change_pct_24h": -0.0343,
-      "turnover_24h": 1861271478,
-      "turnover_rate": 0.05400157,
+      "price": 57.52,
+      "change_pct_24h": -0.0516,
+      "turnover_24h": 2033309498,
+      "turnover_rate": 0.05925613,
       "high_24h": 61.31,
-      "low_24h": 57.21,
-      "marketcap": 34466987777.304146,
-      "fdv": 36965585595.69575,
+      "low_24h": 57.15,
+      "marketcap": 34313908437.946682,
+      "fdv": 36801409525.43513,
       "marketcap_rank": 7,
       "ath": 295.83,
-      "down_from_ath": 0.8,
+      "down_from_ath": 0.81,
       "cycle_low": 52,
       "up_from_cycle_low": 0.11
     },
@@ -83,14 +83,14 @@
       "symbol": "BNB",
       "name": "Binance Coin",
       "currency_id": "1673723677362319869",
-      "price": 447.7,
-      "change_pct_24h": -0.0353,
-      "turnover_24h": 437450419,
-      "turnover_rate": 0.00743601,
+      "price": 448.1,
+      "change_pct_24h": -0.0332,
+      "turnover_24h": 426866989,
+      "turnover_rate": 0.0072492,
       "high_24h": 466.3,
       "low_24h": 440.8,
-      "marketcap": 58828663773.55066,
-      "fdv": 58828663773.55066,
+      "marketcap": 58884691492.91488,
+      "fdv": 58884691492.91488,
       "marketcap_rank": 5,
       "ath": 1375.11,
       "down_from_ath": 0.67,
@@ -101,14 +101,14 @@
       "symbol": "XRP",
       "name": "XRP",
       "currency_id": "1673723677362319871",
-      "price": 0.7219,
-      "change_pct_24h": -0.0235,
-      "turnover_24h": 911877577,
-      "turnover_rate": 0.01983128,
+      "price": 0.7204,
+      "change_pct_24h": -0.0366,
+      "turnover_24h": 914768541,
+      "turnover_rate": 0.0199344,
       "high_24h": 0.7559,
-      "low_24h": 0.7168,
-      "marketcap": 45981774202.82692,
-      "fdv": 72121667335.17987,
+      "low_24h": 0.714,
+      "marketcap": 45888940428.49998,
+      "fdv": 71976059065.26094,
       "marketcap_rank": 6,
       "ath": 3.6607,
       "down_from_ath": 0.8,
@@ -120,13 +120,13 @@
       "name": "Dogecoin",
       "currency_id": "1673723677362319874",
       "price": 0.04378,
-      "change_pct_24h": -0.0481,
-      "turnover_24h": 366844747,
-      "turnover_rate": 0.05334452,
+      "change_pct_24h": -0.0585,
+      "turnover_24h": 390627858,
+      "turnover_rate": 0.05679957,
       "high_24h": 0.04688,
       "low_24h": 0.04312,
-      "marketcap": 6876896501.931062,
-      "fdv": 6885823521.271268,
+      "marketcap": 6877302564.486846,
+      "fdv": 6886435724.059802,
       "marketcap_rank": 14,
       "ath": 0.73995,
       "down_from_ath": 0.94,
@@ -171,7 +171,6 @@
       "cum_inflow": 752150255.405,
       "net_assets": 1253649692.13,
       "mkt_price": 16.29,
-      "prem_dsc": null,
       "value_traded": 22854355,
       "volume": "1383706"
     },
@@ -234,152 +233,152 @@
   ],
   "news": [
     {
-      "id": "2139219759319588864",
-      "title": "Alby's partial system was compromised, and one address received approximately 3.23 BTC through 449 transactions",
-      "source_link": "https://sosovalue.com/research/2139219759319588864?from=888001",
-      "original_link": "https://www.panewslab.com/zh/articles/01a2d4b0-fc06-7449-b629-bc3d73c9b672",
-      "release_time": 1798864668000
+      "id": "2139344735918505984",
+      "title": "A whale opened a $12.7 million crude oil long position on Hyperliquid 5 hours before Donald Trump announced strikes on Iran\n",
+      "source_link": "https://sosovalue.com/research/2139344735918505984?from=888001",
+      "original_link": "https://www.wublock123.com/news/whale-opened-12-7m-crude-long-on-hyperliquid-before-trump-iran-hit-74877",
+      "release_time": 1798894358000
     },
     {
-      "id": "2139220476880310272",
-      "title": "Tom Lee bets Fed will ease rates, avoiding AI bubble burst",
-      "source_link": "https://sosovalue.com/research/2139220476880310272?from=888001",
-      "original_link": "https://beincrypto.com/tom-lee-fed-ai-boom-bitcoin/",
-      "release_time": 1798864362000
+      "id": "2139343856997343232",
+      "title": "An Israeli government spokesperson said that it is currently impossible to determine whether Iran’s Supreme Leader Mojtaba Khamenei is alive or dead.",
+      "source_link": "https://sosovalue.com/research/2139343856997343232?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_152112.html",
+      "release_time": 1798894290000
     },
     {
-      "id": "2139217745319493632",
-      "title": "Cryptocurrency Market Experiences Broad Correction Amid United States Military Strike on Iran",
-      "source_link": "https://sosovalue.com/research/2139217745319493632?from=888001",
-      "original_link": null,
-      "release_time": 1798864229892
+      "id": "2139344749343907840",
+      "title": "Iran’s top leadership may have Rezaei lead the transition of power following Mojtaba’s death.\n",
+      "source_link": "https://sosovalue.com/research/2139344749343907840?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/553258",
+      "release_time": 1798894265000
     },
     {
-      "id": "2139217656504471552",
+      "id": "2139343618680377344",
+      "title": "Israel government spokesperson: It is currently impossible to determine the fate of Iran's Supreme Leader",
+      "source_link": "https://sosovalue.com/research/2139343618680377344?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2d673-a3c3-76e4-bdd7-821e3251e783",
+      "release_time": 1798894202000
+    },
+    {
+      "id": "2139342774442479616",
+      "title": "ZEC futures Open Interest is $1.92 billion, down 11.14% over 24 hours when measured in coins.",
+      "source_link": "https://sosovalue.com/research/2139342774442479616?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_152111.html",
+      "release_time": 1798894030000
+    },
+    {
+      "id": "2139343500825436160",
+      "title": "Abraxas Capital withdrew 10 thousand ETH from Bitfinex, worth approximately $15.31 million",
+      "source_link": "https://sosovalue.com/research/2139343500825436160?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/121436",
+      "release_time": 1798893807000
+    },
+    {
+      "id": "2139341630652391424",
+      "title": "Sources: If Mojtaba Khamenei dies, Iran’s de facto power may shift to the Security Council",
+      "source_link": "https://sosovalue.com/research/2139341630652391424?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_152110.html",
+      "release_time": 1798893761000
+    },
+    {
+      "id": "2139341464956977152",
+      "title": "Iran's transfer of power may usher in a new situation: a senior member of the Supreme National Security Council may hold real power",
+      "source_link": "https://sosovalue.com/research/2139341464956977152?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2d66b-c9df-726a-86a0-f3ed009bd7dc",
+      "release_time": 1798893687000
+    },
+    {
+      "id": "2139342281230077952",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2139217656504471552?from=888001",
-      "original_link": "https://twitter.com/naiivememe/status/2139216712784638087",
-      "release_time": 1798863983000
+      "source_link": "https://sosovalue.com/research/2139342281230077952?from=888001",
+      "original_link": "https://twitter.com/osf_rekt/status/2139341152243626069",
+      "release_time": 1798893652000
     },
     {
-      "id": "2139216404959084544",
-      "title": "Alby confirms partial system breach, 449 transactions sent to the same address\n",
-      "source_link": "https://sosovalue.com/research/2139216404959084544?from=888001",
-      "original_link": "https://www.wublock123.com/news/alby-confirms-breach-449-transfers-to-single-address-74870",
-      "release_time": 1798863903000
-    },
-    {
-      "id": "2139216191320838144",
+      "id": "2139342472205934592",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2139216191320838144?from=888001",
-      "original_link": "https://twitter.com/aixbt_agent/status/2139215142575648781",
-      "release_time": 1798863609000
+      "source_link": "https://sosovalue.com/research/2139342472205934592?from=888001",
+      "original_link": "https://twitter.com/MetatronInc/status/2139340877395013893",
+      "release_time": 1798893586000
     },
     {
-      "id": "2139217804626317312",
+      "id": "2139341289421160448",
+      "title": "Data: Abraxas Capital withdrew 10 thousand ETH from Bitfinex half an hour ago, worth approximately $15.31 million",
+      "source_link": "https://sosovalue.com/research/2139341289421160448?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2316889",
+      "release_time": 1798893524000
+    },
+    {
+      "id": "2139340571942952960",
+      "title": "Abraxas Capital withdrew 10 thousand ETH from Bitfinex half an hour ago, worth approximately $15.31 million.",
+      "source_link": "https://sosovalue.com/research/2139340571942952960?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_152109.html",
+      "release_time": 1798893506000
+    },
+    {
+      "id": "2139341060865146880",
       "title": null,
-      "source_link": "https://sosovalue.com/research/2139217804626317312?from=888001",
-      "original_link": "https://twitter.com/crypto_linn/status/2139214600939663863",
-      "release_time": 1798863480000
+      "source_link": "https://sosovalue.com/research/2139341060865146880?from=888001",
+      "original_link": "https://twitter.com/yugacohler/status/2139340487253168624",
+      "release_time": 1798893493000
     },
     {
-      "id": "2139214668630474752",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2139214668630474752?from=888001",
-      "original_link": "https://twitter.com/NEARProtocol/status/2139214153441226981",
-      "release_time": 1798863373000
+      "id": "2139341001698922496",
+      "title": "Valued at approximately $15.31 million, Abraxas Capital withdrew 10 thousand ETH from Bitfinex, suspected of buying at lower prices\n",
+      "source_link": "https://sosovalue.com/research/2139341001698922496?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/553256",
+      "release_time": 1798893473000
     },
     {
-      "id": "2139217903293124608",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2139217903293124608?from=888001",
-      "original_link": "https://twitter.com/beincrypto/status/2139213976613597236",
-      "release_time": 1798863331000
+      "id": "2139340221529825280",
+      "title": "Abraxas Capital is suspected of buying low by withdrawing 10,000 ETH from Bitfinex, worth approximately $15.31 million",
+      "source_link": "https://sosovalue.com/research/2139340221529825280?from=888001",
+      "original_link": "https://www.panewslab.com/zh/articles/01a2d667-3994-77d5-9432-3c2dc36f2bd7",
+      "release_time": 1798893390000
     },
     {
-      "id": "2139217920686903296",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2139217920686903296?from=888001",
-      "original_link": "https://twitter.com/CredibleCrypto/status/2139213058350145836",
-      "release_time": 1798863112000
+      "id": "2139339546426429440",
+      "title": "The Wall Street Journal: Israel suspends natural gas supply to Egypt",
+      "source_link": "https://sosovalue.com/research/2139339546426429440?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2316888",
+      "release_time": 1798893265000
     },
     {
-      "id": "2139217812385779712",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2139217812385779712?from=888001",
-      "original_link": "https://twitter.com/0xSleepinRain/status/2139213020459155747",
-      "release_time": 1798863103000
+      "id": "2139340977938190336",
+      "title": "Gno.land: NewTendermint has transferred 1 million GNOT to the wugnot reserve; transfers remain temporarily disabled.",
+      "source_link": "https://sosovalue.com/research/2139340977938190336?from=888001",
+      "original_link": "https://foresightnews.pro/news/detail/121435",
+      "release_time": 1798893244000
     },
     {
-      "id": "2139217905050537984",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2139217905050537984?from=888001",
-      "original_link": "https://twitter.com/DefiantNews/status/2139212839965573442",
-      "release_time": 1798863060000
+      "id": "2139339270245466112",
+      "title": "Iran’s Revolutionary Guard commander debunks claims that the supreme leader was killed",
+      "source_link": "https://sosovalue.com/research/2139339270245466112?from=888001",
+      "original_link": "https://www.chaincatcher.com/article/2316887",
+      "release_time": 1798893196000
     },
     {
-      "id": "2139215126341722112",
-      "title": "The new U.S. Congress is sworn in, and Democrats plan to end the war with Iran and pause AI research and development.\n",
-      "source_link": "https://sosovalue.com/research/2139215126341722112?from=888001",
-      "original_link": "https://www.chaincatcher.com/article/2316840",
-      "release_time": 1798863041000
+      "id": "2139339728011804672",
+      "title": "Iran's Islamic Revolutionary Guard Corps commander denies claims about the demise of the Supreme Leader\n",
+      "source_link": "https://sosovalue.com/research/2139339728011804672?from=888001",
+      "original_link": "https://www.odaily.news/newsflash/553255",
+      "release_time": 1798893098000
     },
     {
-      "id": "2139217900315168768",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2139217900315168768?from=888001",
-      "original_link": "https://twitter.com/CryptoAmb/status/2139212607382810941",
-      "release_time": 1798863004000
-    },
-    {
-      "id": "2139213962989158400",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2139213962989158400?from=888001",
-      "original_link": "https://twitter.com/SOU_BTC/status/2139212597639667860",
-      "release_time": 1798863002000
-    },
-    {
-      "id": "2139217958376919040",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2139217958376919040?from=888001",
-      "original_link": "https://twitter.com/CryptoTimes_mag/status/2139212588835885544",
-      "release_time": 1798863000000
-    },
-    {
-      "id": "2139214052687171584",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2139214052687171584?from=888001",
-      "original_link": "https://twitter.com/YinYangYoeshi/status/2139212542488584513",
-      "release_time": 1798862989000
-    },
-    {
-      "id": "2139217722535399424",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2139217722535399424?from=888001",
-      "original_link": "https://twitter.com/Yiyixmb/status/2139212339379609837",
-      "release_time": 1798862941000
-    },
-    {
-      "id": "2139217662183559168",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2139217662183559168?from=888001",
-      "original_link": "https://twitter.com/ytflzyyds/status/2139212261944422782",
-      "release_time": 1798862922000
-    },
-    {
-      "id": "2139217938609164288",
-      "title": null,
-      "source_link": "https://sosovalue.com/research/2139217938609164288?from=888001",
-      "original_link": "https://twitter.com/level941/status/2139212165143826644",
-      "release_time": 1798862899000
+      "id": "2139338736325971968",
+      "title": "Iranian Revolutionary Guard Corps Commander Responds to Claims of Supreme Leader's Assassination",
+      "source_link": "https://sosovalue.com/research/2139338736325971968?from=888001",
+      "original_link": "https://www.techflowpost.com/newsletter/detail_152108.html",
+      "release_time": 1798893069000
     }
   ],
   "news_sentiment": {
-    "score": 0,
-    "bullish": 0,
+    "score": 1,
+    "bullish": 2,
     "bearish": 0,
-    "contested": 5,
-    "total": 5,
+    "contested": 15,
+    "total": 17,
     "method": "keyword lexicon over news titles (bullish/bearish word lists in signal-engine.js)"
   }
 }
